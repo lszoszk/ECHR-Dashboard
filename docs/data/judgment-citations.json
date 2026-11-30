@@ -1,10 +1,10 @@
 {
   "schema_version": "judgment-citations-v1",
-  "generated_at": "2026-11-30T02:07:06.728592+00:00",
+  "generated_at": "2026-11-30T17:17:17.155706+00:00",
   "cutoff": "2026-11-30",
   "catalog_sha256": "6304fbfb10519245f6176959fd74e7141a5f52e4052d970865b8cd0440b57c17",
-  "catalog_content_sha256": "917f9d14889bc943f46df9b7db7c17e1c82990ae7c33d2df3331bbc47e6d13f4",
-  "edges_sha256": "e1a772169ebf808f0a147d13879b5371492526c475761f7c222603e9bf95f1fa",
+  "catalog_content_sha256": "8584c1b0916cbc5180141dc7f97ee11d3ed248eecf921370d7d787995049b102",
+  "edges_sha256": "ddd766fa30236284c7b6ea54371daa5bfa9d65fa8fa7a8cc59f65693793e3f2b",
   "statistics_scope_sha256": "f75bc29ea71f96d950fc681b44daa791d3aae381ae07bca1b7016ffb4c6601ca",
   "scope": "Judgments only, English-flagged catalog identities with verified French ECLI aliases. Counts use bilingual HUDOC citation metadata, not full-text extraction.",
   "coverage": {
@@ -14,25 +14,25 @@
       "ENG": 12098,
       "FRE": 12356
     },
-    "reference_observations": 348004,
+    "reference_observations": 348022,
     "by_status": {
-      "ambiguous": 21740,
+      "ambiguous": 21742,
       "chronology_conflict": 7,
       "excluded_document_type": 30759,
       "identifier_conflict": 701,
-      "resolved": 276799,
+      "resolved": 276814,
       "self_reference": 4,
-      "unresolved": 17994
+      "unresolved": 17995
     },
     "by_method": {
-      "application_date": 143215,
-      "application_title": 95797,
+      "application_date": 143227,
+      "application_title": 95801,
       "explicit_non_judgment": 30759,
       "insufficient_identifiers": 848,
       "multiple_reference_dates": 318,
-      "title_date": 77067
+      "title_date": 77069
     },
-    "unique_edges": 140962,
+    "unique_edges": 140970,
     "judgments_with_resolved_citations": 12227,
     "identity_issues": [
       {
@@ -357,7 +357,7 @@
         "ENG",
         "FRE"
       ],
-      "cited_by_count": 337
+      "cited_by_count": 338
     },
     {
       "judgment_id": "ECLI:CE:ECHR:1997:0709JUD001926392",
@@ -10814,6 +10814,7 @@
       "001-58587"
     ],
     "001-58004": [
+      "001-253969",
       "001-251241",
       "001-250308",
       "001-249798",
@@ -46122,6 +46123,11 @@
       "date": "2026-11-24",
       "ecli": "ECLI:CE:ECHR:2026:1124JUD004212021"
     },
+    "001-253969": {
+      "title": "H.M.M. AND OTHERS v. LATVIA",
+      "date": "2026-11-24",
+      "ecli": "ECLI:CE:ECHR:2026:1124JUD004216521"
+    },
     "001-253649": {
       "title": "\u00d6ZAK\u00c7A AND G\u00dcLMEN v. T\u00dcRK\u0130YE",
       "date": "2026-11-24",
@@ -46140,7 +46146,7 @@
   },
   "with_extracted_appno": {
     "scope": "As above, plus application numbers HUDOC extracted from the full text of each judgment. A number resolves only when one earlier judgment in the catalog has that application; the citing judgment's own numbers are skipped and several judgments of one application stay ambiguous. Counts are lower bounds and the numbers carry no citation context.",
-    "edges_sha256": "475fe0d0aa38b1df543b7303418ff541f038daac1ac70b9336c8a1d2e827ffbb",
+    "edges_sha256": "25b814c1ab03eb9f56e5249209eebabaa393ebe5f3dd6d365c373b82b026d3c7",
     "coverage": {
       "judgments": 29462,
       "judgments_with_metadata": 29427,
@@ -46153,10 +46159,10 @@
         "self_reference": 73767,
         "unresolved": 68320
       },
-      "unique_edges": 281964,
-      "edges_from_curated_list": 140962,
+      "unique_edges": 281965,
+      "edges_from_curated_list": 140970,
       "edges_from_extracted_application": 234202,
-      "edges_in_both": 93200,
+      "edges_in_both": 93207,
       "judgments_with_resolved_citations": 27823,
       "full_text_analyzed": false
     },
@@ -294771,25 +294777,25 @@
         "ENG": 12098,
         "FRE": 12356
       },
-      "reference_observations": 348004,
+      "reference_observations": 348022,
       "by_status": {
-        "ambiguous": 21740,
+        "ambiguous": 21742,
         "chronology_conflict": 7,
         "excluded_document_type": 30759,
         "identifier_conflict": 701,
-        "resolved": 276799,
+        "resolved": 276814,
         "self_reference": 4,
-        "unresolved": 17994
+        "unresolved": 17995
       },
       "by_method": {
-        "application_date": 143215,
-        "application_title": 95797,
+        "application_date": 143227,
+        "application_title": 95801,
         "explicit_non_judgment": 30759,
         "insufficient_identifiers": 848,
         "multiple_reference_dates": 318,
-        "title_date": 77067
+        "title_date": 77069
       },
-      "unique_edges": 140962,
+      "unique_edges": 140970,
       "judgments_with_resolved_citations": 12227,
       "identity_issues": [
         {
