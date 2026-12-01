@@ -1,12 +1,12 @@
 {
   "schema_version": "decisions-v1",
-  "generated_at": "2026-11-26T17:16:39.253203+00:00",
+  "generated_at": "2026-12-01T17:15:35.734135+00:00",
   "source_db": "echr_search.db",
   "cutoff": "05/11/2026",
   "totals": {
-    "cases_all": 57828,
-    "judgments": 29446,
-    "judgments_official_english": 20168,
+    "cases_all": 57836,
+    "judgments": 29454,
+    "judgments_official_english": 20176,
     "machine_translations": 9278,
     "decisions": 28365,
     "advisory_opinions": 17,
