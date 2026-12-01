@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:16:34.277234+00:00",
+  "generated_at": "2026-12-01T02:05:55.314225+00:00",
   "source_file": "Verified HUDOC catalog + production text inventory + local ENG/FRE bundles",
   "schema_version": "echr-dashboard-v2",
   "parser_version": "2.0.0",
@@ -37060,10 +37060,10 @@
     ],
     "unit": "HUDOC judgment record, not an application or applicant",
     "since": "1959-01-01",
-    "cutoff": "2026-11-30",
-    "catalog_verified_at": "2026-11-30T17:12:50.335210+00:00",
+    "cutoff": "2026-12-01",
+    "catalog_verified_at": "2026-12-01T02:02:55.105881+00:00",
     "catalog_sha256": "f75bc29ea71f96d950fc681b44daa791d3aae381ae07bca1b7016ffb4c6601ca",
-    "catalog_content_sha256": "8584c1b0916cbc5180141dc7f97ee11d3ed248eecf921370d7d787995049b102",
+    "catalog_content_sha256": "1fd87e49c26a1ace937889542603dfe19c7a9c8f6eaa7be24649dc8c15018587",
     "translation_title_warnings": [
       "001-115493",
       "001-120188",
@@ -37086,7 +37086,7 @@
       "Production inventory": 29446,
       "Unavailable": 16
     },
-    "inventory_exported_at": "2026-11-30T17:16:03.495267+00:00",
+    "inventory_exported_at": "2026-12-01T02:05:24.585327+00:00",
     "paragraph_roles": {
       "footer": 29057,
       "signature": 35351,
