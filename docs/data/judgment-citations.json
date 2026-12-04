@@ -1,9 +1,9 @@
 {
   "schema_version": "judgment-citations-v1",
-  "generated_at": "2026-12-04T02:05:27.710439+00:00",
+  "generated_at": "2026-12-04T17:15:43.446016+00:00",
   "cutoff": "2026-12-04",
   "catalog_sha256": "3c69f882df5386a1d470e6beba296f0074eae81820a8166ab498fcc4086cb579",
-  "catalog_content_sha256": "60185884ebc98fbdda3a704fff28ba87ef05a095ef41ce82977443d8c57774fc",
+  "catalog_content_sha256": "cd61f9f7563ba8d3f5f9a463735db46bc2ab1ed5d38f8a254e5a1b3f0bd2a9af",
   "edges_sha256": "25336b593ad4584800022245e2125ffe0dbabe63fedb3768799221ebf691e3b0",
   "statistics_scope_sha256": "7163e59ec0e66fcafb47f8d6d13a55a782383298e7fa29ccfd1871bd67f939cc",
   "scope": "Judgments only, English-flagged catalog identities with verified French ECLI aliases. Counts use bilingual HUDOC citation metadata, not full-text extraction.",
@@ -20,9 +20,9 @@
       "chronology_conflict": 7,
       "excluded_document_type": 30807,
       "identifier_conflict": 701,
-      "resolved": 277176,
+      "resolved": 277177,
       "self_reference": 4,
-      "unresolved": 18009
+      "unresolved": 18008
     },
     "by_method": {
       "application_date": 143503,
@@ -294975,9 +294975,9 @@
         "chronology_conflict": 7,
         "excluded_document_type": 30807,
         "identifier_conflict": 701,
-        "resolved": 277176,
+        "resolved": 277177,
         "self_reference": 4,
-        "unresolved": 18009
+        "unresolved": 18008
       },
       "by_method": {
         "application_date": 143503,
