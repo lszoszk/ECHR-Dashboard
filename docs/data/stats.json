@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:13:20.363670+00:00",
+  "generated_at": "2026-12-09T02:03:49.142380+00:00",
   "source_file": "Verified HUDOC catalog + production text inventory + local ENG/FRE bundles",
   "schema_version": "echr-dashboard-v2",
   "parser_version": "2.0.0",
@@ -28,7 +28,7 @@
     "chamber_cases": 21226,
     "committee_cases": 7734,
     "other_cases": 0,
-    "key_cases": 1114,
+    "key_cases": 1115,
     "separate_opinion_cases": 3943,
     "cases_with_strasbourg_caselaw": 12109,
     "avg_strasbourg_citations_per_case": 5.912133749321758,
@@ -5273,11 +5273,11 @@
       ],
       [
         "2",
-        6148
+        6147
       ],
       [
         "Key cases",
-        1114
+        1115
       ],
       [
         "1",
@@ -8279,11 +8279,11 @@
       ],
       [
         "2",
-        6148
+        6147
       ],
       [
         "Key cases",
-        1114
+        1115
       ],
       [
         "1",
@@ -37068,10 +37068,10 @@
     ],
     "unit": "HUDOC judgment record, not an application or applicant",
     "since": "1959-01-01",
-    "cutoff": "2026-12-08",
-    "catalog_verified_at": "2026-12-08T17:12:19.512340+00:00",
+    "cutoff": "2026-12-09",
+    "catalog_verified_at": "2026-12-09T02:02:49.236209+00:00",
     "catalog_sha256": "404821855f7c89159df1e1c5557d67a3ac383c4fb01069bce314da75be9a0dae",
-    "catalog_content_sha256": "105c00ecf8ce9205917481c279d26a09b235782cd1343b93a3604a538ffa657d",
+    "catalog_content_sha256": "9e1ff953d74df057af4beea7f1e4dceb2a7c206be2d9223b03bc6419f0d75fd1",
     "translation_title_warnings": [
       "001-115493",
       "001-120188",
@@ -37094,7 +37094,7 @@
       "Production inventory": 29467,
       "Unavailable": 21
     },
-    "inventory_exported_at": "2026-12-08T17:12:45.714616+00:00",
+    "inventory_exported_at": "2026-12-09T02:03:18.509502+00:00",
     "paragraph_roles": {
       "footer": 29078,
       "signature": 35372,
