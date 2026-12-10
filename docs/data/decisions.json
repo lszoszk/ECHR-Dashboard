@@ -1,17 +1,17 @@
 {
   "schema_version": "decisions-v1",
-  "generated_at": "2026-12-08T17:14:33.971903+00:00",
+  "generated_at": "2026-12-10T17:16:08.330370+00:00",
   "source_db": "echr_search.db",
-  "cutoff": "10/11/2026",
+  "cutoff": "24/11/2026",
   "totals": {
-    "cases_all": 57857,
-    "judgments": 29467,
-    "judgments_official_english": 20189,
+    "cases_all": 57916,
+    "judgments": 29480,
+    "judgments_official_english": 20202,
     "machine_translations": 9278,
-    "decisions": 28373,
+    "decisions": 28419,
     "advisory_opinions": 17,
-    "decisions_with_text": 28373,
-    "decision_paragraphs": 2012017,
+    "decisions_with_text": 28419,
+    "decision_paragraphs": 2015198,
     "paragraphs_median": 47,
     "paragraphs_mean": 70.9,
     "first_year": 1986,
@@ -20,11 +20,11 @@
   "outcome_mix": [
     [
       "Struck out of the list, in whole or in part",
-      14172
+      14207
     ],
     [
       "Inadmissible",
-      9335
+      9346
     ],
     [
       "Partly inadmissible",
@@ -286,8 +286,8 @@
     ],
     [
       2026,
-      410,
-      348,
+      445,
+      359,
       0
     ]
   ],
@@ -446,13 +446,13 @@
     ],
     [
       2026,
-      767
+      813
     ]
   ],
   "by_state": [
     [
       "Poland",
-      3152
+      3155
     ],
     [
       "Russia",
@@ -464,35 +464,35 @@
     ],
     [
       "Romania",
-      2049
+      2050
     ],
     [
       "Ukraine",
-      1727
+      1730
+    ],
+    [
+      "Hungary",
+      1318
     ],
     [
       "United Kingdom",
       1315
     ],
     [
-      "Hungary",
-      1314
-    ],
-    [
       "Serbia",
-      1049
+      1050
     ],
     [
       "Croatia",
-      1003
+      1004
     ],
     [
       "Slovakia",
-      868
+      871
     ],
     [
       "Italy",
-      729
+      733
     ],
     [
       "Bulgaria",
@@ -504,11 +504,11 @@
     ],
     [
       "North Macedonia",
-      607
+      611
     ],
     [
       "Azerbaijan",
-      584
+      588
     ],
     [
       "Slovenia",
@@ -524,11 +524,11 @@
     ],
     [
       "Moldova",
-      465
+      466
     ],
     [
       "Sweden",
-      422
+      423
     ],
     [
       "Finland",
@@ -544,11 +544,11 @@
     ],
     [
       "Greece",
-      307
+      314
     ],
     [
       "Portugal",
-      282
+      283
     ],
     [
       "Latvia",
@@ -560,11 +560,11 @@
     ],
     [
       "Albania",
-      203
+      204
     ],
     [
       "Cyprus",
-      177
+      178
     ],
     [
       "Bosnia and Herzegovina",
@@ -572,11 +572,11 @@
     ],
     [
       "Armenia",
-      167
+      169
     ],
     [
       "Denmark",
-      164
+      166
     ],
     [
       "Norway",
@@ -592,7 +592,7 @@
     ],
     [
       "Spain",
-      116
+      117
     ],
     [
       "Montenegro",
@@ -631,11 +631,11 @@
       8
     ],
     [
-      "Moldova, Russia",
-      6
+      "Belgium",
+      7
     ],
     [
-      "Belgium",
+      "Moldova, Russia",
       6
     ],
     [
@@ -850,11 +850,11 @@
   "by_formation": [
     [
       "Court (Committee)",
-      15754
+      15797
     ],
     [
       "Court (Chamber)",
-      12587
+      12590
     ],
     [
       "Court (Grand Chamber)",
@@ -864,7 +864,7 @@
   "sections": [
     [
       "Merits",
-      872150
+      872901
     ],
     [
       "Circumstances",
@@ -872,11 +872,11 @@
     ],
     [
       "Header",
-      259912
+      260360
     ],
     [
       "Just Satisfaction",
-      233975
+      235405
     ],
     [
       "Subject Matter",
@@ -888,7 +888,7 @@
     ],
     [
       "Legal Framework",
-      12684
+      12875
     ],
     [
       "Procedure",
@@ -896,7 +896,7 @@
     ],
     [
       "Facts",
-      3645
+      4006
     ],
     [
       "Operative part",
@@ -912,7 +912,7 @@
     ]
   ],
   "article35": {
-    "with_any_tag": 7794,
+    "with_any_tag": 7805,
     "with_subground": 850,
     "subgrounds": [
       [
@@ -963,7 +963,7 @@
   },
   "caveats": {
     "published_only": "HUDOC's published decisions, not the Court's filtering of applications. Single-judge decisions, which dispose of most of the docket, are not published: every record here is a Committee, Chamber or Grand Chamber decision.",
-    "grounds_coverage": "A specific Article 35 sub-ground is coded for 850 of 28373 decisions. The grounds list is not a profile of all of them.",
+    "grounds_coverage": "A specific Article 35 sub-ground is coded for 850 of 28419 decisions. The grounds list is not a profile of all of them.",
     "unit": "HUDOC decision record, not an application or applicant.",
     "live_db": "Built from the live search corpus, not from the judgment catalog snapshot the rest of this page uses, so the two carry different build dates."
   }

@@ -1,39 +1,39 @@
 {
   "schema_version": "judgment-citations-v1",
-  "generated_at": "2026-12-10T02:06:09.371276+00:00",
+  "generated_at": "2026-12-10T17:15:32.941985+00:00",
   "cutoff": "2026-12-10",
-  "catalog_sha256": "e6fd6a33dbec4ba361361f2f7257ecd86ccbf6513afdb531f650deec54290cdf",
-  "catalog_content_sha256": "b26061ba3615f5b19ff6b138b9b3df2c1e113cb54ab11d1e5d0eb33a71f19deb",
-  "edges_sha256": "5387446040a78a0b2971e610929c1d5fd08bd66aafc5718f539c0021194ec74d",
-  "statistics_scope_sha256": "404821855f7c89159df1e1c5557d67a3ac383c4fb01069bce314da75be9a0dae",
+  "catalog_sha256": "9a81be3a7e7fe96027fc0552714f400333d4d685e6ea2628f1e7e8da593c769f",
+  "catalog_content_sha256": "76cc24cbdf2336ff20038837ed083d6b2184cd12365fc3ec942836c0bac6e7e1",
+  "edges_sha256": "8f8e69dd690088575273d934a395b5883d9c59aaabb22bd7f008247d7eca2265",
+  "statistics_scope_sha256": "d23fb75d2756412c9d50b4c6168f3cf0ab6545a85a86b1335817cd3e0ce03a11",
   "scope": "Judgments only, English-flagged catalog identities with verified French ECLI aliases. Counts use bilingual HUDOC citation metadata, not full-text extraction.",
   "coverage": {
-    "judgments": 29488,
-    "judgments_with_metadata": 12580,
+    "judgments": 29503,
+    "judgments_with_metadata": 12581,
     "metadata_versions_by_language": {
-      "ENG": 12109,
-      "FRE": 12367
+      "ENG": 12110,
+      "FRE": 12368
     },
-    "reference_observations": 348596,
+    "reference_observations": 348676,
     "by_status": {
-      "ambiguous": 21783,
+      "ambiguous": 21785,
       "chronology_conflict": 7,
-      "excluded_document_type": 30813,
-      "identifier_conflict": 701,
-      "resolved": 277305,
+      "excluded_document_type": 30825,
+      "identifier_conflict": 703,
+      "resolved": 277369,
       "self_reference": 4,
       "unresolved": 17983
     },
     "by_method": {
-      "application_date": 143591,
-      "application_title": 95929,
-      "explicit_non_judgment": 30813,
+      "application_date": 143629,
+      "application_title": 95947,
+      "explicit_non_judgment": 30825,
       "insufficient_identifiers": 848,
       "multiple_reference_dates": 318,
-      "title_date": 77097
+      "title_date": 77109
     },
-    "unique_edges": 141204,
-    "judgments_with_resolved_citations": 12238,
+    "unique_edges": 141237,
+    "judgments_with_resolved_citations": 12239,
     "identity_issues": [
       {
         "reason": "unpaired_french_identity",
@@ -80,6 +80,22 @@
         "ids": [
           "001-250443",
           "001-250818"
+        ]
+      },
+      {
+        "reason": "conflicting_identity",
+        "key": "ECLI:CE:ECHR:2026:1210JUD001612117",
+        "ids": [
+          "001-253945",
+          "001-254262"
+        ]
+      },
+      {
+        "reason": "unpaired_french_identity",
+        "key": "ECLI:CE:ECHR:2026:1210JUD003350318",
+        "ids": [
+          "001-253952",
+          "001-254259"
         ]
       },
       {
@@ -147,7 +163,7 @@
         "ENG",
         "FRE"
       ],
-      "cited_by_count": 793
+      "cited_by_count": 794
     },
     {
       "judgment_id": "ECLI:CE:ECHR:1999:0728JUD002580394",
@@ -189,7 +205,7 @@
         "ENG",
         "FRE"
       ],
-      "cited_by_count": 528
+      "cited_by_count": 529
     },
     {
       "judgment_id": "ECLI:CE:ECHR:1999:0325JUD002544494",
@@ -3817,6 +3833,7 @@
       "001-58332"
     ],
     "001-58559": [
+      "001-253953",
       "001-252629",
       "001-252381",
       "001-252190",
@@ -5810,6 +5827,7 @@
       "001-58067"
     ],
     "001-57506": [
+      "001-253953",
       "001-253649",
       "001-252750",
       "001-251027",
@@ -46191,28 +46209,33 @@
       "title": "BEKMEZC\u0130 AND OTHERS v. T\u00dcRK\u0130YE",
       "date": "2026-12-08",
       "ecli": "ECLI:CE:ECHR:2026:1208JUD000660322"
+    },
+    "001-253953": {
+      "title": "Q v. CROATIA",
+      "date": "2026-12-10",
+      "ecli": "ECLI:CE:ECHR:2026:1210JUD003849621"
     }
   },
   "with_extracted_appno": {
     "scope": "As above, plus application numbers HUDOC extracted from the full text of each judgment. A number resolves only when one earlier judgment in the catalog has that application; the citing judgment's own numbers are skipped and several judgments of one application stay ambiguous. Counts are lower bounds and the numbers carry no citation context.",
-    "edges_sha256": "e766735795023e6b87e7dff15d5dc5ec73c93a355805b541148ac097348e51cd",
+    "edges_sha256": "d849ad0bfe73ba629506dd5772bacab66580b0ad8df4c9562b256590ac1eaf68",
     "coverage": {
-      "judgments": 29488,
-      "judgments_with_metadata": 29453,
-      "judgments_with_extracted_application_numbers": 29417,
-      "reference_observations": 456059,
+      "judgments": 29503,
+      "judgments_with_metadata": 29468,
+      "judgments_with_extracted_application_numbers": 29432,
+      "reference_observations": 456245,
       "by_status": {
-        "ambiguous": 54336,
+        "ambiguous": 54356,
         "chronology_conflict": 1349,
-        "resolved": 258107,
-        "self_reference": 73834,
-        "unresolved": 68433
+        "resolved": 258212,
+        "self_reference": 73876,
+        "unresolved": 68452
       },
-      "unique_edges": 282341,
-      "edges_from_curated_list": 141204,
-      "edges_from_extracted_application": 234518,
-      "edges_in_both": 93381,
-      "judgments_with_resolved_citations": 27849,
+      "unique_edges": 282444,
+      "edges_from_curated_list": 141237,
+      "edges_from_extracted_application": 234611,
+      "edges_in_both": 93404,
+      "judgments_with_resolved_citations": 27864,
       "full_text_analyzed": false
     },
     "ranking": [
@@ -46260,9 +46283,9 @@
           "ENG",
           "FRE"
         ],
-        "cited_by_count": 1663,
-        "cited_by_curated_list": 793,
-        "cited_by_extracted_application": 1641
+        "cited_by_count": 1664,
+        "cited_by_curated_list": 794,
+        "cited_by_extracted_application": 1642
       },
       {
         "judgment_id": "ECLI:CE:ECHR:1999:0325JUD002544494",
@@ -46324,9 +46347,9 @@
           "ENG",
           "FRE"
         ],
-        "cited_by_count": 1050,
+        "cited_by_count": 1053,
         "cited_by_curated_list": 138,
-        "cited_by_extracted_application": 1046
+        "cited_by_extracted_application": 1049
       },
       {
         "judgment_id": "ECLI:CE:ECHR:2014:0717JUD004784808",
@@ -46340,9 +46363,9 @@
           "ENG",
           "FRE"
         ],
-        "cited_by_count": 1034,
+        "cited_by_count": 1040,
         "cited_by_curated_list": 298,
-        "cited_by_extracted_application": 1023
+        "cited_by_extracted_application": 1029
       },
       {
         "judgment_id": "ECLI:CE:ECHR:2002:0507JUD005949800",
@@ -46516,8 +46539,8 @@
           "ENG",
           "FRE"
         ],
-        "cited_by_count": 532,
-        "cited_by_curated_list": 528,
+        "cited_by_count": 533,
+        "cited_by_curated_list": 529,
         "cited_by_extracted_application": 7
       },
       {
@@ -53253,6 +53276,7 @@
         "001-59096"
       ],
       "001-58559": [
+        "001-253953",
         "001-253447",
         "001-252629",
         "001-252381",
@@ -58635,6 +58659,9 @@
         "001-58296"
       ],
       "001-108465": [
+        "001-253941",
+        "001-253942",
+        "001-253937",
         "001-253821",
         "001-253662",
         "001-253661",
@@ -59687,6 +59714,12 @@
         "001-111837"
       ],
       "001-145577": [
+        "001-253941",
+        "001-253946",
+        "001-253912",
+        "001-253943",
+        "001-253944",
+        "001-253942",
         "001-253918",
         "001-253838",
         "001-253836",
@@ -67520,6 +67553,7 @@
         "001-58587"
       ],
       "001-57506": [
+        "001-253953",
         "001-253649",
         "001-252750",
         "001-251027",
@@ -140105,6 +140139,46 @@
         "title": "KORKMAZ AND OTHERS v. T\u00dcRK\u0130YE",
         "date": "2026-12-08",
         "ecli": "ECLI:CE:ECHR:2026:1208JUD005738522"
+      },
+      "001-253937": {
+        "title": "\u0130NAM AND OTHERS v. T\u00dcRK\u0130YE",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD001560219"
+      },
+      "001-253942": {
+        "title": "NIKAS AND OTHERS v. GREECE",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD003057420"
+      },
+      "001-253944": {
+        "title": "ABBASOV v. AZERBAIJAN",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD003666516"
+      },
+      "001-253953": {
+        "title": "Q v. CROATIA",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD003849621"
+      },
+      "001-253943": {
+        "title": "LOBODIN AND OTHERS v. GREECE",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD004019922"
+      },
+      "001-253912": {
+        "title": "VUKELI\u0106 v. CROATIA",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD005313322"
+      },
+      "001-253946": {
+        "title": "MURADOV v. AZERBAIJAN",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD007681017"
+      },
+      "001-253941": {
+        "title": "JAND v. GREECE",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD008304717"
       }
     }
   },
@@ -140135,7 +140209,7 @@
         "date": "2003-05-06",
         "ecli": "ECLI:CE:ECHR:2003:0506JUD002630795",
         "collection": "GRANDCHAMBER",
-        "cited_by_count": 2739,
+        "cited_by_count": 2747,
         "cited_by_french_only": 6
       },
       {
@@ -140144,7 +140218,7 @@
         "date": "2000-04-06",
         "ecli": "ECLI:CE:ECHR:2000:0406JUD002677295",
         "collection": "GRANDCHAMBER",
-        "cited_by_count": 1787,
+        "cited_by_count": 1788,
         "cited_by_french_only": 427
       },
       {
@@ -140198,7 +140272,7 @@
         "date": "2012-01-10",
         "ecli": "ECLI:CE:ECHR:2012:0110JUD004252507",
         "collection": "CHAMBER",
-        "cited_by_count": 1261,
+        "cited_by_count": 1264,
         "cited_by_french_only": 82
       },
       {
@@ -140216,7 +140290,7 @@
         "date": "2014-07-17",
         "ecli": "ECLI:CE:ECHR:2014:0717JUD004784808",
         "collection": "GRANDCHAMBER",
-        "cited_by_count": 1147,
+        "cited_by_count": 1154,
         "cited_by_french_only": 110
       },
       {
@@ -140225,7 +140299,7 @@
         "date": "2018-03-20",
         "ecli": "ECLI:CE:ECHR:2018:0320JUD003768510",
         "collection": "GRANDCHAMBER",
-        "cited_by_count": 1129,
+        "cited_by_count": 1131,
         "cited_by_french_only": 200
       },
       {
@@ -140234,7 +140308,7 @@
         "date": "1978-01-18",
         "ecli": "ECLI:CE:ECHR:1978:0118JUD000531071",
         "collection": "CHAMBER",
-        "cited_by_count": 1116,
+        "cited_by_count": 1117,
         "cited_by_french_only": 92
       },
       {
@@ -140261,7 +140335,7 @@
         "date": "2014-03-25",
         "ecli": "ECLI:CE:ECHR:2014:0325JUD001715311",
         "collection": "GRANDCHAMBER",
-        "cited_by_count": 971,
+        "cited_by_count": 972,
         "cited_by_french_only": 162
       },
       {
@@ -148204,7 +148278,15 @@
         "001-59096"
       ],
       "001-61076": [
+        "001-253911",
         "001-253813",
+        "001-254185",
+        "001-254176",
+        "001-254169",
+        "001-254160",
+        "001-254150",
+        "001-254148",
+        "001-254112",
         "001-253984",
         "001-253976",
         "001-253975",
@@ -150945,6 +151027,7 @@
         "001-141417"
       ],
       "001-58559": [
+        "001-253953",
         "001-253447",
         "001-252629",
         "001-253088",
@@ -159795,6 +159878,9 @@
         "001-253159"
       ],
       "001-108465": [
+        "001-253942",
+        "001-253941",
+        "001-253937",
         "001-253821",
         "001-253663",
         "001-253662",
@@ -162222,6 +162308,13 @@
         "001-253321"
       ],
       "001-145577": [
+        "001-253946",
+        "001-253945",
+        "001-253944",
+        "001-253943",
+        "001-253942",
+        "001-253941",
+        "001-253912",
         "001-253918",
         "001-253838",
         "001-253836",
@@ -163371,6 +163464,7 @@
         "001-253840"
       ],
       "001-181591": [
+        "001-253945",
         "001-253821",
         "001-253818",
         "001-253816",
@@ -163380,6 +163474,7 @@
         "001-253949",
         "001-253651",
         "001-253649",
+        "001-254229",
         "001-253534",
         "001-253532",
         "001-254070",
@@ -164502,6 +164597,7 @@
         "001-248082"
       ],
       "001-57506": [
+        "001-253953",
         "001-253649",
         "001-252750",
         "001-251027",
@@ -167679,6 +167775,7 @@
         "001-58294"
       ],
       "001-142199": [
+        "001-253911",
         "001-253922",
         "001-253824",
         "001-253820",
@@ -247345,6 +247442,18 @@
         "ecli": "",
         "french_only": true
       },
+      "001-253911": {
+        "title": "G.M. AND E.M. v. ITALY",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD002785023",
+        "french_only": false
+      },
+      "001-253912": {
+        "title": "VUKELI\u0106 v. CROATIA",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD005313322",
+        "french_only": false
+      },
       "001-253918": {
         "title": "NESMIKH AND OTHERS v. RUSSIA AND UKRAINE",
         "date": "2026-12-08",
@@ -247357,10 +247466,58 @@
         "ecli": "ECLI:CE:ECHR:2026:1208JUD000660322",
         "french_only": false
       },
+      "001-253937": {
+        "title": "\u0130NAM AND OTHERS v. T\u00dcRK\u0130YE",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD001560219",
+        "french_only": false
+      },
+      "001-253941": {
+        "title": "JAND v. GREECE",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD008304717",
+        "french_only": false
+      },
+      "001-253942": {
+        "title": "NIKAS AND OTHERS v. GREECE",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD003057420",
+        "french_only": false
+      },
+      "001-253943": {
+        "title": "LOBODIN AND OTHERS v. GREECE",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD004019922",
+        "french_only": false
+      },
+      "001-253944": {
+        "title": "ABBASOV v. AZERBAIJAN",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD003666516",
+        "french_only": false
+      },
+      "001-253945": {
+        "title": "AHMADOVA v. AZERBAIJAN",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD001612117",
+        "french_only": false
+      },
+      "001-253946": {
+        "title": "MURADOV v. AZERBAIJAN",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD007681017",
+        "french_only": false
+      },
       "001-253949": {
         "title": "A.R. AND OTHERS v. POLAND",
         "date": "2026-11-24",
         "ecli": "ECLI:CE:ECHR:2026:1124JUD004212021",
+        "french_only": false
+      },
+      "001-253953": {
+        "title": "Q v. CROATIA",
+        "date": "2026-12-10",
+        "ecli": "ECLI:CE:ECHR:2026:1210JUD003849621",
         "french_only": false
       },
       "001-253954": {
@@ -247446,6 +247603,54 @@
         "date": "",
         "ecli": "",
         "french_only": true
+      },
+      "001-254112": {
+        "title": "VALENTE AND OTHERS v. ITALY",
+        "date": "2026-11-19",
+        "ecli": "ECLI:CE:ECHR:2026:1119DEC002779219",
+        "french_only": false
+      },
+      "001-254148": {
+        "title": "RISTESKI v. NORTH MACEDONIA",
+        "date": "2026-11-19",
+        "ecli": "ECLI:CE:ECHR:2026:1119DEC002280325",
+        "french_only": false
+      },
+      "001-254150": {
+        "title": "BOBOWICZ v. POLAND",
+        "date": "2026-11-19",
+        "ecli": "ECLI:CE:ECHR:2026:1119DEC000215223",
+        "french_only": false
+      },
+      "001-254160": {
+        "title": "BAJRI v. ALBANIA",
+        "date": "2026-11-19",
+        "ecli": "ECLI:CE:ECHR:2026:1119DEC002306123",
+        "french_only": false
+      },
+      "001-254169": {
+        "title": "JAFAROV AND OTHERS v. AZERBAIJAN",
+        "date": "2026-11-19",
+        "ecli": "ECLI:CE:ECHR:2026:1119DEC005178518",
+        "french_only": false
+      },
+      "001-254176": {
+        "title": "VOUTYRITSAS v. GREECE",
+        "date": "2026-11-19",
+        "ecli": "ECLI:CE:ECHR:2026:1119DEC002797019",
+        "french_only": false
+      },
+      "001-254185": {
+        "title": "F.P. v. ITALY",
+        "date": "2026-11-19",
+        "ecli": "ECLI:CE:ECHR:2026:1119DEC002784423",
+        "french_only": false
+      },
+      "001-254229": {
+        "title": "DOYEN SPORTS INVESTMENTS LIMITED v. PORTUGAL",
+        "date": "2026-11-17",
+        "ecli": "ECLI:CE:ECHR:2026:1117DEC000548121",
+        "french_only": false
       },
       "001-4527": {
         "title": "BIFL v. SWITZERLAND",
@@ -295023,32 +295228,32 @@
       }
     },
     "coverage": {
-      "judgments": 29488,
-      "judgments_with_metadata": 12580,
+      "judgments": 29503,
+      "judgments_with_metadata": 12581,
       "metadata_versions_by_language": {
-        "ENG": 12109,
-        "FRE": 12367
+        "ENG": 12110,
+        "FRE": 12368
       },
-      "reference_observations": 348596,
+      "reference_observations": 348676,
       "by_status": {
-        "ambiguous": 21783,
+        "ambiguous": 21785,
         "chronology_conflict": 7,
-        "excluded_document_type": 30813,
-        "identifier_conflict": 701,
-        "resolved": 277305,
+        "excluded_document_type": 30825,
+        "identifier_conflict": 703,
+        "resolved": 277369,
         "self_reference": 4,
         "unresolved": 17983
       },
       "by_method": {
-        "application_date": 143591,
-        "application_title": 95929,
-        "explicit_non_judgment": 30813,
+        "application_date": 143629,
+        "application_title": 95947,
+        "explicit_non_judgment": 30825,
         "insufficient_identifiers": 848,
         "multiple_reference_dates": 318,
-        "title_date": 77097
+        "title_date": 77109
       },
-      "unique_edges": 141204,
-      "judgments_with_resolved_citations": 12238,
+      "unique_edges": 141237,
+      "judgments_with_resolved_citations": 12239,
       "identity_issues": [
         {
           "reason": "unpaired_french_identity",
@@ -295098,6 +295303,22 @@
           ]
         },
         {
+          "reason": "conflicting_identity",
+          "key": "ECLI:CE:ECHR:2026:1210JUD001612117",
+          "ids": [
+            "001-253945",
+            "001-254262"
+          ]
+        },
+        {
+          "reason": "unpaired_french_identity",
+          "key": "ECLI:CE:ECHR:2026:1210JUD003350318",
+          "ids": [
+            "001-253952",
+            "001-254259"
+          ]
+        },
+        {
           "reason": "missing_ecli_unpaired",
           "key": "HUDOC:001-208317",
           "ids": [
@@ -295106,8 +295327,8 @@
         }
       ],
       "full_text_analyzed": false,
-      "cited_judgments": 15884,
-      "citation_pairs": 356108,
+      "cited_judgments": 15895,
+      "citation_pairs": 356352,
       "french_only_pairs": 59646
     }
   }
