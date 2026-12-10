@@ -1,9 +1,9 @@
 {
   "schema_version": "judgment-citations-v1",
-  "generated_at": "2026-12-09T02:04:32.118394+00:00",
-  "cutoff": "2026-12-09",
+  "generated_at": "2026-12-10T02:06:09.371276+00:00",
+  "cutoff": "2026-12-10",
   "catalog_sha256": "e6fd6a33dbec4ba361361f2f7257ecd86ccbf6513afdb531f650deec54290cdf",
-  "catalog_content_sha256": "9e1ff953d74df057af4beea7f1e4dceb2a7c206be2d9223b03bc6419f0d75fd1",
+  "catalog_content_sha256": "b26061ba3615f5b19ff6b138b9b3df2c1e113cb54ab11d1e5d0eb33a71f19deb",
   "edges_sha256": "5387446040a78a0b2971e610929c1d5fd08bd66aafc5718f539c0021194ec74d",
   "statistics_scope_sha256": "404821855f7c89159df1e1c5557d67a3ac383c4fb01069bce314da75be9a0dae",
   "scope": "Judgments only, English-flagged catalog identities with verified French ECLI aliases. Counts use bilingual HUDOC citation metadata, not full-text extraction.",
