@@ -1,9 +1,9 @@
 {
   "schema_version": "judgment-citations-v1",
-  "generated_at": "2026-12-11T17:15:17.319967+00:00",
-  "cutoff": "2026-12-11",
+  "generated_at": "2026-12-12T02:07:07.226662+00:00",
+  "cutoff": "2026-12-12",
   "catalog_sha256": "9a81be3a7e7fe96027fc0552714f400333d4d685e6ea2628f1e7e8da593c769f",
-  "catalog_content_sha256": "d72b81ecd461bfa578379f5e25a78e02cdda2bbcfebc6001e70f5ffcfff5ee7e",
+  "catalog_content_sha256": "f78ecfe64ca87ec217cee814398188eb1d4df94b2a79d0c665afdab3c7776859",
   "edges_sha256": "8f8e69dd690088575273d934a395b5883d9c59aaabb22bd7f008247d7eca2265",
   "statistics_scope_sha256": "d23fb75d2756412c9d50b4c6168f3cf0ab6545a85a86b1335817cd3e0ce03a11",
   "scope": "Judgments only, English-flagged catalog identities with verified French ECLI aliases. Counts use bilingual HUDOC citation metadata, not full-text extraction.",
@@ -46201,7 +46201,7 @@
       "ecli": "ECLI:CE:ECHR:2026:1203JUD006258317"
     },
     "001-254119": {
-      "title": "THE FOUNDATION OF THE GREEK CHURCH OF BALAT BALINO AND OTHERS v. T\u00dcRK\u0130YE",
+      "title": "FOUNDATION OF THE GREEK CHURCH OF BALAT BALINO AND OTHERS v. T\u00dcRK\u0130YE",
       "date": "2026-12-08",
       "ecli": "ECLI:CE:ECHR:2026:1208JUD000398421"
     },
