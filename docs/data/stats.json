@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-14T02:04:06.712942+00:00",
+  "generated_at": "2026-12-14T17:15:07.167220+00:00",
   "source_file": "Verified HUDOC catalog + production text inventory + local ENG/FRE bundles",
   "schema_version": "echr-dashboard-v2",
   "parser_version": "2.0.0",
   "summary": {
-    "total_cases": 29505,
+    "total_cases": 29506,
     "total_press_releases": 0,
     "total_other_documents": 0,
-    "input_record_count": 29505,
+    "input_record_count": 29506,
     "schema_version": "echr-dashboard-v2",
     "parser_version": "2.0.0",
-    "total_paragraphs": 4424463,
-    "dated_cases": 29505,
+    "total_paragraphs": 4429478,
+    "dated_cases": 29506,
     "undated_cases": 0,
     "date_range_label": "14 Nov 1960 \u2013 10 Dec 2026",
     "unique_countries": 47,
     "unique_articles": 287,
-    "avg_paragraphs_per_case": 150.08354816824965,
+    "avg_paragraphs_per_case": 150.13143980477224,
     "median_paragraphs_per_case": 109.0,
     "p90_paragraphs_per_case": 259.0,
     "min_paragraphs_per_case": 2,
     "max_paragraphs_per_case": 51650,
-    "violation_cases": 24209,
+    "violation_cases": 24210,
     "non_violation_cases": 4550,
-    "grand_chamber_share": 1.7895271987798678,
+    "grand_chamber_share": 1.7894665491764388,
     "grand_chamber_cases": 528,
-    "chamber_cases": 21227,
+    "chamber_cases": 21228,
     "committee_cases": 7750,
     "other_cases": 0,
     "key_cases": 1115,
     "separate_opinion_cases": 3943,
-    "cases_with_strasbourg_caselaw": 12110,
-    "avg_strasbourg_citations_per_case": 5.910083036773428,
+    "cases_with_strasbourg_caselaw": 12111,
+    "avg_strasbourg_citations_per_case": 5.910391106893513,
     "cases_with_domestic_law": 0,
     "cases_with_international_law": 0,
     "cases_with_rules_of_court": 896,
@@ -39,11 +39,11 @@
     "struck_out_cases": 1323,
     "procedural_aspect_cases": 2149,
     "substantive_aspect_cases": 3893,
-    "outcome_violation_only": 21977,
+    "outcome_violation_only": 21978,
     "outcome_non_violation_only": 2318,
     "outcome_both": 2232,
     "outcome_neither": 2978,
-    "cases_with_text": 29480
+    "cases_with_text": 29504
   },
   "article_analytics": {
     "method": "Primary article families; one judgment record per article and outcome bucket. Includes conjunction-related HUDOC tags, not necessarily standalone findings. Violation share = (violation-only + mixed) / judgments with either outcome tag. Untagged outcomes are excluded, not classified as non-violations.",
@@ -414,11 +414,11 @@
       },
       {
         "article": "41",
-        "referenced": 10416,
+        "referenced": 10417,
         "violation_only": 0,
         "non_violation_only": 0,
         "mixed": 0,
-        "without_outcome": 10416,
+        "without_outcome": 10417,
         "with_outcome": 0,
         "with_violation": 0,
         "violation_share": null
@@ -513,14 +513,14 @@
       },
       {
         "article": "P1-1",
-        "referenced": 4761,
-        "violation_only": 2328,
+        "referenced": 4762,
+        "violation_only": 2329,
         "non_violation_only": 208,
         "mixed": 46,
         "without_outcome": 2179,
-        "with_outcome": 2582,
-        "with_violation": 2374,
-        "violation_share": 0.919442292796282
+        "with_outcome": 2583,
+        "with_violation": 2375,
+        "violation_share": 0.9194734804490902
       },
       {
         "article": "P1-2",
@@ -2843,7 +2843,7 @@
       ],
       [
         "2026-12",
-        43
+        44
       ]
     ],
     "cases_by_year": [
@@ -3093,7 +3093,7 @@
       ],
       [
         "2026",
-        801
+        802
       ]
     ],
     "paragraphs_by_month": [
@@ -5219,15 +5219,15 @@
       ],
       [
         "2026-10",
-        14018
+        15302
       ],
       [
         "2026-11",
-        12450
+        14684
       ],
       [
         "2026-12",
-        5778
+        7275
       ]
     ],
     "chamber_breakdown": [
@@ -5237,7 +5237,7 @@
       ],
       [
         "Chamber",
-        21227
+        21228
       ],
       [
         "Committee",
@@ -5273,7 +5273,7 @@
       ],
       [
         "2",
-        6148
+        6149
       ],
       [
         "Key cases",
@@ -5287,7 +5287,7 @@
     "outcome_breakdown": [
       [
         "Violation only",
-        21977
+        21978
       ],
       [
         "Non-violation only",
@@ -5305,8 +5305,8 @@
     "separate_opinion_share_by_body": [
       [
         "Chamber",
-        16.54,
-        21227,
+        16.53,
+        21228,
         3510
       ],
       [
@@ -5752,7 +5752,7 @@
       ],
       [
         "2026",
-        666,
+        667,
         65,
         49,
         21
@@ -6625,7 +6625,7 @@
         ],
         [
           "2026",
-          134,
+          135,
           61,
           35,
           3
@@ -7590,7 +7590,7 @@
       [
         "2026",
         8,
-        233,
+        234,
         560
       ]
     ],
@@ -8025,9 +8025,9 @@
       [
         "2026",
         0,
-        103,
+        127,
         673,
-        25
+        2
       ]
     ]
   },
@@ -8043,7 +8043,7 @@
       ],
       [
         "Italy",
-        2760
+        2761
       ],
       [
         "Ukraine",
@@ -8125,7 +8125,7 @@
       ],
       [
         "41",
-        10416
+        10417
       ],
       [
         "3",
@@ -8133,7 +8133,7 @@
       ],
       [
         "P1-1",
-        4761
+        4762
       ],
       [
         "5",
@@ -8149,7 +8149,7 @@
       ],
       [
         "P1-1-1",
-        3429
+        3430
       ],
       [
         "8",
@@ -8199,7 +8199,7 @@
     "sections": [
       [
         "Merits",
-        1084422
+        1086004
       ],
       [
         "Circumstances of the Case",
@@ -8207,15 +8207,15 @@
       ],
       [
         "Appendix",
-        847983
+        848851
       ],
       [
         "Header",
-        435897
+        436313
       ],
       [
         "Legal Framework",
-        312654
+        312711
       ],
       [
         "Just Satisfaction",
@@ -8223,7 +8223,7 @@
       ],
       [
         "Operative Part",
-        252661
+        252854
       ],
       [
         "Procedure",
@@ -8231,7 +8231,7 @@
       ],
       [
         "Separate Opinion",
-        78123
+        78330
       ],
       [
         "Admissibility",
@@ -8243,7 +8243,7 @@
       ],
       [
         "Facts (unsegmented)",
-        4999
+        6691
       ],
       [
         "Summary",
@@ -8261,7 +8261,7 @@
     "originating_bodies_top": [
       [
         "Chamber",
-        21227
+        21228
       ],
       [
         "Committee",
@@ -8279,7 +8279,7 @@
       ],
       [
         "2",
-        6148
+        6149
       ],
       [
         "Key cases",
@@ -8413,9 +8413,9 @@
       ],
       [
         "P1-1",
-        2374,
+        2375,
         254,
-        2628
+        2629
       ],
       [
         "5-1",
@@ -8437,9 +8437,9 @@
       ],
       [
         "P1-1-1",
-        1620,
+        1621,
         170,
-        1790
+        1791
       ],
       [
         "10",
@@ -8641,12 +8641,12 @@
       ],
       [
         "Italy",
-        2760,
-        1950,
+        2761,
+        1951,
         96,
         103,
         611,
-        74.38,
+        74.39,
         363
       ],
       [
@@ -8943,12 +8943,12 @@
       ],
       [
         "Italy",
-        2760,
-        1950,
+        2761,
+        1951,
         96,
         103,
         611,
-        74.38,
+        74.39,
         363
       ],
       [
@@ -9398,7 +9398,7 @@
         "Turkey",
         "Italy"
       ],
-      "judgments": 11213
+      "judgments": 11214
     },
     "inadmissibility_grounds_top": [
       [
@@ -9593,7 +9593,7 @@
     "outcomes": [
       [
         "Violation only",
-        21977
+        21978
       ],
       [
         "Non-violation only",
@@ -10972,10 +10972,10 @@
         },
         "Italy": {
           "code": "ITA",
-          "total": 2760,
+          "total": 2761,
           "violation_rate": 74.4,
           "outcomes": {
-            "violation_only": 1950,
+            "violation_only": 1951,
             "non_violation_only": 96,
             "both": 103,
             "neither": 611
@@ -10989,8 +10989,8 @@
             ],
             [
               "P1-1",
-              205,
-              218
+              206,
+              219
             ],
             [
               "8",
@@ -11140,7 +11140,7 @@
             52,
             58,
             65,
-            92
+            93
           ]
         },
         "Cyprus": {
@@ -16842,41 +16842,41 @@
       "originating_body": 1.0,
       "importance": 1.0,
       "keywords": 0.0,
-      "separate_opinion": 0.9978308761226911,
-      "ecli": 0.999966107439417,
+      "separate_opinion": 0.9978309496373619,
+      "ecli": 0.9999661085880838,
       "hudoc_url": 1.0,
       "represented_by": 0.8569,
-      "strasbourg_caselaw": 0.41043890865954924,
+      "strasbourg_caselaw": 0.4104588897173456,
       "domestic_law": 0.0,
       "international_law": 0.0,
-      "rules_of_court": 0.03036773428232503,
+      "rules_of_court": 0.030366705076933505,
       "violation": 0.8205,
       "non-violation": 0.1542,
       "applicability": 0.0,
-      "conclusion": 0.9911201491272665,
+      "conclusion": 0.9911204500779502,
       "chamber_composed_of": 0.0,
-      "article_no": 0.9854600915099135,
-      "hudoc_kpthesaurus": 0.9848500254194205,
-      "strasbourg_caselaw_any_language": 0.42640230469411966,
-      "extracted_application_numbers": 0.9967463141840366
+      "article_no": 0.9854605842879415,
+      "hudoc_kpthesaurus": 0.9848505388734494,
+      "strasbourg_caselaw_any_language": 0.4264217447298854,
+      "extracted_application_numbers": 0.9967125330441267
     },
     "field_counts": {
-      "respondent_state": 29505,
-      "ecli": 29504,
-      "article_no": 29076,
-      "conclusion": 29243,
-      "originating_body": 29505,
-      "importance": 29505,
-      "hudoc_kpthesaurus": 29058,
-      "strasbourg_caselaw": 12110,
+      "respondent_state": 29506,
+      "ecli": 29505,
+      "article_no": 29077,
+      "conclusion": 29244,
+      "originating_body": 29506,
+      "importance": 29506,
+      "hudoc_kpthesaurus": 29059,
+      "strasbourg_caselaw": 12111,
       "rules_of_court": 896,
-      "separate_opinion": 29441,
-      "strasbourg_caselaw_any_language": 12581,
+      "separate_opinion": 29442,
+      "strasbourg_caselaw_any_language": 12582,
       "extracted_application_numbers": 29409
     }
   },
   "thesaurus_analytics": {
-    "cases_with_thesaurus": 29058,
+    "cases_with_thesaurus": 29059,
     "unique_terms": 492,
     "top_terms": [
       [
@@ -16885,7 +16885,7 @@
       ],
       [
         "(Art. 41) Just satisfaction",
-        10416
+        10417
       ],
       [
         "(Art. 6-1) Reasonable time",
@@ -16901,7 +16901,7 @@
       ],
       [
         "(Art. P1-1) Protection of property",
-        4760
+        4761
       ],
       [
         "(Art. 5) Right to liberty and security",
@@ -16937,7 +16937,7 @@
       ],
       [
         "(Art. P1-1-1) Peaceful enjoyment of possessions",
-        2821
+        2822
       ],
       [
         "(Art. 6-1) Access to court",
@@ -16945,15 +16945,15 @@
       ],
       [
         "(Art. 41) Non-pecuniary damage \u2013 award",
-        2448
+        2449
       ],
       [
         "(Art. 41) Non-pecuniary damage",
-        2399
+        2400
       ],
       [
         "(Art. 41) Pecuniary damage",
-        2304
+        2305
       ],
       [
         "(Art. 3) Inhuman treatment",
@@ -17083,7 +17083,7 @@
           "(Art. P1-1) Protection of property",
           "(Art. P1-1-1) Peaceful enjoyment of possessions"
         ],
-        2821
+        2822
       ],
       [
         [
@@ -17104,7 +17104,7 @@
           "(Art. 41) Just satisfaction",
           "(Art. 41) Non-pecuniary damage \u2013 award"
         ],
-        2448
+        2449
       ]
     ],
     "top_terms_by_country": {
@@ -17199,7 +17199,7 @@
         ],
         [
           "(Art. 41) Just satisfaction",
-          1572
+          1573
         ],
         [
           "(Art. 6-1) Reasonable time",
@@ -17211,11 +17211,11 @@
         ],
         [
           "(Art. P1-1) Protection of property",
-          659
+          660
         ],
         [
           "(Art. P1-1-1) Peaceful enjoyment of possessions",
-          464
+          465
         ],
         [
           "(Art. 6-1) Access to court",
@@ -19867,11 +19867,11 @@
       [
         "2026",
         320,
-        161,
+        162,
         81,
         96,
         162,
-        112,
+        113,
         144,
         65,
         98,
@@ -20079,7 +20079,7 @@
           180,
           140,
           163,
-          161
+          162
         ],
         "(Art. 6-1) Reasonable time": [
           0,
@@ -20331,7 +20331,7 @@
           99,
           99,
           137,
-          112
+          113
         ],
         "(Art. 5) Right to liberty and security": [
           1,
@@ -20898,7 +20898,7 @@
           92,
           78,
           120,
-          101
+          102
         ],
         "(Art. 6-1) Access to court": [
           0,
@@ -21024,7 +21024,7 @@
           177,
           140,
           158,
-          160
+          161
         ],
         "(Art. 41) Non-pecuniary damage": [
           0,
@@ -21087,7 +21087,7 @@
           169,
           134,
           155,
-          151
+          152
         ],
         "(Art. 41) Pecuniary damage": [
           0,
@@ -21150,7 +21150,7 @@
           143,
           104,
           119,
-          105
+          106
         ],
         "(Art. 3) Inhuman treatment": [
           0,
@@ -25182,7 +25182,7 @@
           10,
           5,
           16,
-          7
+          8
         ],
         "(Art. 9) Freedom of thought, conscience and religion": [
           0,
@@ -27767,6 +27767,69 @@
           7,
           3
         ],
+        "#542": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          36,
+          4,
+          6,
+          3,
+          3,
+          5,
+          1,
+          3,
+          2,
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          3,
+          1,
+          5,
+          3,
+          3,
+          3
+        ],
         "#387": [
           0,
           0,
@@ -27892,69 +27955,6 @@
           19,
           4,
           3
-        ],
-        "#542": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          15,
-          36,
-          4,
-          6,
-          3,
-          3,
-          5,
-          1,
-          3,
-          2,
-          1,
-          2,
-          1,
-          1,
-          3,
-          1,
-          3,
-          1,
-          5,
-          3,
-          3,
-          2
         ],
         "#358": [
           0,
@@ -36531,7 +36531,7 @@
     "clause_breakdown": [
       [
         "Violation finding",
-        39028
+        39029
       ],
       [
         "Non-pecuniary damage awarded",
@@ -36555,7 +36555,7 @@
       ],
       [
         "Just satisfaction other",
-        3150
+        3152
       ],
       [
         "Preliminary objection rejected",
@@ -36583,7 +36583,7 @@
       ],
       [
         "Pecuniary damage other",
-        495
+        496
       ],
       [
         "Just satisfaction reserved",
@@ -36603,7 +36603,7 @@
       ],
       [
         "Non-pecuniary damage other",
-        63
+        64
       ],
       [
         "Costs & expenses other",
@@ -37047,7 +37047,7 @@
       ],
       [
         "2026",
-        714,
+        715,
         114,
         134,
         64
@@ -37069,9 +37069,9 @@
     "unit": "HUDOC judgment record, not an application or applicant",
     "since": "1959-01-01",
     "cutoff": "2026-12-14",
-    "catalog_verified_at": "2026-12-14T02:03:10.136815+00:00",
-    "catalog_sha256": "d23fb75d2756412c9d50b4c6168f3cf0ab6545a85a86b1335817cd3e0ce03a11",
-    "catalog_content_sha256": "2c7c0da0df759cb898884f0e0a57c89f71a8142212cb176e701d17967dfeabe9",
+    "catalog_verified_at": "2026-12-14T17:13:46.158352+00:00",
+    "catalog_sha256": "8b172eda8124570b078c974f7fbf17b8fc0708e871c661d4010eae48871b5c16",
+    "catalog_content_sha256": "eb977a571e1a5dd190dc91403a0df830b84b022b786282e7d78243b7c3eb3cbf",
     "translation_title_warnings": [
       "001-115493",
       "001-120188",
@@ -37087,28 +37087,28 @@
   },
   "text_coverage": {
     "by_language": {
-      "FRE": 9283,
+      "FRE": 9307,
       "Unknown": 20197
     },
     "by_origin": {
-      "Production inventory": 29480,
-      "Unavailable": 25
+      "Production inventory": 29504,
+      "Unavailable": 2
     },
-    "inventory_exported_at": "2026-12-14T02:03:36.179660+00:00",
+    "inventory_exported_at": "2026-12-14T17:14:33.514206+00:00",
     "paragraph_roles": {
-      "footer": 29091,
-      "signature": 35388,
-      "heading": 309460,
-      "paragraph": 1981779,
-      "metadata": 218469,
-      "quote": 414782,
-      "operative_list": 206118,
+      "footer": 29115,
+      "signature": 35412,
+      "heading": 310091,
+      "paragraph": 1984203,
+      "metadata": 218699,
+      "quote": 415516,
+      "operative_list": 206277,
       "heading_h0": 95614,
       "heading_h1": 90956,
       "heading_h2": 132914,
       "heading_h3": 65906,
       "heading_h4": 49219,
-      "table_cell": 794767
+      "table_cell": 795556
     },
     "note": "Production text language is unknown unless explicitly recorded. Counts include nonempty parser/index rows, not only numbered paragraphs. Local French section labels still require source-exact QA."
   }
