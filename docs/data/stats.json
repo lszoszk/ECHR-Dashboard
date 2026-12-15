@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-15T02:05:11.512619+00:00",
+  "generated_at": "2026-12-15T17:14:37.209209+00:00",
   "source_file": "Verified HUDOC catalog + production text inventory + local ENG/FRE bundles",
   "schema_version": "echr-dashboard-v2",
   "parser_version": "2.0.0",
   "summary": {
-    "total_cases": 29506,
+    "total_cases": 29523,
     "total_press_releases": 0,
     "total_other_documents": 0,
-    "input_record_count": 29506,
+    "input_record_count": 29523,
     "schema_version": "echr-dashboard-v2",
     "parser_version": "2.0.0",
-    "total_paragraphs": 4429478,
-    "dated_cases": 29506,
+    "total_paragraphs": 4433365,
+    "dated_cases": 29523,
     "undated_cases": 0,
-    "date_range_label": "14 Nov 1960 \u2013 10 Dec 2026",
+    "date_range_label": "14 Nov 1960 \u2013 15 Dec 2026",
     "unique_countries": 47,
-    "unique_articles": 287,
-    "avg_paragraphs_per_case": 150.13143980477224,
+    "unique_articles": 288,
+    "avg_paragraphs_per_case": 150.17665390738796,
     "median_paragraphs_per_case": 109.0,
     "p90_paragraphs_per_case": 259.0,
     "min_paragraphs_per_case": 2,
     "max_paragraphs_per_case": 51650,
-    "violation_cases": 24210,
-    "non_violation_cases": 4550,
-    "grand_chamber_share": 1.7894665491764388,
+    "violation_cases": 24226,
+    "non_violation_cases": 4553,
+    "grand_chamber_share": 1.7884361345391726,
     "grand_chamber_cases": 528,
-    "chamber_cases": 21228,
-    "committee_cases": 7750,
+    "chamber_cases": 21235,
+    "committee_cases": 7760,
     "other_cases": 0,
     "key_cases": 1115,
-    "separate_opinion_cases": 3943,
-    "cases_with_strasbourg_caselaw": 12111,
-    "avg_strasbourg_citations_per_case": 5.910391106893513,
+    "separate_opinion_cases": 3946,
+    "cases_with_strasbourg_caselaw": 12116,
+    "avg_strasbourg_citations_per_case": 5.912813738441216,
     "cases_with_domestic_law": 0,
     "cases_with_international_law": 0,
-    "cases_with_rules_of_court": 896,
+    "cases_with_rules_of_court": 897,
     "inadmissible_cases": 3108,
     "struck_out_cases": 1323,
-    "procedural_aspect_cases": 2149,
-    "substantive_aspect_cases": 3893,
-    "outcome_violation_only": 21978,
-    "outcome_non_violation_only": 2318,
-    "outcome_both": 2232,
+    "procedural_aspect_cases": 2150,
+    "substantive_aspect_cases": 3894,
+    "outcome_violation_only": 21992,
+    "outcome_non_violation_only": 2319,
+    "outcome_both": 2234,
     "outcome_neither": 2978,
-    "cases_with_text": 29504
+    "cases_with_text": 29521
   },
   "article_analytics": {
     "method": "Primary article families; one judgment record per article and outcome bucket. Includes conjunction-related HUDOC tags, not necessarily standalone findings. Violation share = (violation-only + mixed) / judgments with either outcome tag. Untagged outcomes are excluded, not classified as non-violations.",
@@ -62,25 +62,25 @@
       },
       {
         "article": "2",
-        "referenced": 1484,
-        "violation_only": 988,
+        "referenced": 1485,
+        "violation_only": 989,
         "non_violation_only": 176,
         "mixed": 196,
         "without_outcome": 124,
-        "with_outcome": 1360,
-        "with_violation": 1184,
-        "violation_share": 0.8705882352941177
+        "with_outcome": 1361,
+        "with_violation": 1185,
+        "violation_share": 0.8706833210874357
       },
       {
         "article": "3",
-        "referenced": 4916,
-        "violation_only": 3699,
+        "referenced": 4919,
+        "violation_only": 3702,
         "non_violation_only": 465,
         "mixed": 505,
         "without_outcome": 247,
-        "with_outcome": 4669,
-        "with_violation": 4204,
-        "violation_share": 0.9004069393874491
+        "with_outcome": 4672,
+        "with_violation": 4207,
+        "violation_share": 0.900470890410959
       },
       {
         "article": "4",
@@ -95,47 +95,47 @@
       },
       {
         "article": "5",
-        "referenced": 4646,
-        "violation_only": 3767,
+        "referenced": 4650,
+        "violation_only": 3771,
         "non_violation_only": 288,
         "mixed": 349,
         "without_outcome": 242,
-        "with_outcome": 4404,
-        "with_violation": 4116,
-        "violation_share": 0.9346049046321526
+        "with_outcome": 4408,
+        "with_violation": 4120,
+        "violation_share": 0.9346642468239564
       },
       {
         "article": "6",
-        "referenced": 15560,
-        "violation_only": 12812,
+        "referenced": 15563,
+        "violation_only": 12815,
         "non_violation_only": 1067,
         "mixed": 364,
         "without_outcome": 1317,
-        "with_outcome": 14243,
-        "with_violation": 13176,
-        "violation_share": 0.9250860071614126
+        "with_outcome": 14246,
+        "with_violation": 13179,
+        "violation_share": 0.9251017829566194
       },
       {
         "article": "7",
-        "referenced": 188,
+        "referenced": 189,
         "violation_only": 71,
-        "non_violation_only": 78,
+        "non_violation_only": 79,
         "mixed": 7,
         "without_outcome": 32,
-        "with_outcome": 156,
+        "with_outcome": 157,
         "with_violation": 78,
-        "violation_share": 0.5
+        "violation_share": 0.4968152866242038
       },
       {
         "article": "8",
-        "referenced": 3322,
-        "violation_only": 2280,
-        "non_violation_only": 603,
-        "mixed": 146,
+        "referenced": 3330,
+        "violation_only": 2286,
+        "non_violation_only": 604,
+        "mixed": 147,
         "without_outcome": 293,
-        "with_outcome": 3029,
-        "with_violation": 2426,
-        "violation_share": 0.8009243974909211
+        "with_outcome": 3037,
+        "with_violation": 2433,
+        "violation_share": 0.8011195258478762
       },
       {
         "article": "9",
@@ -194,14 +194,14 @@
       },
       {
         "article": "14",
-        "referenced": 1081,
-        "violation_only": 383,
+        "referenced": 1083,
+        "violation_only": 385,
         "non_violation_only": 323,
         "mixed": 27,
         "without_outcome": 348,
-        "with_outcome": 733,
-        "with_violation": 410,
-        "violation_share": 0.5593451568894953
+        "with_outcome": 735,
+        "with_violation": 412,
+        "violation_share": 0.5605442176870749
       },
       {
         "article": "15",
@@ -238,14 +238,14 @@
       },
       {
         "article": "18",
-        "referenced": 131,
-        "violation_only": 39,
+        "referenced": 132,
+        "violation_only": 40,
         "non_violation_only": 44,
         "mixed": 0,
         "without_outcome": 48,
-        "with_outcome": 83,
-        "with_violation": 39,
-        "violation_share": 0.46987951807228917
+        "with_outcome": 84,
+        "with_violation": 40,
+        "violation_share": 0.47619047619047616
       },
       {
         "article": "19",
@@ -359,11 +359,11 @@
       },
       {
         "article": "35",
-        "referenced": 3816,
+        "referenced": 3817,
         "violation_only": 0,
         "non_violation_only": 0,
         "mixed": 0,
-        "without_outcome": 3816,
+        "without_outcome": 3817,
         "with_outcome": 0,
         "with_violation": 0,
         "violation_share": null
@@ -381,11 +381,11 @@
       },
       {
         "article": "37",
-        "referenced": 1287,
+        "referenced": 1288,
         "violation_only": 0,
         "non_violation_only": 0,
         "mixed": 0,
-        "without_outcome": 1287,
+        "without_outcome": 1288,
         "with_outcome": 0,
         "with_violation": 0,
         "violation_share": null
@@ -414,11 +414,11 @@
       },
       {
         "article": "41",
-        "referenced": 10417,
+        "referenced": 10420,
         "violation_only": 0,
         "non_violation_only": 0,
         "mixed": 0,
-        "without_outcome": 10417,
+        "without_outcome": 10420,
         "with_outcome": 0,
         "with_violation": 0,
         "violation_share": null
@@ -513,14 +513,14 @@
       },
       {
         "article": "P1-1",
-        "referenced": 4762,
-        "violation_only": 2329,
+        "referenced": 4768,
+        "violation_only": 2334,
         "non_violation_only": 208,
-        "mixed": 46,
+        "mixed": 47,
         "without_outcome": 2179,
-        "with_outcome": 2583,
-        "with_violation": 2375,
-        "violation_share": 0.9194734804490902
+        "with_outcome": 2589,
+        "with_violation": 2381,
+        "violation_share": 0.9196601004248744
       },
       {
         "article": "P1-2",
@@ -535,14 +535,14 @@
       },
       {
         "article": "P1-3",
-        "referenced": 205,
-        "violation_only": 111,
+        "referenced": 206,
+        "violation_only": 112,
         "non_violation_only": 24,
         "mixed": 1,
         "without_outcome": 69,
-        "with_outcome": 136,
-        "with_violation": 112,
-        "violation_share": 0.8235294117647058
+        "with_outcome": 137,
+        "with_violation": 113,
+        "violation_share": 0.8248175182481752
       },
       {
         "article": "P1-4",
@@ -557,14 +557,14 @@
       },
       {
         "article": "P4-2",
-        "referenced": 171,
-        "violation_only": 82,
+        "referenced": 175,
+        "violation_only": 86,
         "non_violation_only": 11,
         "mixed": 7,
         "without_outcome": 71,
-        "with_outcome": 100,
-        "with_violation": 89,
-        "violation_share": 0.89
+        "with_outcome": 104,
+        "with_violation": 93,
+        "violation_share": 0.8942307692307693
       },
       {
         "article": "P4-3",
@@ -2843,7 +2843,7 @@
       ],
       [
         "2026-12",
-        44
+        61
       ]
     ],
     "cases_by_year": [
@@ -3093,7 +3093,7 @@
       ],
       [
         "2026",
-        802
+        819
       ]
     ],
     "paragraphs_by_month": [
@@ -5227,7 +5227,7 @@
       ],
       [
         "2026-12",
-        7275
+        11162
       ]
     ],
     "chamber_breakdown": [
@@ -5237,11 +5237,11 @@
       ],
       [
         "Chamber",
-        21228
+        21235
       ],
       [
         "Committee",
-        7750
+        7760
       ],
       [
         "Other",
@@ -5269,11 +5269,11 @@
     "importance_breakdown": [
       [
         "3",
-        21155
+        21167
       ],
       [
         "2",
-        6149
+        6154
       ],
       [
         "Key cases",
@@ -5287,15 +5287,15 @@
     "outcome_breakdown": [
       [
         "Violation only",
-        21978
+        21992
       ],
       [
         "Non-violation only",
-        2318
+        2319
       ],
       [
         "Both",
-        2232
+        2234
       ],
       [
         "Neither",
@@ -5305,14 +5305,14 @@
     "separate_opinion_share_by_body": [
       [
         "Chamber",
-        16.53,
-        21228,
-        3510
+        16.54,
+        21235,
+        3513
       ],
       [
         "Committee",
         0.0,
-        7750,
+        7760,
         0
       ],
       [
@@ -5752,9 +5752,9 @@
       ],
       [
         "2026",
-        667,
-        65,
-        49,
+        681,
+        66,
+        51,
         21
       ]
     ],
@@ -6625,9 +6625,9 @@
         ],
         [
           "2026",
-          135,
-          61,
-          35,
+          140,
+          62,
+          36,
           3
         ]
       ],
@@ -7061,9 +7061,9 @@
         ],
         [
           "2026",
-          528,
+          537,
           3,
-          12,
+          13,
           17
         ]
       ]
@@ -7216,8 +7216,8 @@
       ],
       [
         "2026",
-        96,
-        142
+        97,
+        143
       ]
     ],
     "chambers_by_year": [
@@ -7590,8 +7590,8 @@
       [
         "2026",
         8,
-        234,
-        560
+        241,
+        570
       ]
     ],
     "text_languages_by_year": [
@@ -8025,8 +8025,8 @@
       [
         "2026",
         0,
-        127,
-        673,
+        128,
+        689,
         2
       ]
     ]
@@ -8035,11 +8035,11 @@
     "countries_top": [
       [
         "Russia",
-        4255
+        4259
       ],
       [
         "Turkey",
-        4198
+        4202
       ],
       [
         "Italy",
@@ -8091,7 +8091,7 @@
       ],
       [
         "Azerbaijan",
-        437
+        439
       ],
       [
         "Austria",
@@ -8117,27 +8117,27 @@
     "articles_top": [
       [
         "6",
-        15560
+        15563
       ],
       [
         "6-1",
-        13716
+        13719
       ],
       [
         "41",
-        10417
+        10420
       ],
       [
         "3",
-        4916
+        4919
       ],
       [
         "P1-1",
-        4762
+        4768
       ],
       [
         "5",
-        4646
+        4650
       ],
       [
         "13",
@@ -8145,19 +8145,19 @@
       ],
       [
         "35",
-        3816
+        3817
       ],
       [
         "P1-1-1",
-        3430
+        3436
       ],
       [
         "8",
-        3322
+        3330
       ],
       [
         "8-1",
-        2954
+        2962
       ],
       [
         "29",
@@ -8169,11 +8169,11 @@
       ],
       [
         "35-1",
-        2378
+        2379
       ],
       [
         "5-1",
-        2309
+        2312
       ],
       [
         "5-3",
@@ -8189,7 +8189,7 @@
       ],
       [
         "2",
-        1484
+        1485
       ],
       [
         "5-4",
@@ -8199,7 +8199,7 @@
     "sections": [
       [
         "Merits",
-        1086004
+        1086840
       ],
       [
         "Circumstances of the Case",
@@ -8207,23 +8207,23 @@
       ],
       [
         "Appendix",
-        848851
+        850436
       ],
       [
         "Header",
-        436313
+        436631
       ],
       [
         "Legal Framework",
-        312711
+        312986
       ],
       [
         "Just Satisfaction",
-        288431
+        288533
       ],
       [
         "Operative Part",
-        252854
+        253028
       ],
       [
         "Procedure",
@@ -8231,7 +8231,7 @@
       ],
       [
         "Separate Opinion",
-        78330
+        78454
       ],
       [
         "Admissibility",
@@ -8243,7 +8243,7 @@
       ],
       [
         "Facts (unsegmented)",
-        6691
+        7164
       ],
       [
         "Summary",
@@ -8261,11 +8261,11 @@
     "originating_bodies_top": [
       [
         "Chamber",
-        21228
+        21235
       ],
       [
         "Committee",
-        7750
+        7760
       ],
       [
         "Grand Chamber",
@@ -8275,11 +8275,11 @@
     "importance_distribution": [
       [
         "3",
-        21155
+        21167
       ],
       [
         "2",
-        6149
+        6154
       ],
       [
         "Key cases",
@@ -8327,7 +8327,7 @@
       ],
       [
         "Centre for Legal Resources on behalf of Valentin C\u00e2mpeanu v. Romania [GC], no. 47848/08, \u00a7 156, ECHR 2014",
-        133
+        134
       ],
       [
         "Nikolova v. Bulgaria [GC], no. 31195/96, \u00a7 79, ECHR 1999-II",
@@ -8377,27 +8377,27 @@
     "article_outcomes_top": [
       [
         "6",
-        13176,
+        13179,
         1431,
-        14607
+        14610
       ],
       [
         "6-1",
-        11442,
+        11445,
         1232,
-        12674
+        12677
       ],
       [
         "3",
-        4204,
+        4207,
         970,
-        5174
+        5177
       ],
       [
         "5",
-        4116,
+        4120,
         637,
-        4753
+        4757
       ],
       [
         "13",
@@ -8407,27 +8407,27 @@
       ],
       [
         "8",
-        2426,
-        749,
-        3175
+        2433,
+        751,
+        3184
       ],
       [
         "P1-1",
-        2375,
-        254,
-        2629
+        2381,
+        255,
+        2636
       ],
       [
         "5-1",
-        1874,
+        1877,
         323,
-        2197
+        2200
       ],
       [
         "8-1",
-        1622,
-        470,
-        2092
+        1629,
+        472,
+        2101
       ],
       [
         "5-3",
@@ -8437,9 +8437,9 @@
       ],
       [
         "P1-1-1",
-        1621,
-        170,
-        1791
+        1627,
+        171,
+        1798
       ],
       [
         "10",
@@ -8449,9 +8449,9 @@
       ],
       [
         "2",
-        1184,
+        1185,
         372,
-        1556
+        1557
       ],
       [
         "5-4",
@@ -8467,9 +8467,9 @@
       ],
       [
         "2-1",
-        754,
+        755,
         216,
-        970
+        971
       ],
       [
         "11",
@@ -8491,9 +8491,9 @@
       ],
       [
         "14",
-        410,
+        412,
         350,
-        760
+        762
       ]
     ],
     "article_violation_rates_top": [
@@ -8621,8 +8621,8 @@
     "state_outcomes_top": [
       [
         "Russia",
-        4255,
-        3576,
+        4259,
+        3580,
         119,
         464,
         96,
@@ -8631,12 +8631,12 @@
       ],
       [
         "Turkey",
-        4198,
-        2905,
+        4202,
+        2909,
         115,
         368,
         810,
-        77.97,
+        77.99,
         225
       ],
       [
@@ -8761,12 +8761,12 @@
       ],
       [
         "Azerbaijan",
-        437,
-        375,
+        439,
+        377,
         6,
         34,
         22,
-        93.59,
+        93.62,
         3
       ],
       [
@@ -8861,12 +8861,12 @@
       ],
       [
         "Switzerland",
-        264,
+        265,
         145,
-        91,
+        92,
         18,
         10,
-        61.74,
+        61.51,
         5
       ],
       [
@@ -8881,12 +8881,12 @@
       ],
       [
         "North Macedonia",
-        230,
-        190,
+        231,
+        191,
         15,
         15,
         10,
-        89.13,
+        89.18,
         3
       ],
       [
@@ -8900,6 +8900,16 @@
         19
       ],
       [
+        "Georgia",
+        200,
+        122,
+        30,
+        43,
+        5,
+        82.5,
+        1
+      ],
+      [
         "Finland",
         199,
         115,
@@ -8908,23 +8918,13 @@
         17,
         70.85,
         9
-      ],
-      [
-        "Georgia",
-        197,
-        120,
-        30,
-        42,
-        5,
-        82.23,
-        1
       ]
     ],
     "state_outcomes_all": [
       [
         "Russia",
-        4255,
-        3576,
+        4259,
+        3580,
         119,
         464,
         96,
@@ -8933,12 +8933,12 @@
       ],
       [
         "Turkey",
-        4198,
-        2905,
+        4202,
+        2909,
         115,
         368,
         810,
-        77.97,
+        77.99,
         225
       ],
       [
@@ -9063,12 +9063,12 @@
       ],
       [
         "Azerbaijan",
-        437,
-        375,
+        439,
+        377,
         6,
         34,
         22,
-        93.59,
+        93.62,
         3
       ],
       [
@@ -9163,12 +9163,12 @@
       ],
       [
         "Switzerland",
-        264,
+        265,
         145,
-        91,
+        92,
         18,
         10,
-        61.74,
+        61.51,
         5
       ],
       [
@@ -9183,12 +9183,12 @@
       ],
       [
         "North Macedonia",
-        230,
-        190,
+        231,
+        191,
         15,
         15,
         10,
-        89.13,
+        89.18,
         3
       ],
       [
@@ -9202,6 +9202,16 @@
         19
       ],
       [
+        "Georgia",
+        200,
+        122,
+        30,
+        43,
+        5,
+        82.5,
+        1
+      ],
+      [
         "Finland",
         199,
         115,
@@ -9210,16 +9220,6 @@
         17,
         70.85,
         9
-      ],
-      [
-        "Georgia",
-        197,
-        120,
-        30,
-        42,
-        5,
-        82.23,
-        1
       ],
       [
         "Latvia",
@@ -9243,12 +9243,12 @@
       ],
       [
         "Albania",
-        165,
+        166,
         130,
         10,
-        16,
+        17,
         9,
-        88.48,
+        88.55,
         3
       ],
       [
@@ -9283,12 +9283,12 @@
       ],
       [
         "Denmark",
-        87,
-        30,
+        88,
+        31,
         42,
         3,
         12,
-        37.93,
+        38.64,
         11
       ],
       [
@@ -9398,7 +9398,7 @@
         "Turkey",
         "Italy"
       ],
-      "judgments": 11214
+      "judgments": 11222
     },
     "inadmissibility_grounds_top": [
       [
@@ -9493,11 +9493,11 @@
         "Salman v. Turkey [GC], no. 21986/93, \u00a7 100, ECHR 2000-VII",
         147,
         0.08,
-        1.53
+        1.52
       ],
       [
         "Centre for Legal Resources on behalf of Valentin C\u00e2mpeanu v. Romania [GC], no. 47848/08, \u00a7 156, ECHR 2014",
-        133,
+        134,
         0.08,
         1.6
       ],
@@ -9543,7 +9543,7 @@
       ],
       [
         "Centre for Legal Resources on behalf of Valentin C\u00e2mpeanu v. Romania [GC], no. 47848/08, \u00a7 156, ECHR 2014",
-        133
+        134
       ],
       [
         "Nikolova v. Bulgaria [GC], no. 31195/96, \u00a7 79, ECHR 1999-II",
@@ -9593,15 +9593,15 @@
     "outcomes": [
       [
         "Violation only",
-        21978
+        21992
       ],
       [
         "Non-violation only",
-        2318
+        2319
       ],
       [
         "Both",
-        2232
+        2234
       ],
       [
         "Neither",
@@ -9861,10 +9861,10 @@
         },
         "Turkey": {
           "code": "TUR",
-          "total": 4198,
+          "total": 4202,
           "violation_rate": 78.0,
           "outcomes": {
-            "violation_only": 2905,
+            "violation_only": 2909,
             "non_violation_only": 115,
             "both": 368,
             "neither": 810
@@ -9873,13 +9873,13 @@
           "articles": [
             [
               "6",
-              1582,
-              1638
+              1583,
+              1639
             ],
             [
               "5",
-              576,
-              613
+              577,
+              614
             ],
             [
               "10",
@@ -9908,8 +9908,8 @@
             ],
             [
               "8",
-              187,
-              223
+              188,
+              224
             ],
             [
               "11",
@@ -9933,8 +9933,8 @@
             ],
             [
               "P1-3",
-              13,
-              17
+              14,
+              18
             ],
             [
               "18",
@@ -10044,7 +10044,7 @@
             78,
             73,
             74,
-            73
+            77
           ]
         },
         "Armenia": {
@@ -10207,10 +10207,10 @@
         },
         "Russia": {
           "code": "RUS",
-          "total": 4255,
-          "violation_rate": 94.9,
+          "total": 4259,
+          "violation_rate": 95.0,
           "outcomes": {
-            "violation_only": 3576,
+            "violation_only": 3580,
             "non_violation_only": 119,
             "both": 464,
             "neither": 96
@@ -10224,13 +10224,13 @@
             ],
             [
               "5",
-              1524,
-              1554
+              1525,
+              1555
             ],
             [
               "3",
-              1403,
-              1462
+              1404,
+              1463
             ],
             [
               "13",
@@ -10239,8 +10239,8 @@
             ],
             [
               "8",
-              515,
-              541
+              518,
+              544
             ],
             [
               "11",
@@ -10249,13 +10249,13 @@
             ],
             [
               "2",
-              418,
-              424
+              419,
+              425
             ],
             [
               "P1-1",
-              412,
-              434
+              416,
+              438
             ],
             [
               "10",
@@ -10299,8 +10299,8 @@
             ],
             [
               "P4-2",
-              19,
-              20
+              23,
+              24
             ],
             [
               "18",
@@ -10395,7 +10395,7 @@
             217,
             302,
             156,
-            79
+            83
           ]
         },
         "Netherlands": {
@@ -11456,11 +11456,11 @@
         },
         "Switzerland": {
           "code": "CHE",
-          "total": 264,
-          "violation_rate": 61.7,
+          "total": 265,
+          "violation_rate": 61.5,
           "outcomes": {
             "violation_only": 145,
-            "non_violation_only": 91,
+            "non_violation_only": 92,
             "both": 18,
             "neither": 10
           },
@@ -11474,7 +11474,7 @@
             [
               "8",
               47,
-              82
+              83
             ],
             [
               "5",
@@ -11604,7 +11604,7 @@
             9,
             9,
             10,
-            13
+            14
           ]
         },
         "Romania": {
@@ -12118,10 +12118,10 @@
         },
         "Azerbaijan": {
           "code": "AZE",
-          "total": 437,
+          "total": 439,
           "violation_rate": 93.6,
           "outcomes": {
-            "violation_only": 375,
+            "violation_only": 377,
             "non_violation_only": 6,
             "both": 34,
             "neither": 22
@@ -12130,8 +12130,8 @@
           "articles": [
             [
               "6",
-              165,
-              167
+              166,
+              168
             ],
             [
               "5",
@@ -12155,8 +12155,8 @@
             ],
             [
               "8",
-              43,
-              44
+              44,
+              45
             ],
             [
               "34",
@@ -12179,14 +12179,14 @@
               20
             ],
             [
+              "18",
+              14,
+              16
+            ],
+            [
               "13",
               14,
               14
-            ],
-            [
-              "18",
-              13,
-              15
             ],
             [
               "P4-2",
@@ -12291,7 +12291,7 @@
             40,
             39,
             48,
-            36
+            38
           ]
         },
         "Portugal": {
@@ -14463,10 +14463,10 @@
         },
         "North Macedonia": {
           "code": "MKD",
-          "total": 230,
-          "violation_rate": 89.1,
+          "total": 231,
+          "violation_rate": 89.2,
           "outcomes": {
-            "violation_only": 190,
+            "violation_only": 191,
             "non_violation_only": 15,
             "both": 15,
             "neither": 10
@@ -14475,13 +14475,13 @@
           "articles": [
             [
               "6",
-              131,
-              138
+              132,
+              139
             ],
             [
               "P1-1",
-              22,
-              27
+              23,
+              28
             ],
             [
               "3",
@@ -14611,7 +14611,7 @@
             11,
             10,
             7,
-            11
+            12
           ]
         },
         "Croatia": {
@@ -15775,12 +15775,12 @@
         },
         "Albania": {
           "code": "ALB",
-          "total": 165,
-          "violation_rate": 88.5,
+          "total": 166,
+          "violation_rate": 88.6,
           "outcomes": {
             "violation_only": 130,
             "non_violation_only": 10,
-            "both": 16,
+            "both": 17,
             "neither": 9
           },
           "settled": 3,
@@ -15812,8 +15812,8 @@
             ],
             [
               "5",
-              7,
-              8
+              8,
+              9
             ],
             [
               "2",
@@ -15821,14 +15821,19 @@
               6
             ],
             [
+              "7",
+              2,
+              3
+            ],
+            [
               "34",
               2,
               3
             ],
             [
-              "7",
-              2,
-              2
+              "14",
+              1,
+              1
             ],
             [
               "P12-1",
@@ -15908,15 +15913,15 @@
             21,
             20,
             12,
-            18
+            19
           ]
         },
         "Denmark": {
           "code": "DNK",
-          "total": 87,
-          "violation_rate": 37.9,
+          "total": 88,
+          "violation_rate": 38.6,
           "outcomes": {
-            "violation_only": 30,
+            "violation_only": 31,
             "non_violation_only": 42,
             "both": 3,
             "neither": 12
@@ -15925,8 +15930,8 @@
           "articles": [
             [
               "8",
-              13,
-              33
+              14,
+              34
             ],
             [
               "6",
@@ -16061,17 +16066,17 @@
             5,
             9,
             5,
-            3
+            4
           ]
         },
         "Georgia": {
           "code": "GEO",
-          "total": 197,
-          "violation_rate": 82.2,
+          "total": 200,
+          "violation_rate": 82.5,
           "outcomes": {
-            "violation_only": 120,
+            "violation_only": 122,
             "non_violation_only": 30,
-            "both": 42,
+            "both": 43,
             "neither": 5
           },
           "settled": 1,
@@ -16083,13 +16088,13 @@
             ],
             [
               "3",
-              46,
-              52
+              48,
+              54
             ],
             [
               "5",
-              22,
-              28
+              23,
+              29
             ],
             [
               "2",
@@ -16098,13 +16103,13 @@
             ],
             [
               "8",
-              15,
-              15
+              16,
+              16
             ],
             [
               "14",
-              12,
-              13
+              13,
+              14
             ],
             [
               "11",
@@ -16112,14 +16117,14 @@
               11
             ],
             [
+              "P1-1",
+              9,
+              13
+            ],
+            [
               "13",
               9,
               9
-            ],
-            [
-              "P1-1",
-              8,
-              12
             ],
             [
               "10",
@@ -16224,7 +16229,7 @@
             17,
             18,
             10,
-            9
+            12
           ]
         },
         "Bosnia and Herzegovina": {
@@ -16842,50 +16847,50 @@
       "originating_body": 1.0,
       "importance": 1.0,
       "keywords": 0.0,
-      "separate_opinion": 0.9978309496373619,
-      "ecli": 0.9999661085880838,
+      "separate_opinion": 0.997832198624801,
+      "ecli": 0.9999661281035125,
       "hudoc_url": 1.0,
       "represented_by": 0.8569,
-      "strasbourg_caselaw": 0.4104588897173456,
+      "strasbourg_caselaw": 0.4103918978423602,
       "domestic_law": 0.0,
       "international_law": 0.0,
-      "rules_of_court": 0.030366705076933505,
-      "violation": 0.8205,
+      "rules_of_court": 0.03038309114927345,
+      "violation": 0.8206,
       "non-violation": 0.1542,
       "applicability": 0.0,
-      "conclusion": 0.9911204500779502,
+      "conclusion": 0.9911255631202791,
       "chamber_composed_of": 0.0,
-      "article_no": 0.9854605842879415,
-      "hudoc_kpthesaurus": 0.9848505388734494,
-      "strasbourg_caselaw_any_language": 0.4264217447298854,
-      "extracted_application_numbers": 0.9967125330441267
+      "article_no": 0.9854689564068693,
+      "hudoc_kpthesaurus": 0.9848592622700945,
+      "strasbourg_caselaw_any_language": 0.42634556108796534,
+      "extracted_application_numbers": 0.9966805541442265
     },
     "field_counts": {
-      "respondent_state": 29506,
-      "ecli": 29505,
-      "article_no": 29077,
-      "conclusion": 29244,
-      "originating_body": 29506,
-      "importance": 29506,
-      "hudoc_kpthesaurus": 29059,
-      "strasbourg_caselaw": 12111,
-      "rules_of_court": 896,
-      "separate_opinion": 29442,
-      "strasbourg_caselaw_any_language": 12582,
-      "extracted_application_numbers": 29409
+      "respondent_state": 29523,
+      "ecli": 29522,
+      "article_no": 29094,
+      "conclusion": 29261,
+      "originating_body": 29523,
+      "importance": 29523,
+      "hudoc_kpthesaurus": 29076,
+      "strasbourg_caselaw": 12116,
+      "rules_of_court": 897,
+      "separate_opinion": 29459,
+      "strasbourg_caselaw_any_language": 12587,
+      "extracted_application_numbers": 29425
     }
   },
   "thesaurus_analytics": {
-    "cases_with_thesaurus": 29059,
+    "cases_with_thesaurus": 29076,
     "unique_terms": 492,
     "top_terms": [
       [
         "(Art. 6) Right to a fair trial",
-        15552
+        15555
       ],
       [
         "(Art. 41) Just satisfaction",
-        10417
+        10420
       ],
       [
         "(Art. 6-1) Reasonable time",
@@ -16893,19 +16898,19 @@
       ],
       [
         "(Art. 6) Civil proceedings",
-        5321
+        5322
       ],
       [
         "(Art. 3) Prohibition of torture",
-        4913
+        4916
       ],
       [
         "(Art. P1-1) Protection of property",
-        4761
+        4767
       ],
       [
         "(Art. 5) Right to liberty and security",
-        4642
+        4646
       ],
       [
         "(Art. 13) Right to an effective remedy",
@@ -16913,15 +16918,15 @@
       ],
       [
         "(Art. 6) Criminal proceedings",
-        3879
+        3880
       ],
       [
         "(Art. 35) Admissibility criteria",
-        3816
+        3817
       ],
       [
         "(Art. 8) Right to respect for private and family life",
-        3322
+        3330
       ],
       [
         "(Art. 13) Effective remedy",
@@ -16929,43 +16934,43 @@
       ],
       [
         "(Art. 3) Degrading treatment",
-        3253
+        3255
       ],
       [
         "(Art. 6-1) Fair hearing",
-        3238
+        3240
       ],
       [
         "(Art. P1-1-1) Peaceful enjoyment of possessions",
-        2822
+        2828
       ],
       [
         "(Art. 6-1) Access to court",
-        2498
+        2499
       ],
       [
         "(Art. 41) Non-pecuniary damage \u2013 award",
-        2449
+        2451
       ],
       [
         "(Art. 41) Non-pecuniary damage",
-        2400
+        2403
       ],
       [
         "(Art. 41) Pecuniary damage",
-        2305
+        2307
       ],
       [
         "(Art. 3) Inhuman treatment",
-        2184
+        2185
       ],
       [
         "(Art. 35-1) Exhaustion of domestic remedies",
-        1958
+        1959
       ],
       [
         "(Art. 5-1) Lawful arrest or detention",
-        1921
+        1922
       ],
       [
         "(Art. 10) Freedom of expression",
@@ -16973,11 +16978,11 @@
       ],
       [
         "(Art. 41) Costs and expenses",
-        1817
+        1818
       ],
       [
         "(Art. 8-1) Respect for private life",
-        1609
+        1611
       ],
       [
         "(Art. 10-1) Freedom of expression",
@@ -16985,15 +16990,15 @@
       ],
       [
         "(Art. 2) Right to life",
-        1481
+        1482
       ],
       [
         "(Art. 6) Enforcement proceedings",
-        1328
+        1329
       ],
       [
         "(Art. 37) Struck out of list",
-        1286
+        1287
       ],
       [
         "(Art. 6-1) Impartial tribunal",
@@ -17006,7 +17011,7 @@
           "(Art. 41) Just satisfaction",
           "(Art. 6) Right to a fair trial"
         ],
-        6015
+        6016
       ],
       [
         [
@@ -17020,14 +17025,14 @@
           "(Art. 6) Civil proceedings",
           "(Art. 6) Right to a fair trial"
         ],
-        5321
+        5322
       ],
       [
         [
           "(Art. 6) Criminal proceedings",
           "(Art. 6) Right to a fair trial"
         ],
-        3879
+        3880
       ],
       [
         [
@@ -17055,21 +17060,21 @@
           "(Art. 3) Degrading treatment",
           "(Art. 3) Prohibition of torture"
         ],
-        3253
+        3255
       ],
       [
         [
           "(Art. 6) Right to a fair trial",
           "(Art. 6-1) Fair hearing"
         ],
-        3238
+        3240
       ],
       [
         [
           "(Art. 35) Admissibility criteria",
           "(Art. 41) Just satisfaction"
         ],
-        3022
+        3023
       ],
       [
         [
@@ -17083,28 +17088,28 @@
           "(Art. P1-1) Protection of property",
           "(Art. P1-1-1) Peaceful enjoyment of possessions"
         ],
-        2822
+        2828
       ],
       [
         [
           "(Art. 6) Right to a fair trial",
           "(Art. P1-1) Protection of property"
         ],
-        2700
+        2701
       ],
       [
         [
           "(Art. 6) Right to a fair trial",
           "(Art. 6-1) Access to court"
         ],
-        2498
+        2499
       ],
       [
         [
           "(Art. 41) Just satisfaction",
           "(Art. 41) Non-pecuniary damage \u2013 award"
         ],
-        2449
+        2451
       ]
     ],
     "top_terms_by_country": {
@@ -17115,15 +17120,15 @@
         ],
         [
           "(Art. 5) Right to liberty and security",
-          1565
+          1566
         ],
         [
           "(Art. 3) Prohibition of torture",
-          1480
+          1481
         ],
         [
           "(Art. 3) Degrading treatment",
-          1053
+          1054
         ],
         [
           "(Art. 13) Right to an effective remedy",
@@ -17131,7 +17136,7 @@
         ],
         [
           "(Art. 5-1) Lawful arrest or detention",
-          855
+          856
         ],
         [
           "(Art. 41) Just satisfaction",
@@ -17147,17 +17152,17 @@
         ],
         [
           "(Art. 3) Inhuman treatment",
-          693
+          694
         ]
       ],
       "Turkey": [
         [
           "(Art. 6) Right to a fair trial",
-          1954
+          1955
         ],
         [
           "(Art. 41) Just satisfaction",
-          1627
+          1628
         ],
         [
           "(Art. P1-1) Protection of property",
@@ -17165,7 +17170,7 @@
         ],
         [
           "(Art. 5) Right to liberty and security",
-          727
+          728
         ],
         [
           "(Art. 6) Criminal proceedings",
@@ -17699,11 +17704,11 @@
       "Azerbaijan": [
         [
           "(Art. 6) Right to a fair trial",
-          169
+          170
         ],
         [
           "(Art. 41) Just satisfaction",
-          115
+          116
         ],
         [
           "(Art. 5) Right to liberty and security",
@@ -17711,11 +17716,11 @@
         ],
         [
           "(Art. 6-1) Fair hearing",
-          95
+          96
         ],
         [
           "(Art. 41) Non-pecuniary damage \u2013 award",
-          89
+          90
         ],
         [
           "(Art. P1-1) Protection of property",
@@ -17723,11 +17728,11 @@
         ],
         [
           "(Art. 41) Non-pecuniary damage",
-          83
+          84
         ],
         [
           "(Art. 6) Criminal proceedings",
-          74
+          75
         ],
         [
           "(Art. 5-1) Lawful arrest or detention",
@@ -18123,7 +18128,7 @@
         ],
         [
           "(Art. 8) Right to respect for private and family life",
-          89
+          90
         ],
         [
           "(Art. 6) Right to a fair trial",
@@ -18131,7 +18136,7 @@
         ],
         [
           "(Art. 41) Pecuniary damage",
-          59
+          60
         ],
         [
           "(Art. 35) Admissibility criteria",
@@ -18139,7 +18144,7 @@
         ],
         [
           "(Art. 8-1) Respect for family life",
-          52
+          53
         ],
         [
           "(Art. 41) Costs and expenses",
@@ -18203,7 +18208,7 @@
       "North Macedonia": [
         [
           "(Art. 6) Right to a fair trial",
-          139
+          140
         ],
         [
           "(Art. 41) Just satisfaction",
@@ -18230,16 +18235,16 @@
           37
         ],
         [
+          "(Art. P1-1) Protection of property",
+          33
+        ],
+        [
           "(Art. 41) Non-pecuniary damage",
           33
         ],
         [
-          "(Art. P1-1) Protection of property",
-          32
-        ],
-        [
           "(Art. P1-1-1) Peaceful enjoyment of possessions",
-          27
+          28
         ]
       ],
       "Netherlands": [
@@ -18284,6 +18289,48 @@
           25
         ]
       ],
+      "Georgia": [
+        [
+          "(Art. 6) Right to a fair trial",
+          90
+        ],
+        [
+          "(Art. 41) Just satisfaction",
+          79
+        ],
+        [
+          "(Art. 3) Prohibition of torture",
+          56
+        ],
+        [
+          "(Art. 41) Non-pecuniary damage \u2013 award",
+          54
+        ],
+        [
+          "(Art. 41) Non-pecuniary damage",
+          54
+        ],
+        [
+          "(Art. 35) Admissibility criteria",
+          51
+        ],
+        [
+          "(Art. 6-1) Fair hearing",
+          50
+        ],
+        [
+          "(Art. 6) Criminal proceedings",
+          46
+        ],
+        [
+          "(Art. 3) Degrading treatment",
+          43
+        ],
+        [
+          "(Art. 3) Inhuman treatment",
+          36
+        ]
+      ],
       "Finland": [
         [
           "(Art. 6) Right to a fair trial",
@@ -18324,48 +18371,6 @@
         [
           "(Art. 10-1) Freedom of expression",
           23
-        ]
-      ],
-      "Georgia": [
-        [
-          "(Art. 6) Right to a fair trial",
-          90
-        ],
-        [
-          "(Art. 41) Just satisfaction",
-          78
-        ],
-        [
-          "(Art. 41) Non-pecuniary damage \u2013 award",
-          54
-        ],
-        [
-          "(Art. 3) Prohibition of torture",
-          54
-        ],
-        [
-          "(Art. 41) Non-pecuniary damage",
-          53
-        ],
-        [
-          "(Art. 35) Admissibility criteria",
-          50
-        ],
-        [
-          "(Art. 6-1) Fair hearing",
-          50
-        ],
-        [
-          "(Art. 6) Criminal proceedings",
-          46
-        ],
-        [
-          "(Art. 3) Degrading treatment",
-          42
-        ],
-        [
-          "(Art. 3) Inhuman treatment",
-          36
         ]
       ],
       "Latvia": [
@@ -18452,48 +18457,6 @@
           23
         ]
       ],
-      "Malta": [
-        [
-          "(Art. P1-1) Protection of property",
-          77
-        ],
-        [
-          "(Art. 41) Just satisfaction",
-          58
-        ],
-        [
-          "(Art. P1-1-1) Peaceful enjoyment of possessions",
-          49
-        ],
-        [
-          "(Art. 6) Right to a fair trial",
-          42
-        ],
-        [
-          "(Art. 13) Right to an effective remedy",
-          39
-        ],
-        [
-          "(Art. 13) Effective remedy",
-          39
-        ],
-        [
-          "(Art. 35) Admissibility criteria",
-          29
-        ],
-        [
-          "(Art. 5) Right to liberty and security",
-          24
-        ],
-        [
-          "(Art. 41) Pecuniary damage",
-          24
-        ],
-        [
-          "(Art. 41) Non-pecuniary damage \u2013 award",
-          23
-        ]
-      ],
       "Albania": [
         [
           "(Art. 6) Right to a fair trial",
@@ -18534,6 +18497,48 @@
         [
           "(Art. P1-1-1) Peaceful enjoyment of possessions",
           31
+        ]
+      ],
+      "Malta": [
+        [
+          "(Art. P1-1) Protection of property",
+          77
+        ],
+        [
+          "(Art. 41) Just satisfaction",
+          58
+        ],
+        [
+          "(Art. P1-1-1) Peaceful enjoyment of possessions",
+          49
+        ],
+        [
+          "(Art. 6) Right to a fair trial",
+          42
+        ],
+        [
+          "(Art. 13) Right to an effective remedy",
+          39
+        ],
+        [
+          "(Art. 13) Effective remedy",
+          39
+        ],
+        [
+          "(Art. 35) Admissibility criteria",
+          29
+        ],
+        [
+          "(Art. 5) Right to liberty and security",
+          24
+        ],
+        [
+          "(Art. 41) Pecuniary damage",
+          24
+        ],
+        [
+          "(Art. 41) Non-pecuniary damage \u2013 award",
+          23
         ]
       ],
       "Bosnia and Herzegovina": [
@@ -18623,11 +18628,11 @@
       "Denmark": [
         [
           "(Art. 8) Right to respect for private and family life",
-          34
+          35
         ],
         [
           "(Art. 8-1) Respect for private life",
-          26
+          27
         ],
         [
           "(Art. 6) Right to a fair trial",
@@ -18639,7 +18644,7 @@
         ],
         [
           "#628",
-          20
+          21
         ],
         [
           "(Art. 8-1) Respect for family life",
@@ -19866,16 +19871,16 @@
       ],
       [
         "2026",
-        320,
-        162,
+        323,
+        165,
         81,
-        96,
-        162,
-        113,
-        144,
+        97,
+        165,
+        119,
+        148,
         65,
-        98,
-        91
+        99,
+        92
       ]
     ],
     "terms_by_year_labels": [
@@ -20016,7 +20021,7 @@
           387,
           506,
           431,
-          320
+          323
         ],
         "(Art. 41) Just satisfaction": [
           0,
@@ -20079,7 +20084,7 @@
           180,
           140,
           163,
-          162
+          165
         ],
         "(Art. 6-1) Reasonable time": [
           0,
@@ -20205,7 +20210,7 @@
           118,
           127,
           134,
-          96
+          97
         ],
         "(Art. 3) Prohibition of torture": [
           0,
@@ -20268,7 +20273,7 @@
           240,
           291,
           150,
-          162
+          165
         ],
         "(Art. P1-1) Protection of property": [
           0,
@@ -20331,7 +20336,7 @@
           99,
           99,
           137,
-          113
+          119
         ],
         "(Art. 5) Right to liberty and security": [
           1,
@@ -20394,7 +20399,7 @@
           257,
           356,
           201,
-          144
+          148
         ],
         "(Art. 13) Right to an effective remedy": [
           0,
@@ -20520,7 +20525,7 @@
           211,
           251,
           174,
-          98
+          99
         ],
         "(Art. 35) Admissibility criteria": [
           0,
@@ -20583,7 +20588,7 @@
           103,
           89,
           95,
-          91
+          92
         ],
         "(Art. 8) Right to respect for private and family life": [
           0,
@@ -20646,7 +20651,7 @@
           194,
           198,
           170,
-          108
+          116
         ],
         "(Art. 13) Effective remedy": [
           0,
@@ -20772,7 +20777,7 @@
           211,
           238,
           122,
-          122
+          124
         ],
         "(Art. 6-1) Fair hearing": [
           0,
@@ -20835,7 +20840,7 @@
           108,
           93,
           123,
-          80
+          82
         ],
         "(Art. P1-1-1) Peaceful enjoyment of possessions": [
           0,
@@ -20898,7 +20903,7 @@
           92,
           78,
           120,
-          102
+          108
         ],
         "(Art. 6-1) Access to court": [
           0,
@@ -20961,7 +20966,7 @@
           53,
           95,
           106,
-          113
+          114
         ],
         "(Art. 41) Non-pecuniary damage \u2013 award": [
           0,
@@ -21024,7 +21029,7 @@
           177,
           140,
           158,
-          161
+          163
         ],
         "(Art. 41) Non-pecuniary damage": [
           0,
@@ -21087,7 +21092,7 @@
           169,
           134,
           155,
-          152
+          155
         ],
         "(Art. 41) Pecuniary damage": [
           0,
@@ -21150,7 +21155,7 @@
           143,
           104,
           119,
-          106
+          108
         ],
         "(Art. 3) Inhuman treatment": [
           0,
@@ -21213,7 +21218,7 @@
           106,
           86,
           61,
-          57
+          58
         ],
         "(Art. 35-1) Exhaustion of domestic remedies": [
           0,
@@ -21276,7 +21281,7 @@
           45,
           35,
           35,
-          38
+          39
         ],
         "(Art. 5-1) Lawful arrest or detention": [
           0,
@@ -21339,7 +21344,7 @@
           175,
           257,
           127,
-          82
+          83
         ],
         "(Art. 10) Freedom of expression": [
           0,
@@ -21465,7 +21470,7 @@
           69,
           60,
           55,
-          54
+          55
         ],
         "(Art. 8-1) Respect for private life": [
           0,
@@ -21528,7 +21533,7 @@
           119,
           134,
           100,
-          69
+          71
         ],
         "(Art. 10-1) Freedom of expression": [
           0,
@@ -21654,7 +21659,7 @@
           41,
           41,
           44,
-          54
+          55
         ],
         "(Art. 6) Enforcement proceedings": [
           0,
@@ -21717,7 +21722,7 @@
           21,
           48,
           61,
-          65
+          66
         ],
         "(Art. 37) Struck out of list": [
           0,
@@ -21780,7 +21785,7 @@
           23,
           9,
           17,
-          19
+          20
         ],
         "(Art. 6-1) Impartial tribunal": [
           0,
@@ -21969,7 +21974,7 @@
           72,
           58,
           52,
-          34
+          36
         ],
         "#13": [
           0,
@@ -22095,7 +22100,7 @@
           35,
           32,
           26,
-          28
+          30
         ],
         "(Art. 3) Effective investigation \u2013 procedural": [
           0,
@@ -22158,7 +22163,7 @@
           58,
           59,
           51,
-          56
+          58
         ],
         "#227": [
           0,
@@ -22284,7 +22289,7 @@
           15,
           9,
           11,
-          17
+          18
         ],
         "(Art. 11) Freedom of assembly and association": [
           0,
@@ -22473,7 +22478,7 @@
           38,
           26,
           34,
-          44
+          45
         ],
         "(Art. 10) Press freedom": [
           0,
@@ -22788,7 +22793,7 @@
           32,
           30,
           23,
-          28
+          30
         ],
         "#268": [
           0,
@@ -23733,7 +23738,7 @@
           17,
           25,
           27,
-          13
+          15
         ],
         "(Art. 35-3-a) Manifestly ill-founded": [
           0,
@@ -24174,7 +24179,7 @@
           26,
           30,
           46,
-          21
+          22
         ],
         "#109": [
           0,
@@ -24300,7 +24305,7 @@
           17,
           20,
           30,
-          18
+          22
         ],
         "#311": [
           0,
@@ -25184,6 +25189,69 @@
           16,
           8
         ],
+        "#93": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          6,
+          4,
+          1,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          14,
+          5,
+          4,
+          15,
+          10,
+          14,
+          14,
+          23,
+          12,
+          18,
+          12,
+          20,
+          11,
+          4,
+          2,
+          2,
+          5,
+          6,
+          15,
+          15,
+          16,
+          8
+        ],
         "(Art. 9) Freedom of thought, conscience and religion": [
           0,
           0,
@@ -25246,69 +25314,6 @@
           9,
           11,
           13
-        ],
-        "#93": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          6,
-          4,
-          1,
-          1,
-          2,
-          1,
-          3,
-          1,
-          2,
-          14,
-          5,
-          4,
-          15,
-          10,
-          14,
-          14,
-          23,
-          12,
-          18,
-          12,
-          20,
-          11,
-          4,
-          2,
-          2,
-          5,
-          6,
-          15,
-          15,
-          16,
-          6
         ],
         "#620": [
           0,
@@ -26001,7 +26006,7 @@
           7,
           14,
           17,
-          2
+          3
         ],
         "#333": [
           0,
@@ -26127,7 +26132,7 @@
           11,
           14,
           13,
-          13
+          14
         ],
         "#146": [
           0,
@@ -26253,7 +26258,7 @@
           6,
           6,
           7,
-          11
+          12
         ],
         "(Art. 35-3-a) Ratione personae": [
           0,
@@ -26442,7 +26447,7 @@
           9,
           10,
           5,
-          7
+          11
         ],
         "(Art. 3) Positive obligations": [
           0,
@@ -26505,7 +26510,7 @@
           8,
           16,
           16,
-          14
+          15
         ],
         "(Art. 9-1) Freedom of religion": [
           0,
@@ -27389,6 +27394,69 @@
           9,
           7
         ],
+        "#232": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          8,
+          2,
+          5,
+          4,
+          3,
+          3,
+          12,
+          7,
+          8,
+          4,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          1,
+          0,
+          3,
+          1,
+          6,
+          9,
+          9,
+          4,
+          4,
+          5,
+          2,
+          6,
+          9
+        ],
         "#192": [
           0,
           0,
@@ -27451,69 +27519,6 @@
           8,
           5,
           7
-        ],
-        "#232": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          2,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          1,
-          2,
-          2,
-          8,
-          2,
-          5,
-          4,
-          3,
-          3,
-          12,
-          7,
-          8,
-          4,
-          0,
-          0,
-          0,
-          2,
-          1,
-          2,
-          1,
-          0,
-          3,
-          1,
-          6,
-          9,
-          9,
-          4,
-          4,
-          5,
-          2,
-          6,
-          8
         ],
         "#158": [
           0,
@@ -28019,6 +28024,69 @@
           3,
           3
         ],
+        "#150": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          4,
+          3,
+          6,
+          18,
+          1,
+          2,
+          0,
+          3,
+          2,
+          1,
+          3,
+          0,
+          0,
+          2,
+          6,
+          9,
+          6,
+          1,
+          4,
+          4,
+          4,
+          7,
+          1,
+          7
+        ],
         "#375": [
           0,
           0,
@@ -28270,69 +28338,6 @@
           3,
           6,
           16
-        ],
-        "#150": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          0,
-          0,
-          0,
-          0,
-          1,
-          2,
-          2,
-          4,
-          3,
-          6,
-          18,
-          1,
-          2,
-          0,
-          3,
-          2,
-          1,
-          3,
-          0,
-          0,
-          2,
-          6,
-          9,
-          6,
-          1,
-          4,
-          4,
-          4,
-          7,
-          1,
-          3
         ],
         "#140": [
           0,
@@ -29468,6 +29473,69 @@
           4,
           0
         ],
+        "#628": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          3,
+          8,
+          6,
+          2,
+          2,
+          2,
+          2,
+          9,
+          8,
+          6,
+          6,
+          8,
+          2,
+          4
+        ],
         "#295": [
           0,
           0,
@@ -29531,69 +29599,6 @@
           1,
           1
         ],
-        "#628": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          11,
-          3,
-          8,
-          6,
-          2,
-          2,
-          2,
-          2,
-          9,
-          8,
-          6,
-          6,
-          8,
-          2,
-          3
-        ],
         "(Art. 10-1) Freedom to impart ideas": [
           0,
           0,
@@ -29656,6 +29661,69 @@
           5,
           11,
           2
+        ],
+        "#431": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          2,
+          7,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2,
+          1,
+          0,
+          3,
+          1,
+          5,
+          5,
+          9,
+          4,
+          4,
+          5,
+          2,
+          6,
+          9
         ],
         "#488": [
           0,
@@ -29782,69 +29850,6 @@
           0,
           3,
           1
-        ],
-        "#431": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          1,
-          0,
-          1,
-          0,
-          0,
-          0,
-          2,
-          2,
-          7,
-          1,
-          0,
-          0,
-          0,
-          2,
-          1,
-          2,
-          1,
-          0,
-          3,
-          1,
-          5,
-          5,
-          9,
-          4,
-          4,
-          5,
-          2,
-          6,
-          8
         ],
         "#99": [
           0,
@@ -30224,6 +30229,69 @@
           3,
           3
         ],
+        "#18": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          6,
+          2,
+          8,
+          3,
+          5,
+          1,
+          7,
+          2,
+          1,
+          6,
+          1,
+          0,
+          2,
+          0,
+          3,
+          2,
+          0,
+          5
+        ],
         "#29": [
           0,
           0,
@@ -30286,69 +30354,6 @@
           1,
           2,
           1
-        ],
-        "#18": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          0,
-          2,
-          0,
-          0,
-          2,
-          2,
-          2,
-          2,
-          1,
-          2,
-          1,
-          6,
-          2,
-          8,
-          3,
-          5,
-          1,
-          7,
-          2,
-          1,
-          6,
-          1,
-          0,
-          2,
-          0,
-          3,
-          2,
-          0,
-          4
         ],
         "#365": [
           0,
@@ -31232,6 +31237,69 @@
           1,
           0
         ],
+        "#290": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          0,
+          3,
+          2,
+          6,
+          1,
+          0,
+          2,
+          2,
+          3,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          4,
+          8
+        ],
         "#434": [
           0,
           0,
@@ -31294,69 +31362,6 @@
           1,
           1,
           1
-        ],
-        "#290": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          3,
-          1,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          5,
-          0,
-          3,
-          2,
-          6,
-          1,
-          0,
-          2,
-          2,
-          3,
-          1,
-          1,
-          0,
-          0,
-          1,
-          1,
-          4,
-          7
         ],
         "#69": [
           0,
@@ -32618,6 +32623,69 @@
           0,
           0
         ],
+        "#163": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          4,
+          4,
+          2,
+          5,
+          0,
+          6,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2,
+          0,
+          2,
+          1,
+          3,
+          0,
+          0,
+          2,
+          2
+        ],
         "#60": [
           0,
           0,
@@ -32806,69 +32874,6 @@
           0,
           0,
           0
-        ],
-        "#163": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          1,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          1,
-          4,
-          4,
-          2,
-          5,
-          0,
-          6,
-          0,
-          1,
-          1,
-          0,
-          1,
-          2,
-          0,
-          2,
-          1,
-          3,
-          0,
-          0,
-          2,
-          1
         ],
         "#389": [
           0,
@@ -36531,15 +36536,15 @@
     "clause_breakdown": [
       [
         "Violation finding",
-        39029
+        39060
       ],
       [
         "Non-pecuniary damage awarded",
-        7936
+        7939
       ],
       [
         "No violation finding",
-        6218
+        6222
       ],
       [
         "Costs & expenses awarded",
@@ -36555,11 +36560,11 @@
       ],
       [
         "Just satisfaction other",
-        3152
+        3154
       ],
       [
         "Preliminary objection rejected",
-        1987
+        1988
       ],
       [
         "Non-pecuniary: violation sufficient",
@@ -36583,7 +36588,7 @@
       ],
       [
         "Pecuniary damage other",
-        496
+        497
       ],
       [
         "Just satisfaction reserved",
@@ -36611,7 +36616,7 @@
       ]
     ],
     "preliminary_objections": {
-      "rejected": 1987,
+      "rejected": 1988,
       "accepted": 127,
       "joined_to_merits": 82
     },
@@ -37047,9 +37052,9 @@
       ],
       [
         "2026",
-        715,
-        114,
-        134,
+        731,
+        117,
+        137,
         64
       ]
     ]
@@ -37069,9 +37074,9 @@
     "unit": "HUDOC judgment record, not an application or applicant",
     "since": "1959-01-01",
     "cutoff": "2026-12-15",
-    "catalog_verified_at": "2026-12-15T02:03:44.191099+00:00",
-    "catalog_sha256": "8b172eda8124570b078c974f7fbf17b8fc0708e871c661d4010eae48871b5c16",
-    "catalog_content_sha256": "ce07d175a7ae3d7c96fb5327742715931dac0bcf508aebeca3e77314bd30c572",
+    "catalog_verified_at": "2026-12-15T17:13:35.263405+00:00",
+    "catalog_sha256": "e300c459cc7c6520a04aeec653785ac313c1d536614a750e62225616f295cc08",
+    "catalog_content_sha256": "8c2a1eb8d8b6cd3db94f510a43db86c08b3ed3eb9b3959c597fa7592618284f5",
     "translation_title_warnings": [
       "001-115493",
       "001-120188",
@@ -37087,28 +37092,28 @@
   },
   "text_coverage": {
     "by_language": {
-      "FRE": 9307,
-      "Unknown": 20197
+      "FRE": 9308,
+      "Unknown": 20213
     },
     "by_origin": {
-      "Production inventory": 29504,
+      "Production inventory": 29521,
       "Unavailable": 2
     },
-    "inventory_exported_at": "2026-12-15T02:04:40.837373+00:00",
+    "inventory_exported_at": "2026-12-15T17:14:03.256373+00:00",
     "paragraph_roles": {
-      "footer": 29115,
-      "signature": 35412,
-      "heading": 310091,
-      "paragraph": 1984203,
-      "metadata": 218699,
-      "quote": 415516,
-      "operative_list": 206277,
+      "footer": 29132,
+      "signature": 35429,
+      "heading": 310452,
+      "paragraph": 1985524,
+      "metadata": 218880,
+      "quote": 415813,
+      "operative_list": 206432,
       "heading_h0": 95614,
       "heading_h1": 90956,
       "heading_h2": 132914,
       "heading_h3": 65906,
       "heading_h4": 49219,
-      "table_cell": 795556
+      "table_cell": 797094
     },
     "note": "Production text language is unknown unless explicitly recorded. Counts include nonempty parser/index rows, not only numbered paragraphs. Local French section labels still require source-exact QA."
   }
