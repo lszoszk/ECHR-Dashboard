@@ -1,9 +1,9 @@
 {
   "schema_version": "judgment-citations-v1",
-  "generated_at": "2026-12-15T17:15:20.020993+00:00",
-  "cutoff": "2026-12-15",
+  "generated_at": "2026-12-16T02:04:57.910832+00:00",
+  "cutoff": "2026-12-16",
   "catalog_sha256": "178e9d69cbb1b651922a681dc74b333e11711adad8053dcbb9d0175eb91c1096",
-  "catalog_content_sha256": "8c2a1eb8d8b6cd3db94f510a43db86c08b3ed3eb9b3959c597fa7592618284f5",
+  "catalog_content_sha256": "d41c9be82951f2efb3b92a82a943736102ef287424fe7a4771303aec7f0524e2",
   "edges_sha256": "5647c8ed41a138c6881dfb66cb6ecbd01a789303303ed37335ae2d6c8d8726b4",
   "statistics_scope_sha256": "e300c459cc7c6520a04aeec653785ac313c1d536614a750e62225616f295cc08",
   "scope": "Judgments only, English-flagged catalog identities with verified French ECLI aliases. Counts use bilingual HUDOC citation metadata, not full-text extraction.",
@@ -295489,8 +295489,8 @@
         }
       ],
       "full_text_analyzed": false,
-      "cited_judgments": 15915,
-      "citation_pairs": 356732,
+      "cited_judgments": 15824,
+      "citation_pairs": 355410,
       "french_only_pairs": 59710
     }
   }
