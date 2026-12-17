@@ -1,17 +1,17 @@
 {
   "schema_version": "decisions-v1",
-  "generated_at": "2026-12-15T17:15:49.728886+00:00",
+  "generated_at": "2026-12-17T17:15:53.357191+00:00",
   "source_db": "echr_search.db",
-  "cutoff": "24/11/2026",
+  "cutoff": "26/11/2026",
   "totals": {
-    "cases_all": 57957,
-    "judgments": 29521,
-    "judgments_official_english": 20218,
+    "cases_all": 57974,
+    "judgments": 29528,
+    "judgments_official_english": 20225,
     "machine_translations": 9303,
-    "decisions": 28419,
+    "decisions": 28429,
     "advisory_opinions": 17,
-    "decisions_with_text": 28419,
-    "decision_paragraphs": 2015198,
+    "decisions_with_text": 28429,
+    "decision_paragraphs": 2015869,
     "paragraphs_median": 47,
     "paragraphs_mean": 70.9,
     "first_year": 1986,
@@ -24,7 +24,7 @@
     ],
     [
       "Inadmissible",
-      9346
+      9356
     ],
     [
       "Partly inadmissible",
@@ -287,7 +287,7 @@
     [
       2026,
       445,
-      359,
+      369,
       0
     ]
   ],
@@ -446,7 +446,7 @@
     ],
     [
       2026,
-      813
+      823
     ]
   ],
   "by_state": [
@@ -456,11 +456,11 @@
     ],
     [
       "Russia",
-      3110
+      3111
     ],
     [
       "Turkey",
-      2821
+      2822
     ],
     [
       "Romania",
@@ -484,7 +484,7 @@
     ],
     [
       "Croatia",
-      1004
+      1006
     ],
     [
       "Slovakia",
@@ -492,7 +492,7 @@
     ],
     [
       "Italy",
-      733
+      734
     ],
     [
       "Bulgaria",
@@ -504,15 +504,15 @@
     ],
     [
       "North Macedonia",
-      611
+      612
     ],
     [
       "Azerbaijan",
-      588
+      589
     ],
     [
       "Slovenia",
-      577
+      578
     ],
     [
       "Germany",
@@ -639,6 +639,10 @@
       6
     ],
     [
+      "Georgia, Russia",
+      3
+    ],
+    [
       "SCG",
       2
     ],
@@ -755,10 +759,6 @@
       1
     ],
     [
-      "Georgia, Russia",
-      1
-    ],
-    [
       "Georgia, Netherlands",
       1
     ],
@@ -850,11 +850,11 @@
   "by_formation": [
     [
       "Court (Committee)",
-      15797
+      15805
     ],
     [
       "Court (Chamber)",
-      12590
+      12592
     ],
     [
       "Court (Grand Chamber)",
@@ -864,7 +864,7 @@
   "sections": [
     [
       "Merits",
-      872901
+      873174
     ],
     [
       "Circumstances",
@@ -872,7 +872,7 @@
     ],
     [
       "Header",
-      260360
+      260460
     ],
     [
       "Just Satisfaction",
@@ -884,11 +884,11 @@
     ],
     [
       "Appendix",
-      14152
+      14200
     ],
     [
       "Legal Framework",
-      12875
+      12927
     ],
     [
       "Procedure",
@@ -896,11 +896,11 @@
     ],
     [
       "Facts",
-      4006
+      4202
     ],
     [
       "Operative part",
-      1727
+      1729
     ],
     [
       "Introduction",
@@ -912,7 +912,7 @@
     ]
   ],
   "article35": {
-    "with_any_tag": 7805,
+    "with_any_tag": 7815,
     "with_subground": 850,
     "subgrounds": [
       [
@@ -963,7 +963,7 @@
   },
   "caveats": {
     "published_only": "HUDOC's published decisions, not the Court's filtering of applications. Single-judge decisions, which dispose of most of the docket, are not published: every record here is a Committee, Chamber or Grand Chamber decision.",
-    "grounds_coverage": "A specific Article 35 sub-ground is coded for 850 of 28419 decisions. The grounds list is not a profile of all of them.",
+    "grounds_coverage": "A specific Article 35 sub-ground is coded for 850 of 28429 decisions. The grounds list is not a profile of all of them.",
     "unit": "HUDOC decision record, not an application or applicant.",
     "live_db": "Built from the live search corpus, not from the judgment catalog snapshot the rest of this page uses, so the two carry different build dates."
   }
