@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T02:05:24.033505+00:00",
+  "generated_at": "2026-12-18T17:14:46.779162+00:00",
   "source_file": "Verified HUDOC catalog + production text inventory + local ENG/FRE bundles",
   "schema_version": "echr-dashboard-v2",
   "parser_version": "2.0.0",
   "summary": {
-    "total_cases": 29532,
+    "total_cases": 29531,
     "total_press_releases": 0,
     "total_other_documents": 0,
-    "input_record_count": 29532,
+    "input_record_count": 29531,
     "schema_version": "echr-dashboard-v2",
     "parser_version": "2.0.0",
     "total_paragraphs": 4434551,
-    "dated_cases": 29532,
+    "dated_cases": 29531,
     "undated_cases": 0,
     "date_range_label": "14 Nov 1960 \u2013 17 Dec 2026",
     "unique_countries": 47,
@@ -21,17 +21,17 @@
     "p90_paragraphs_per_case": 259.0,
     "min_paragraphs_per_case": 2,
     "max_paragraphs_per_case": 51650,
-    "violation_cases": 24233,
+    "violation_cases": 24232,
     "non_violation_cases": 4556,
-    "grand_chamber_share": 1.787891101178383,
+    "grand_chamber_share": 1.7879516440350816,
     "grand_chamber_cases": 528,
     "chamber_cases": 21241,
-    "committee_cases": 7763,
+    "committee_cases": 7762,
     "other_cases": 0,
     "key_cases": 1115,
     "separate_opinion_cases": 3948,
     "cases_with_strasbourg_caselaw": 12122,
-    "avg_strasbourg_citations_per_case": 5.917648652309359,
+    "avg_strasbourg_citations_per_case": 5.917849039991873,
     "cases_with_domestic_law": 0,
     "cases_with_international_law": 0,
     "cases_with_rules_of_court": 899,
@@ -39,7 +39,7 @@
     "struck_out_cases": 1323,
     "procedural_aspect_cases": 2151,
     "substantive_aspect_cases": 3895,
-    "outcome_violation_only": 21998,
+    "outcome_violation_only": 21997,
     "outcome_non_violation_only": 2321,
     "outcome_both": 2235,
     "outcome_neither": 2978,
@@ -95,14 +95,14 @@
       },
       {
         "article": "5",
-        "referenced": 4651,
-        "violation_only": 3772,
+        "referenced": 4650,
+        "violation_only": 3771,
         "non_violation_only": 288,
         "mixed": 349,
         "without_outcome": 242,
-        "with_outcome": 4409,
-        "with_violation": 4121,
-        "violation_share": 0.9346790655477433
+        "with_outcome": 4408,
+        "with_violation": 4120,
+        "violation_share": 0.9346642468239564
       },
       {
         "article": "6",
@@ -128,14 +128,14 @@
       },
       {
         "article": "8",
-        "referenced": 3333,
-        "violation_only": 2288,
+        "referenced": 3332,
+        "violation_only": 2287,
         "non_violation_only": 604,
         "mixed": 148,
         "without_outcome": 293,
-        "with_outcome": 3040,
-        "with_violation": 2436,
-        "violation_share": 0.8013157894736842
+        "with_outcome": 3039,
+        "with_violation": 2435,
+        "violation_share": 0.801250411319513
       },
       {
         "article": "9",
@@ -2843,7 +2843,7 @@
       ],
       [
         "2026-12",
-        70
+        69
       ]
     ],
     "cases_by_year": [
@@ -3093,7 +3093,7 @@
       ],
       [
         "2026",
-        828
+        827
       ]
     ],
     "paragraphs_by_month": [
@@ -5241,7 +5241,7 @@
       ],
       [
         "Committee",
-        7763
+        7762
       ],
       [
         "Other",
@@ -5269,7 +5269,7 @@
     "importance_breakdown": [
       [
         "3",
-        21170
+        21169
       ],
       [
         "2",
@@ -5287,7 +5287,7 @@
     "outcome_breakdown": [
       [
         "Violation only",
-        21998
+        21997
       ],
       [
         "Non-violation only",
@@ -5312,7 +5312,7 @@
       [
         "Committee",
         0.0,
-        7763,
+        7762,
         0
       ],
       [
@@ -5752,7 +5752,7 @@
       ],
       [
         "2026",
-        687,
+        686,
         68,
         52,
         21
@@ -7061,7 +7061,7 @@
         ],
         [
           "2026",
-          540,
+          539,
           3,
           13,
           17
@@ -7591,7 +7591,7 @@
         "2026",
         8,
         247,
-        573
+        572
       ]
     ],
     "text_languages_by_year": [
@@ -8027,7 +8027,7 @@
         0,
         128,
         696,
-        4
+        3
       ]
     ]
   },
@@ -8091,7 +8091,7 @@
       ],
       [
         "Azerbaijan",
-        439
+        438
       ],
       [
         "Austria",
@@ -8137,7 +8137,7 @@
       ],
       [
         "5",
-        4651
+        4650
       ],
       [
         "13",
@@ -8153,11 +8153,11 @@
       ],
       [
         "8",
-        3333
+        3332
       ],
       [
         "8-1",
-        2965
+        2964
       ],
       [
         "29",
@@ -8173,7 +8173,7 @@
       ],
       [
         "5-1",
-        2312
+        2311
       ],
       [
         "5-3",
@@ -8265,7 +8265,7 @@
       ],
       [
         "Committee",
-        7763
+        7762
       ],
       [
         "Grand Chamber",
@@ -8275,7 +8275,7 @@
     "importance_distribution": [
       [
         "3",
-        21170
+        21169
       ],
       [
         "2",
@@ -8395,9 +8395,9 @@
       ],
       [
         "5",
-        4121,
+        4120,
         637,
-        4758
+        4757
       ],
       [
         "13",
@@ -8407,9 +8407,9 @@
       ],
       [
         "8",
-        2436,
+        2435,
         752,
-        3188
+        3187
       ],
       [
         "P1-1",
@@ -8419,15 +8419,15 @@
       ],
       [
         "5-1",
-        1877,
+        1876,
         323,
-        2200
+        2199
       ],
       [
         "8-1",
-        1632,
+        1631,
         473,
-        2105
+        2104
       ],
       [
         "5-3",
@@ -8761,12 +8761,12 @@
       ],
       [
         "Azerbaijan",
-        439,
-        377,
+        438,
+        376,
         6,
         34,
         22,
-        93.62,
+        93.61,
         3
       ],
       [
@@ -9063,12 +9063,12 @@
       ],
       [
         "Azerbaijan",
-        439,
-        377,
+        438,
+        376,
         6,
         34,
         22,
-        93.62,
+        93.61,
         3
       ],
       [
@@ -9593,7 +9593,7 @@
     "outcomes": [
       [
         "Violation only",
-        21998
+        21997
       ],
       [
         "Non-violation only",
@@ -12118,10 +12118,10 @@
         },
         "Azerbaijan": {
           "code": "AZE",
-          "total": 439,
+          "total": 438,
           "violation_rate": 93.6,
           "outcomes": {
-            "violation_only": 377,
+            "violation_only": 376,
             "non_violation_only": 6,
             "both": 34,
             "neither": 22
@@ -12135,8 +12135,8 @@
             ],
             [
               "5",
-              103,
-              104
+              102,
+              103
             ],
             [
               "P1-1",
@@ -12155,8 +12155,8 @@
             ],
             [
               "8",
-              44,
-              45
+              43,
+              44
             ],
             [
               "34",
@@ -12291,7 +12291,7 @@
             40,
             39,
             48,
-            38
+            37
           ]
         },
         "Portugal": {
@@ -16847,41 +16847,41 @@
       "originating_body": 1.0,
       "importance": 1.0,
       "keywords": 0.0,
-      "separate_opinion": 0.9978328592712989,
-      "ecli": 0.999966138426114,
+      "separate_opinion": 0.9978327858860181,
+      "ecli": 0.999966137279469,
       "hudoc_url": 1.0,
       "represented_by": 0.857,
-      "strasbourg_caselaw": 0.41046999864553707,
+      "strasbourg_caselaw": 0.41048389827638754,
       "domestic_law": 0.0,
       "international_law": 0.0,
-      "rules_of_court": 0.030441554923472842,
+      "rules_of_court": 0.030442585757339744,
       "violation": 0.8206,
       "non-violation": 0.1543,
       "applicability": 0.0,
-      "conclusion": 0.99112826764188,
+      "conclusion": 0.9911279672208865,
       "chamber_composed_of": 0.0,
-      "article_no": 0.9854733848029257,
-      "hudoc_kpthesaurus": 0.9848638764729785,
-      "strasbourg_caselaw_any_language": 0.4264187999458215,
-      "extracted_application_numbers": 0.9966138426114046
+      "article_no": 0.985472892892215,
+      "hudoc_kpthesaurus": 0.9848633639226575,
+      "strasbourg_caselaw_any_language": 0.4264332396464732,
+      "extracted_application_numbers": 0.9966475906674342
     },
     "field_counts": {
-      "respondent_state": 29532,
-      "ecli": 29531,
-      "article_no": 29103,
-      "conclusion": 29270,
-      "originating_body": 29532,
-      "importance": 29532,
-      "hudoc_kpthesaurus": 29085,
+      "respondent_state": 29531,
+      "ecli": 29530,
+      "article_no": 29102,
+      "conclusion": 29269,
+      "originating_body": 29531,
+      "importance": 29531,
+      "hudoc_kpthesaurus": 29084,
       "strasbourg_caselaw": 12122,
       "rules_of_court": 899,
-      "separate_opinion": 29468,
+      "separate_opinion": 29467,
       "strasbourg_caselaw_any_language": 12593,
       "extracted_application_numbers": 29432
     }
   },
   "thesaurus_analytics": {
-    "cases_with_thesaurus": 29085,
+    "cases_with_thesaurus": 29084,
     "unique_terms": 492,
     "top_terms": [
       [
@@ -16910,7 +16910,7 @@
       ],
       [
         "(Art. 5) Right to liberty and security",
-        4647
+        4646
       ],
       [
         "(Art. 13) Right to an effective remedy",
@@ -16926,7 +16926,7 @@
       ],
       [
         "(Art. 8) Right to respect for private and family life",
-        3333
+        3332
       ],
       [
         "(Art. 13) Effective remedy",
@@ -16970,7 +16970,7 @@
       ],
       [
         "(Art. 5-1) Lawful arrest or detention",
-        1922
+        1921
       ],
       [
         "(Art. 10) Freedom of expression",
@@ -17712,7 +17712,7 @@
         ],
         [
           "(Art. 5) Right to liberty and security",
-          106
+          105
         ],
         [
           "(Art. 6-1) Fair hearing",
@@ -17736,7 +17736,7 @@
         ],
         [
           "(Art. 5-1) Lawful arrest or detention",
-          71
+          70
         ],
         [
           "(Art. P1-1-1) Peaceful enjoyment of possessions",
@@ -19877,7 +19877,7 @@
         98,
         165,
         120,
-        149,
+        148,
         65,
         100,
         92
@@ -20399,7 +20399,7 @@
           257,
           356,
           201,
-          149
+          148
         ],
         "(Art. 13) Right to an effective remedy": [
           0,
@@ -20651,7 +20651,7 @@
           194,
           198,
           170,
-          119
+          118
         ],
         "(Art. 13) Effective remedy": [
           0,
@@ -21344,7 +21344,7 @@
           175,
           257,
           127,
-          83
+          82
         ],
         "(Art. 10) Freedom of expression": [
           0,
@@ -24305,7 +24305,7 @@
           17,
           20,
           30,
-          22
+          21
         ],
         "#311": [
           0,
@@ -37074,9 +37074,9 @@
     "unit": "HUDOC judgment record, not an application or applicant",
     "since": "1959-01-01",
     "cutoff": "2026-12-18",
-    "catalog_verified_at": "2026-12-18T02:03:48.695652+00:00",
-    "catalog_sha256": "d94970bf62ba2fe7a6ef4801e23edc7557ae5eda346a20f1f88b869e05fe5a7a",
-    "catalog_content_sha256": "03a7631c0d66d419d1ee12952a7dc6df6a0c5de8e818c8f88118ded803bcb03a",
+    "catalog_verified_at": "2026-12-18T17:13:29.195676+00:00",
+    "catalog_sha256": "7144b1bb87e9d6b2fc6e24dbe5e08717f11e47a73b9e68404eec4281ce6260ea",
+    "catalog_content_sha256": "dc3edf1153c15106e6252c4733977de7c0e7692366df9029da836bf7286db204",
     "translation_title_warnings": [
       "001-115493",
       "001-120188",
@@ -37097,9 +37097,9 @@
     },
     "by_origin": {
       "Production inventory": 29528,
-      "Unavailable": 4
+      "Unavailable": 3
     },
-    "inventory_exported_at": "2026-12-18T02:04:52.136332+00:00",
+    "inventory_exported_at": "2026-12-18T17:14:14.399533+00:00",
     "paragraph_roles": {
       "footer": 29139,
       "signature": 35436,
