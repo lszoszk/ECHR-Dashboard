@@ -1,39 +1,39 @@
 {
   "schema_version": "judgment-citations-v1",
-  "generated_at": "2026-12-17T17:15:17.436146+00:00",
-  "cutoff": "2026-12-17",
+  "generated_at": "2026-12-18T02:06:06.970404+00:00",
+  "cutoff": "2026-12-18",
   "catalog_sha256": "05db554f138b01502945d97b0802988bd67ae95e004be8940448bf6f5c2e1d18",
-  "catalog_content_sha256": "fd8f2f53aac526b18c210323c9e7fc841ae966b728c0fb64786ade3de1c2a117",
-  "edges_sha256": "1f08732cf47d77136a2f191053ad19916f0a02e38c8f0ce710ddbd140e9b63a0",
+  "catalog_content_sha256": "03a7631c0d66d419d1ee12952a7dc6df6a0c5de8e818c8f88118ded803bcb03a",
+  "edges_sha256": "63e29aa52e4aec73b947fe182d464b34c841f58e445fab209c3c5628d57356d0",
   "statistics_scope_sha256": "d94970bf62ba2fe7a6ef4801e23edc7557ae5eda346a20f1f88b869e05fe5a7a",
   "scope": "Judgments only, English-flagged catalog identities with verified French ECLI aliases. Counts use bilingual HUDOC citation metadata, not full-text extraction.",
   "coverage": {
     "judgments": 29530,
-    "judgments_with_metadata": 12591,
+    "judgments_with_metadata": 12593,
     "metadata_versions_by_language": {
-      "ENG": 12120,
-      "FRE": 12378
+      "ENG": 12122,
+      "FRE": 12380
     },
-    "reference_observations": 349344,
+    "reference_observations": 349442,
     "by_status": {
-      "ambiguous": 21819,
+      "ambiguous": 21825,
       "chronology_conflict": 7,
-      "excluded_document_type": 30886,
+      "excluded_document_type": 30894,
       "identifier_conflict": 703,
-      "resolved": 277932,
+      "resolved": 278009,
       "self_reference": 4,
-      "unresolved": 17993
+      "unresolved": 18000
     },
     "by_method": {
-      "application_date": 144100,
-      "application_title": 96057,
-      "explicit_non_judgment": 30886,
-      "insufficient_identifiers": 848,
+      "application_date": 144170,
+      "application_title": 96075,
+      "explicit_non_judgment": 30894,
+      "insufficient_identifiers": 850,
       "multiple_reference_dates": 318,
       "title_date": 77135
     },
-    "unique_edges": 141519,
-    "judgments_with_resolved_citations": 12249,
+    "unique_edges": 141555,
+    "judgments_with_resolved_citations": 12251,
     "identity_issues": [
       {
         "reason": "unpaired_french_identity",
@@ -239,7 +239,7 @@
         "ENG",
         "FRE"
       ],
-      "cited_by_count": 429
+      "cited_by_count": 430
     },
     {
       "judgment_id": "ECLI:CE:ECHR:1996:1218JUD002198793",
@@ -281,7 +281,7 @@
         "ENG",
         "FRE"
       ],
-      "cited_by_count": 411
+      "cited_by_count": 412
     },
     {
       "judgment_id": "ECLI:CE:ECHR:2000:0627JUD002198693",
@@ -323,7 +323,7 @@
         "ENG",
         "FRE"
       ],
-      "cited_by_count": 357
+      "cited_by_count": 358
     },
     {
       "judgment_id": "ECLI:CE:ECHR:1982:0923JUD000715175",
@@ -7286,6 +7286,7 @@
     ],
     "001-181591": [
       "001-254051",
+      "001-254054",
       "001-254049",
       "001-254119",
       "001-253821",
@@ -8556,6 +8557,7 @@
       "001-58233"
     ],
     "001-59087": [
+      "001-254054",
       "001-253158",
       "001-250157",
       "001-249818",
@@ -9786,6 +9788,7 @@
       "001-58915"
     ],
     "001-142199": [
+      "001-254053",
       "001-254345",
       "001-254277",
       "001-254321",
@@ -46234,6 +46237,16 @@
       "date": "2026-12-17",
       "ecli": "ECLI:CE:ECHR:2026:1217JUD001766020"
     },
+    "001-254054": {
+      "title": "A AND OTHERS v. SLOVAKIA",
+      "date": "2026-12-17",
+      "ecli": "ECLI:CE:ECHR:2026:1217JUD002271625"
+    },
+    "001-254053": {
+      "title": "BEVAN AND OTHERS v. THE CZECH REPUBLIC",
+      "date": "2026-12-17",
+      "ecli": "ECLI:CE:ECHR:2026:1217JUD002713723"
+    },
     "001-254051": {
       "title": "AL MADANI v. THE NETHERLANDS",
       "date": "2026-12-17",
@@ -46242,7 +46255,7 @@
   },
   "with_extracted_appno": {
     "scope": "As above, plus application numbers HUDOC extracted from the full text of each judgment. A number resolves only when one earlier judgment in the catalog has that application; the citing judgment's own numbers are skipped and several judgments of one application stay ambiguous. Counts are lower bounds and the numbers carry no citation context.",
-    "edges_sha256": "60f3e670cc14cec119adec8632e9346bbf3fb51ea5275d35b0b8fa51b05c6c2d",
+    "edges_sha256": "2b34f46c6c773196eba984f63ec16f4ed28d6e928bcad242fb2f3080c431108f",
     "coverage": {
       "judgments": 29530,
       "judgments_with_metadata": 29495,
@@ -46255,10 +46268,10 @@
         "self_reference": 74035,
         "unresolved": 68529
       },
-      "unique_edges": 282949,
-      "edges_from_curated_list": 141519,
+      "unique_edges": 282958,
+      "edges_from_curated_list": 141555,
       "edges_from_extracted_application": 235061,
-      "edges_in_both": 93631,
+      "edges_in_both": 93658,
       "judgments_with_resolved_citations": 27891,
       "full_text_analyzed": false
     },
@@ -46388,7 +46401,7 @@
           "FRE"
         ],
         "cited_by_count": 1049,
-        "cited_by_curated_list": 299,
+        "cited_by_curated_list": 300,
         "cited_by_extracted_application": 1038
       },
       {
@@ -295465,31 +295478,31 @@
     },
     "coverage": {
       "judgments": 29530,
-      "judgments_with_metadata": 12591,
+      "judgments_with_metadata": 12593,
       "metadata_versions_by_language": {
-        "ENG": 12120,
-        "FRE": 12378
+        "ENG": 12122,
+        "FRE": 12380
       },
-      "reference_observations": 349344,
+      "reference_observations": 349442,
       "by_status": {
-        "ambiguous": 21819,
+        "ambiguous": 21825,
         "chronology_conflict": 7,
-        "excluded_document_type": 30886,
+        "excluded_document_type": 30894,
         "identifier_conflict": 703,
-        "resolved": 277932,
+        "resolved": 278009,
         "self_reference": 4,
-        "unresolved": 17993
+        "unresolved": 18000
       },
       "by_method": {
-        "application_date": 144100,
-        "application_title": 96057,
-        "explicit_non_judgment": 30886,
-        "insufficient_identifiers": 848,
+        "application_date": 144170,
+        "application_title": 96075,
+        "explicit_non_judgment": 30894,
+        "insufficient_identifiers": 850,
         "multiple_reference_dates": 318,
         "title_date": 77135
       },
-      "unique_edges": 141519,
-      "judgments_with_resolved_citations": 12249,
+      "unique_edges": 141555,
+      "judgments_with_resolved_citations": 12251,
       "identity_issues": [
         {
           "reason": "unpaired_french_identity",

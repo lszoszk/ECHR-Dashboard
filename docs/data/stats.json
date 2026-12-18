@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:14:35.482356+00:00",
+  "generated_at": "2026-12-18T02:05:24.033505+00:00",
   "source_file": "Verified HUDOC catalog + production text inventory + local ENG/FRE bundles",
   "schema_version": "echr-dashboard-v2",
   "parser_version": "2.0.0",
@@ -30,8 +30,8 @@
     "other_cases": 0,
     "key_cases": 1115,
     "separate_opinion_cases": 3948,
-    "cases_with_strasbourg_caselaw": 12120,
-    "avg_strasbourg_citations_per_case": 5.915989435188948,
+    "cases_with_strasbourg_caselaw": 12122,
+    "avg_strasbourg_citations_per_case": 5.917648652309359,
     "cases_with_domestic_law": 0,
     "cases_with_international_law": 0,
     "cases_with_rules_of_court": 899,
@@ -8035,7 +8035,7 @@
     "countries_top": [
       [
         "Russia",
-        4259
+        4260
       ],
       [
         "Turkey",
@@ -8621,10 +8621,10 @@
     "state_outcomes_top": [
       [
         "Russia",
-        4259,
+        4260,
         3580,
         119,
-        464,
+        465,
         96,
         94.95,
         17
@@ -8923,10 +8923,10 @@
     "state_outcomes_all": [
       [
         "Russia",
-        4259,
+        4260,
         3580,
         119,
-        464,
+        465,
         96,
         94.95,
         17
@@ -9398,7 +9398,7 @@
         "Turkey",
         "Italy"
       ],
-      "judgments": 11223
+      "judgments": 11224
     },
     "inadmissibility_grounds_top": [
       [
@@ -9456,7 +9456,7 @@
       [
         "Bottazzi v. Italy [GC], no. 34884/97, \u00a7 22, \u00a7 30, ECHR 1999-V",
         498,
-        0.29,
+        0.28,
         0.86
       ],
       [
@@ -10207,12 +10207,12 @@
         },
         "Russia": {
           "code": "RUS",
-          "total": 4259,
+          "total": 4260,
           "violation_rate": 95.0,
           "outcomes": {
             "violation_only": 3580,
             "non_violation_only": 119,
-            "both": 464,
+            "both": 465,
             "neither": 96
           },
           "settled": 17,
@@ -10239,8 +10239,8 @@
             ],
             [
               "8",
-              518,
-              544
+              519,
+              545
             ],
             [
               "11",
@@ -10254,8 +10254,8 @@
             ],
             [
               "P1-1",
-              416,
-              438
+              417,
+              439
             ],
             [
               "10",
@@ -10395,7 +10395,7 @@
             217,
             302,
             156,
-            83
+            84
           ]
         },
         "Netherlands": {
@@ -16851,7 +16851,7 @@
       "ecli": 0.999966138426114,
       "hudoc_url": 1.0,
       "represented_by": 0.857,
-      "strasbourg_caselaw": 0.41040227549776515,
+      "strasbourg_caselaw": 0.41046999864553707,
       "domestic_law": 0.0,
       "international_law": 0.0,
       "rules_of_court": 0.030441554923472842,
@@ -16862,7 +16862,7 @@
       "chamber_composed_of": 0.0,
       "article_no": 0.9854733848029257,
       "hudoc_kpthesaurus": 0.9848638764729785,
-      "strasbourg_caselaw_any_language": 0.42635107679804957,
+      "strasbourg_caselaw_any_language": 0.4264187999458215,
       "extracted_application_numbers": 0.9966138426114046
     },
     "field_counts": {
@@ -16873,10 +16873,10 @@
       "originating_body": 29532,
       "importance": 29532,
       "hudoc_kpthesaurus": 29085,
-      "strasbourg_caselaw": 12120,
+      "strasbourg_caselaw": 12122,
       "rules_of_court": 899,
       "separate_opinion": 29468,
-      "strasbourg_caselaw_any_language": 12591,
+      "strasbourg_caselaw_any_language": 12593,
       "extracted_application_numbers": 29432
     }
   },
@@ -37073,10 +37073,10 @@
     ],
     "unit": "HUDOC judgment record, not an application or applicant",
     "since": "1959-01-01",
-    "cutoff": "2026-12-17",
-    "catalog_verified_at": "2026-12-17T17:13:33.251060+00:00",
+    "cutoff": "2026-12-18",
+    "catalog_verified_at": "2026-12-18T02:03:48.695652+00:00",
     "catalog_sha256": "d94970bf62ba2fe7a6ef4801e23edc7557ae5eda346a20f1f88b869e05fe5a7a",
-    "catalog_content_sha256": "fd8f2f53aac526b18c210323c9e7fc841ae966b728c0fb64786ade3de1c2a117",
+    "catalog_content_sha256": "03a7631c0d66d419d1ee12952a7dc6df6a0c5de8e818c8f88118ded803bcb03a",
     "translation_title_warnings": [
       "001-115493",
       "001-120188",
@@ -37099,7 +37099,7 @@
       "Production inventory": 29528,
       "Unavailable": 4
     },
-    "inventory_exported_at": "2026-12-17T17:14:02.044767+00:00",
+    "inventory_exported_at": "2026-12-18T02:04:52.136332+00:00",
     "paragraph_roles": {
       "footer": 29139,
       "signature": 35436,
