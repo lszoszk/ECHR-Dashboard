@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:05:19.507092+00:00",
+  "generated_at": "2026-12-20T02:04:23.087911+00:00",
   "source_file": "Verified HUDOC catalog + production text inventory + local ENG/FRE bundles",
   "schema_version": "echr-dashboard-v2",
   "parser_version": "2.0.0",
@@ -10,13 +10,13 @@
     "input_record_count": 29531,
     "schema_version": "echr-dashboard-v2",
     "parser_version": "2.0.0",
-    "total_paragraphs": 4434551,
+    "total_paragraphs": 4434875,
     "dated_cases": 29531,
     "undated_cases": 0,
     "date_range_label": "14 Nov 1960 \u2013 17 Dec 2026",
     "unique_countries": 47,
     "unique_articles": 288,
-    "avg_paragraphs_per_case": 150.18121782714712,
+    "avg_paragraphs_per_case": 150.18710420264824,
     "median_paragraphs_per_case": 109.0,
     "p90_paragraphs_per_case": 259.0,
     "min_paragraphs_per_case": 2,
@@ -43,7 +43,7 @@
     "outcome_non_violation_only": 2321,
     "outcome_both": 2235,
     "outcome_neither": 2978,
-    "cases_with_text": 29528
+    "cases_with_text": 29529
   },
   "article_analytics": {
     "method": "Primary article families; one judgment record per article and outcome bucket. Includes conjunction-related HUDOC tags, not necessarily standalone findings. Violation share = (violation-only + mixed) / judgments with either outcome tag. Untagged outcomes are excluded, not classified as non-violations.",
@@ -5227,7 +5227,7 @@
       ],
       [
         "2026-12",
-        12348
+        12672
       ]
     ],
     "chamber_breakdown": [
@@ -8025,9 +8025,9 @@
       [
         "2026",
         0,
-        128,
+        129,
         696,
-        3
+        2
       ]
     ]
   },
@@ -8199,7 +8199,7 @@
     "sections": [
       [
         "Merits",
-        1087195
+        1087321
       ],
       [
         "Circumstances of the Case",
@@ -8207,11 +8207,11 @@
       ],
       [
         "Appendix",
-        850545
+        850547
       ],
       [
         "Header",
-        436764
+        436783
       ],
       [
         "Legal Framework",
@@ -8223,7 +8223,7 @@
       ],
       [
         "Operative Part",
-        253124
+        253137
       ],
       [
         "Procedure",
@@ -8231,7 +8231,7 @@
       ],
       [
         "Separate Opinion",
-        78503
+        78518
       ],
       [
         "Admissibility",
@@ -8243,7 +8243,7 @@
       ],
       [
         "Facts (unsegmented)",
-        7329
+        7478
       ],
       [
         "Summary",
@@ -37073,10 +37073,10 @@
     ],
     "unit": "HUDOC judgment record, not an application or applicant",
     "since": "1959-01-01",
-    "cutoff": "2026-12-19",
-    "catalog_verified_at": "2026-12-19T02:03:51.940162+00:00",
+    "cutoff": "2026-12-20",
+    "catalog_verified_at": "2026-12-20T02:03:24.233951+00:00",
     "catalog_sha256": "7144b1bb87e9d6b2fc6e24dbe5e08717f11e47a73b9e68404eec4281ce6260ea",
-    "catalog_content_sha256": "e64c50c67bcf95841fdb9c2f02fabfb61be1c94f7eb6bd7a7c1805fdd1f0b529",
+    "catalog_content_sha256": "699d539120d0f015d05b77ca07789499100601c6d399788872723efda7d33079",
     "translation_title_warnings": [
       "001-115493",
       "001-120188",
@@ -37092,22 +37092,22 @@
   },
   "text_coverage": {
     "by_language": {
-      "FRE": 9308,
+      "FRE": 9309,
       "Unknown": 20220
     },
     "by_origin": {
-      "Production inventory": 29528,
-      "Unavailable": 3
+      "Production inventory": 29529,
+      "Unavailable": 2
     },
-    "inventory_exported_at": "2026-12-19T02:04:49.155972+00:00",
+    "inventory_exported_at": "2026-12-20T02:03:52.628117+00:00",
     "paragraph_roles": {
-      "footer": 29139,
-      "signature": 35436,
-      "heading": 310653,
-      "paragraph": 1986184,
-      "metadata": 218940,
-      "quote": 415920,
-      "operative_list": 206486,
+      "footer": 29140,
+      "signature": 35437,
+      "heading": 310708,
+      "paragraph": 1986369,
+      "metadata": 218948,
+      "quote": 415983,
+      "operative_list": 206497,
       "heading_h0": 95614,
       "heading_h1": 90956,
       "heading_h2": 132914,
