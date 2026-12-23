@@ -1,9 +1,9 @@
 {
   "schema_version": "judgment-citations-v1",
-  "generated_at": "2026-12-23T02:06:28.804986+00:00",
+  "generated_at": "2026-12-23T17:14:45.948691+00:00",
   "cutoff": "2026-12-23",
   "catalog_sha256": "f78840418d767e759433787471b9b8fbcbf730721cde6e06487a25a575b07e9d",
-  "catalog_content_sha256": "3ff415a72b372bdb6ad54679d3035b1d165e8ee495f69742fc9e131e7385f03b",
+  "catalog_content_sha256": "3f69d9379700374b39b4f59c0ed2218f5af7f061d111a7bf57b6235d8635fb8c",
   "edges_sha256": "63e29aa52e4aec73b947fe182d464b34c841f58e445fab209c3c5628d57356d0",
   "statistics_scope_sha256": "7144b1bb87e9d6b2fc6e24dbe5e08717f11e47a73b9e68404eec4281ce6260ea",
   "scope": "Judgments only, English-flagged catalog identities with verified French ECLI aliases. Counts use bilingual HUDOC citation metadata, not full-text extraction.",
@@ -14,18 +14,18 @@
       "ENG": 12122,
       "FRE": 12380
     },
-    "reference_observations": 349442,
+    "reference_observations": 349436,
     "by_status": {
       "ambiguous": 21825,
       "chronology_conflict": 7,
       "excluded_document_type": 30894,
       "identifier_conflict": 703,
-      "resolved": 278009,
+      "resolved": 278003,
       "self_reference": 4,
       "unresolved": 18000
     },
     "by_method": {
-      "application_date": 144172,
+      "application_date": 144166,
       "application_title": 96073,
       "explicit_non_judgment": 30894,
       "insufficient_identifiers": 850,
@@ -140269,7 +140269,7 @@
         "ecli": "ECLI:CE:ECHR:2026:1215JUD004270718"
       },
       "001-254034": {
-        "title": "ALIYEV (No. 2) v. AZERBAIJAN",
+        "title": "ALIYEV v. AZERBAIJAN (No. 2)",
         "date": "2026-12-15",
         "ecli": "ECLI:CE:ECHR:2026:1215JUD005132416"
       },
@@ -140403,7 +140403,7 @@
         "ecli": "ECLI:CE:ECHR:2018:0320JUD003768510",
         "collection": "GRANDCHAMBER",
         "cited_by_count": 1139,
-        "cited_by_french_only": 201
+        "cited_by_french_only": 200
       },
       {
         "case_id": "001-57506",
@@ -140439,7 +140439,7 @@
         "ecli": "ECLI:CE:ECHR:2014:0325JUD001715311",
         "collection": "GRANDCHAMBER",
         "cited_by_count": 976,
-        "cited_by_french_only": 165
+        "cited_by_french_only": 164
       },
       {
         "case_id": "001-60449",
@@ -245153,7 +245153,7 @@
         "title": "SEKOUR v. FRANCE",
         "date": "2026-03-12",
         "ecli": "ECLI:CE:ECHR:2026:0312JUD005249619",
-        "french_only": true
+        "french_only": false
       },
       "001-249345": {
         "title": "HAKOBYAN v. ARMENIA",
@@ -295497,18 +295497,18 @@
         "ENG": 12122,
         "FRE": 12380
       },
-      "reference_observations": 349442,
+      "reference_observations": 349436,
       "by_status": {
         "ambiguous": 21825,
         "chronology_conflict": 7,
         "excluded_document_type": 30894,
         "identifier_conflict": 703,
-        "resolved": 278009,
+        "resolved": 278003,
         "self_reference": 4,
         "unresolved": 18000
       },
       "by_method": {
-        "application_date": 144172,
+        "application_date": 144166,
         "application_title": 96073,
         "explicit_non_judgment": 30894,
         "insufficient_identifiers": 850,
@@ -295574,9 +295574,9 @@
         }
       ],
       "full_text_analyzed": false,
-      "cited_judgments": 15839,
-      "citation_pairs": 355681,
-      "french_only_pairs": 59829
+      "cited_judgments": 15842,
+      "citation_pairs": 355748,
+      "french_only_pairs": 59780
     }
   }
 }

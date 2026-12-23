@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:05:46.774015+00:00",
+  "generated_at": "2026-12-23T17:14:04.268610+00:00",
   "source_file": "Verified HUDOC catalog + production text inventory + local ENG/FRE bundles",
   "schema_version": "echr-dashboard-v2",
   "parser_version": "2.0.0",
@@ -10,13 +10,13 @@
     "input_record_count": 29531,
     "schema_version": "echr-dashboard-v2",
     "parser_version": "2.0.0",
-    "total_paragraphs": 4435349,
+    "total_paragraphs": 4435353,
     "dated_cases": 29531,
     "undated_cases": 0,
     "date_range_label": "14 Nov 1960 \u2013 17 Dec 2026",
     "unique_countries": 47,
     "unique_articles": 288,
-    "avg_paragraphs_per_case": 150.192983644306,
+    "avg_paragraphs_per_case": 150.1931190951881,
     "median_paragraphs_per_case": 109.0,
     "p90_paragraphs_per_case": 259.0,
     "min_paragraphs_per_case": 2,
@@ -31,7 +31,7 @@
     "key_cases": 1120,
     "separate_opinion_cases": 3948,
     "cases_with_strasbourg_caselaw": 12122,
-    "avg_strasbourg_citations_per_case": 5.917849039991873,
+    "avg_strasbourg_citations_per_case": 5.91774745183028,
     "cases_with_domestic_law": 0,
     "cases_with_international_law": 0,
     "cases_with_rules_of_court": 899,
@@ -5191,7 +5191,7 @@
       ],
       [
         "2026-03",
-        10718
+        10722
       ],
       [
         "2026-04",
@@ -8025,8 +8025,8 @@
       [
         "2026",
         0,
-        131,
-        696,
+        129,
+        698,
         0
       ]
     ]
@@ -8199,11 +8199,11 @@
     "sections": [
       [
         "Merits",
-        1087549
+        1087514
       ],
       [
         "Circumstances of the Case",
-        896511
+        896136
       ],
       [
         "Appendix",
@@ -8215,19 +8215,19 @@
       ],
       [
         "Legal Framework",
-        313315
+        313394
       ],
       [
         "Just Satisfaction",
-        288577
+        288588
       ],
       [
         "Operative Part",
-        253143
+        253167
       ],
       [
         "Procedure",
-        145833
+        145831
       ],
       [
         "Separate Opinion",
@@ -8243,7 +8243,7 @@
       ],
       [
         "Facts (unsegmented)",
-        7581
+        7883
       ],
       [
         "Summary",
@@ -37074,9 +37074,9 @@
     "unit": "HUDOC judgment record, not an application or applicant",
     "since": "1959-01-01",
     "cutoff": "2026-12-23",
-    "catalog_verified_at": "2026-12-23T02:02:54.254545+00:00",
+    "catalog_verified_at": "2026-12-23T17:12:59.265627+00:00",
     "catalog_sha256": "7144b1bb87e9d6b2fc6e24dbe5e08717f11e47a73b9e68404eec4281ce6260ea",
-    "catalog_content_sha256": "3ff415a72b372bdb6ad54679d3035b1d165e8ee495f69742fc9e131e7385f03b",
+    "catalog_content_sha256": "3f69d9379700374b39b4f59c0ed2218f5af7f061d111a7bf57b6235d8635fb8c",
     "translation_title_warnings": [
       "001-115493",
       "001-120188",
@@ -37092,21 +37092,21 @@
   },
   "text_coverage": {
     "by_language": {
-      "FRE": 9311,
-      "Unknown": 20220
+      "FRE": 9309,
+      "Unknown": 20222
     },
     "by_origin": {
       "Production inventory": 29531
     },
-    "inventory_exported_at": "2026-12-23T02:05:13.325889+00:00",
+    "inventory_exported_at": "2026-12-23T17:13:34.325090+00:00",
     "paragraph_roles": {
       "footer": 29142,
       "signature": 35439,
       "heading": 310786,
-      "paragraph": 1986620,
-      "metadata": 218964,
-      "quote": 416104,
-      "operative_list": 206501,
+      "paragraph": 1986614,
+      "metadata": 218965,
+      "quote": 416107,
+      "operative_list": 206507,
       "heading_h0": 95614,
       "heading_h1": 90956,
       "heading_h2": 132914,
