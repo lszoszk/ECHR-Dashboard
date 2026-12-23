@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-22T17:14:46.650657+00:00",
+  "generated_at": "2026-12-23T02:05:46.774015+00:00",
   "source_file": "Verified HUDOC catalog + production text inventory + local ENG/FRE bundles",
   "schema_version": "echr-dashboard-v2",
   "parser_version": "2.0.0",
   "summary": {
-    "total_cases": 29530,
+    "total_cases": 29531,
     "total_press_releases": 0,
     "total_other_documents": 0,
-    "input_record_count": 29530,
+    "input_record_count": 29531,
     "schema_version": "echr-dashboard-v2",
     "parser_version": "2.0.0",
-    "total_paragraphs": 4435185,
-    "dated_cases": 29530,
+    "total_paragraphs": 4435349,
+    "dated_cases": 29531,
     "undated_cases": 0,
     "date_range_label": "14 Nov 1960 \u2013 17 Dec 2026",
     "unique_countries": 47,
     "unique_articles": 288,
-    "avg_paragraphs_per_case": 150.19251608533693,
+    "avg_paragraphs_per_case": 150.192983644306,
     "median_paragraphs_per_case": 109.0,
     "p90_paragraphs_per_case": 259.0,
     "min_paragraphs_per_case": 2,
     "max_paragraphs_per_case": 51650,
-    "violation_cases": 24231,
+    "violation_cases": 24232,
     "non_violation_cases": 4556,
-    "grand_chamber_share": 1.7880121909922113,
+    "grand_chamber_share": 1.7879516440350816,
     "grand_chamber_cases": 528,
-    "chamber_cases": 21240,
+    "chamber_cases": 21241,
     "committee_cases": 7762,
     "other_cases": 0,
     "key_cases": 1120,
     "separate_opinion_cases": 3948,
-    "cases_with_strasbourg_caselaw": 12121,
-    "avg_strasbourg_citations_per_case": 5.916390111750762,
+    "cases_with_strasbourg_caselaw": 12122,
+    "avg_strasbourg_citations_per_case": 5.917849039991873,
     "cases_with_domestic_law": 0,
     "cases_with_international_law": 0,
     "cases_with_rules_of_court": 899,
@@ -39,11 +39,11 @@
     "struck_out_cases": 1323,
     "procedural_aspect_cases": 2151,
     "substantive_aspect_cases": 3895,
-    "outcome_violation_only": 21996,
+    "outcome_violation_only": 21997,
     "outcome_non_violation_only": 2321,
     "outcome_both": 2235,
     "outcome_neither": 2978,
-    "cases_with_text": 29530
+    "cases_with_text": 29531
   },
   "article_analytics": {
     "method": "Primary article families; one judgment record per article and outcome bucket. Includes conjunction-related HUDOC tags, not necessarily standalone findings. Violation share = (violation-only + mixed) / judgments with either outcome tag. Untagged outcomes are excluded, not classified as non-violations.",
@@ -106,14 +106,14 @@
       },
       {
         "article": "6",
-        "referenced": 15564,
-        "violation_only": 12815,
+        "referenced": 15565,
+        "violation_only": 12816,
         "non_violation_only": 1068,
         "mixed": 364,
         "without_outcome": 1317,
-        "with_outcome": 14247,
-        "with_violation": 13179,
-        "violation_share": 0.9250368498631291
+        "with_outcome": 14248,
+        "with_violation": 13180,
+        "violation_share": 0.925042111173498
       },
       {
         "article": "7",
@@ -414,11 +414,11 @@
       },
       {
         "article": "41",
-        "referenced": 10422,
+        "referenced": 10423,
         "violation_only": 0,
         "non_violation_only": 0,
         "mixed": 0,
-        "without_outcome": 10422,
+        "without_outcome": 10423,
         "with_outcome": 0,
         "with_violation": 0,
         "violation_share": null
@@ -2799,7 +2799,7 @@
       ],
       [
         "2026-01",
-        82
+        83
       ],
       [
         "2026-02",
@@ -3093,7 +3093,7 @@
       ],
       [
         "2026",
-        826
+        827
       ]
     ],
     "paragraphs_by_month": [
@@ -5183,7 +5183,7 @@
       ],
       [
         "2026-01",
-        13288
+        13452
       ],
       [
         "2026-02",
@@ -5237,7 +5237,7 @@
       ],
       [
         "Chamber",
-        21240
+        21241
       ],
       [
         "Committee",
@@ -5273,7 +5273,7 @@
       ],
       [
         "2",
-        6157
+        6158
       ],
       [
         "Key cases",
@@ -5287,7 +5287,7 @@
     "outcome_breakdown": [
       [
         "Violation only",
-        21996
+        21997
       ],
       [
         "Non-violation only",
@@ -5306,7 +5306,7 @@
       [
         "Chamber",
         16.55,
-        21240,
+        21241,
         3515
       ],
       [
@@ -5752,7 +5752,7 @@
       ],
       [
         "2026",
-        685,
+        686,
         68,
         52,
         21
@@ -6625,7 +6625,7 @@
         ],
         [
           "2026",
-          142,
+          143,
           64,
           37,
           3
@@ -7590,7 +7590,7 @@
       [
         "2026",
         8,
-        246,
+        247,
         572
       ]
     ],
@@ -8025,7 +8025,7 @@
       [
         "2026",
         0,
-        130,
+        131,
         696,
         0
       ]
@@ -8111,21 +8111,21 @@
       ],
       [
         "Belgium",
-        326
+        327
       ]
     ],
     "articles_top": [
       [
         "6",
-        15564
+        15565
       ],
       [
         "6-1",
-        13720
+        13721
       ],
       [
         "41",
-        10422
+        10423
       ],
       [
         "3",
@@ -8199,19 +8199,19 @@
     "sections": [
       [
         "Merits",
-        1087462
+        1087549
       ],
       [
         "Circumstances of the Case",
-        896468
+        896511
       ],
       [
         "Appendix",
-        850549
+        850551
       ],
       [
         "Header",
-        436800
+        436822
       ],
       [
         "Legal Framework",
@@ -8223,11 +8223,11 @@
       ],
       [
         "Operative Part",
-        253134
+        253143
       ],
       [
         "Procedure",
-        145832
+        145833
       ],
       [
         "Separate Opinion",
@@ -8261,7 +8261,7 @@
     "originating_bodies_top": [
       [
         "Chamber",
-        21240
+        21241
       ],
       [
         "Committee",
@@ -8279,7 +8279,7 @@
       ],
       [
         "2",
-        6157
+        6158
       ],
       [
         "Key cases",
@@ -8377,15 +8377,15 @@
     "article_outcomes_top": [
       [
         "6",
-        13179,
+        13180,
         1432,
-        14611
+        14612
       ],
       [
         "6-1",
-        11445,
+        11446,
         1233,
-        12678
+        12679
       ],
       [
         "3",
@@ -8811,12 +8811,12 @@
       ],
       [
         "Belgium",
-        326,
-        185,
+        327,
+        186,
         69,
         38,
         34,
-        68.4,
+        68.5,
         19
       ],
       [
@@ -9113,12 +9113,12 @@
       ],
       [
         "Belgium",
-        326,
-        185,
+        327,
+        186,
         69,
         38,
         34,
-        68.4,
+        68.5,
         19
       ],
       [
@@ -9456,7 +9456,7 @@
       [
         "Bottazzi v. Italy [GC], no. 34884/97, \u00a7 22, \u00a7 30, ECHR 1999-V",
         498,
-        0.29,
+        0.28,
         0.86
       ],
       [
@@ -9593,7 +9593,7 @@
     "outcomes": [
       [
         "Violation only",
-        21996
+        21997
       ],
       [
         "Non-violation only",
@@ -15602,10 +15602,10 @@
         },
         "Belgium": {
           "code": "BEL",
-          "total": 326,
-          "violation_rate": 68.4,
+          "total": 327,
+          "violation_rate": 68.5,
           "outcomes": {
-            "violation_only": 185,
+            "violation_only": 186,
             "non_violation_only": 69,
             "both": 38,
             "neither": 34
@@ -15614,8 +15614,8 @@
           "articles": [
             [
               "6",
-              137,
-              168
+              138,
+              169
             ],
             [
               "5",
@@ -15770,7 +15770,7 @@
             10,
             4,
             8,
-            6
+            7
           ]
         },
         "Albania": {
@@ -16847,50 +16847,50 @@
       "originating_body": 1.0,
       "importance": 1.0,
       "keywords": 0.0,
-      "separate_opinion": 0.997832712495767,
-      "ecli": 0.9999661361327463,
+      "separate_opinion": 0.9978327858860181,
+      "ecli": 0.999966137279469,
       "hudoc_url": 1.0,
       "represented_by": 0.857,
-      "strasbourg_caselaw": 0.4104639349813749,
+      "strasbourg_caselaw": 0.41048389827638754,
       "domestic_law": 0.0,
       "international_law": 0.0,
-      "rules_of_court": 0.030443616661022688,
+      "rules_of_court": 0.030442585757339744,
       "violation": 0.8206,
       "non-violation": 0.1543,
       "applicability": 0.0,
-      "conclusion": 0.9911276667795462,
+      "conclusion": 0.9911279672208865,
       "chamber_composed_of": 0.0,
-      "article_no": 0.9854724009481883,
-      "hudoc_kpthesaurus": 0.9848628513376227,
-      "strasbourg_caselaw_any_language": 0.4264138164578395,
-      "extracted_application_numbers": 0.9966474771418896
+      "article_no": 0.985472892892215,
+      "hudoc_kpthesaurus": 0.9848633639226575,
+      "strasbourg_caselaw_any_language": 0.4264332396464732,
+      "extracted_application_numbers": 0.9966475906674342
     },
     "field_counts": {
-      "respondent_state": 29530,
-      "ecli": 29529,
-      "article_no": 29101,
-      "conclusion": 29268,
-      "originating_body": 29530,
-      "importance": 29530,
-      "hudoc_kpthesaurus": 29083,
-      "strasbourg_caselaw": 12121,
+      "respondent_state": 29531,
+      "ecli": 29530,
+      "article_no": 29102,
+      "conclusion": 29269,
+      "originating_body": 29531,
+      "importance": 29531,
+      "hudoc_kpthesaurus": 29084,
+      "strasbourg_caselaw": 12122,
       "rules_of_court": 899,
-      "separate_opinion": 29466,
-      "strasbourg_caselaw_any_language": 12592,
-      "extracted_application_numbers": 29431
+      "separate_opinion": 29467,
+      "strasbourg_caselaw_any_language": 12593,
+      "extracted_application_numbers": 29432
     }
   },
   "thesaurus_analytics": {
-    "cases_with_thesaurus": 29083,
+    "cases_with_thesaurus": 29084,
     "unique_terms": 492,
     "top_terms": [
       [
         "(Art. 6) Right to a fair trial",
-        15556
+        15557
       ],
       [
         "(Art. 41) Just satisfaction",
-        10422
+        10423
       ],
       [
         "(Art. 6-1) Reasonable time",
@@ -16918,7 +16918,7 @@
       ],
       [
         "(Art. 6) Criminal proceedings",
-        3880
+        3881
       ],
       [
         "(Art. 35) Admissibility criteria",
@@ -16950,11 +16950,11 @@
       ],
       [
         "(Art. 41) Non-pecuniary damage \u2013 award",
-        2453
+        2454
       ],
       [
         "(Art. 41) Non-pecuniary damage",
-        2405
+        2406
       ],
       [
         "(Art. 41) Pecuniary damage",
@@ -17002,7 +17002,7 @@
       ],
       [
         "(Art. 6-1) Impartial tribunal",
-        1248
+        1249
       ]
     ],
     "top_cooccurrences": [
@@ -17011,7 +17011,7 @@
           "(Art. 41) Just satisfaction",
           "(Art. 6) Right to a fair trial"
         ],
-        6015
+        6016
       ],
       [
         [
@@ -17032,7 +17032,7 @@
           "(Art. 6) Criminal proceedings",
           "(Art. 6) Right to a fair trial"
         ],
-        3880
+        3881
       ],
       [
         [
@@ -17109,7 +17109,7 @@
           "(Art. 41) Just satisfaction",
           "(Art. 41) Non-pecuniary damage \u2013 award"
         ],
-        2453
+        2454
       ]
     ],
     "top_terms_by_country": {
@@ -17914,15 +17914,15 @@
       "Belgium": [
         [
           "(Art. 6) Right to a fair trial",
-          182
+          183
         ],
         [
           "(Art. 41) Just satisfaction",
-          151
+          152
         ],
         [
           "(Art. 6) Criminal proceedings",
-          73
+          74
         ],
         [
           "(Art. 6-1) Fair hearing",
@@ -17945,11 +17945,11 @@
           54
         ],
         [
-          "(Art. 6) Civil proceedings",
-          48
+          "(Art. 41) Non-pecuniary damage \u2013 award",
+          49
         ],
         [
-          "(Art. 41) Non-pecuniary damage \u2013 award",
+          "(Art. 6) Civil proceedings",
           48
         ]
       ],
@@ -19871,15 +19871,15 @@
       ],
       [
         "2026",
-        324,
-        167,
+        325,
+        168,
         81,
         98,
         165,
         120,
         148,
         65,
-        99,
+        100,
         92
       ]
     ],
@@ -20021,7 +20021,7 @@
           387,
           506,
           431,
-          324
+          325
         ],
         "(Art. 41) Just satisfaction": [
           0,
@@ -20084,7 +20084,7 @@
           180,
           140,
           163,
-          167
+          168
         ],
         "(Art. 6-1) Reasonable time": [
           0,
@@ -20525,7 +20525,7 @@
           211,
           251,
           174,
-          99
+          100
         ],
         "(Art. 35) Admissibility criteria": [
           0,
@@ -21029,7 +21029,7 @@
           177,
           140,
           158,
-          165
+          166
         ],
         "(Art. 41) Non-pecuniary damage": [
           0,
@@ -21092,7 +21092,7 @@
           169,
           134,
           155,
-          157
+          158
         ],
         "(Art. 41) Pecuniary damage": [
           0,
@@ -21848,7 +21848,7 @@
           128,
           198,
           98,
-          43
+          44
         ],
         "(Art. 34) Individual applications": [
           0,
@@ -24872,7 +24872,7 @@
           12,
           11,
           15,
-          9
+          10
         ],
         "#201": [
           0,
@@ -36536,11 +36536,11 @@
     "clause_breakdown": [
       [
         "Violation finding",
-        39067
+        39069
       ],
       [
         "Non-pecuniary damage awarded",
-        7941
+        7942
       ],
       [
         "No violation finding",
@@ -36560,7 +36560,7 @@
       ],
       [
         "Just satisfaction other",
-        3157
+        3158
       ],
       [
         "Preliminary objection rejected",
@@ -37052,9 +37052,9 @@
       ],
       [
         "2026",
-        737,
+        738,
         120,
-        139,
+        140,
         64
       ]
     ]
@@ -37073,10 +37073,10 @@
     ],
     "unit": "HUDOC judgment record, not an application or applicant",
     "since": "1959-01-01",
-    "cutoff": "2026-12-22",
-    "catalog_verified_at": "2026-12-22T17:13:37.470809+00:00",
-    "catalog_sha256": "8016828d8a87394cd17e19f30625a3071b27740021c3d49ab76d7196b630f063",
-    "catalog_content_sha256": "3675d875e0472e63881f764e68b0fa0dfbe8a8d8441143ddb4a29f60a4e346a7",
+    "cutoff": "2026-12-23",
+    "catalog_verified_at": "2026-12-23T02:02:54.254545+00:00",
+    "catalog_sha256": "7144b1bb87e9d6b2fc6e24dbe5e08717f11e47a73b9e68404eec4281ce6260ea",
+    "catalog_content_sha256": "3ff415a72b372bdb6ad54679d3035b1d165e8ee495f69742fc9e131e7385f03b",
     "translation_title_warnings": [
       "001-115493",
       "001-120188",
@@ -37092,21 +37092,21 @@
   },
   "text_coverage": {
     "by_language": {
-      "FRE": 9310,
+      "FRE": 9311,
       "Unknown": 20220
     },
     "by_origin": {
-      "Production inventory": 29530
+      "Production inventory": 29531
     },
-    "inventory_exported_at": "2026-12-22T17:14:14.084181+00:00",
+    "inventory_exported_at": "2026-12-23T02:05:13.325889+00:00",
     "paragraph_roles": {
-      "footer": 29141,
-      "signature": 35438,
-      "heading": 310754,
-      "paragraph": 1986520,
-      "metadata": 218956,
-      "quote": 416090,
-      "operative_list": 206493,
+      "footer": 29142,
+      "signature": 35439,
+      "heading": 310786,
+      "paragraph": 1986620,
+      "metadata": 218964,
+      "quote": 416104,
+      "operative_list": 206501,
       "heading_h0": 95614,
       "heading_h1": 90956,
       "heading_h2": 132914,

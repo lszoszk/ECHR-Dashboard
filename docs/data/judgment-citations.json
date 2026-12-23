@@ -1,39 +1,39 @@
 {
   "schema_version": "judgment-citations-v1",
-  "generated_at": "2026-12-22T17:15:29.114349+00:00",
-  "cutoff": "2026-12-22",
-  "catalog_sha256": "35c0e327b14346b0ced5d0890389c2a578d08f72e7cd00d5bbc344057ba23f28",
-  "catalog_content_sha256": "3675d875e0472e63881f764e68b0fa0dfbe8a8d8441143ddb4a29f60a4e346a7",
-  "edges_sha256": "b55ae651eed702798d3cb51afccf5d9436a68de4a532b88b3c132754e1670a6e",
-  "statistics_scope_sha256": "8016828d8a87394cd17e19f30625a3071b27740021c3d49ab76d7196b630f063",
+  "generated_at": "2026-12-23T02:06:28.804986+00:00",
+  "cutoff": "2026-12-23",
+  "catalog_sha256": "f78840418d767e759433787471b9b8fbcbf730721cde6e06487a25a575b07e9d",
+  "catalog_content_sha256": "3ff415a72b372bdb6ad54679d3035b1d165e8ee495f69742fc9e131e7385f03b",
+  "edges_sha256": "63e29aa52e4aec73b947fe182d464b34c841f58e445fab209c3c5628d57356d0",
+  "statistics_scope_sha256": "7144b1bb87e9d6b2fc6e24dbe5e08717f11e47a73b9e68404eec4281ce6260ea",
   "scope": "Judgments only, English-flagged catalog identities with verified French ECLI aliases. Counts use bilingual HUDOC citation metadata, not full-text extraction.",
   "coverage": {
-    "judgments": 29530,
-    "judgments_with_metadata": 12592,
+    "judgments": 29531,
+    "judgments_with_metadata": 12593,
     "metadata_versions_by_language": {
-      "ENG": 12121,
-      "FRE": 12379
+      "ENG": 12122,
+      "FRE": 12380
     },
-    "reference_observations": 349344,
+    "reference_observations": 349442,
     "by_status": {
-      "ambiguous": 21819,
+      "ambiguous": 21825,
       "chronology_conflict": 7,
-      "excluded_document_type": 30890,
+      "excluded_document_type": 30894,
       "identifier_conflict": 703,
-      "resolved": 277924,
+      "resolved": 278009,
       "self_reference": 4,
-      "unresolved": 17997
+      "unresolved": 18000
     },
     "by_method": {
-      "application_date": 144112,
-      "application_title": 96063,
-      "explicit_non_judgment": 30890,
+      "application_date": 144172,
+      "application_title": 96073,
+      "explicit_non_judgment": 30894,
       "insufficient_identifiers": 850,
       "multiple_reference_dates": 318,
-      "title_date": 77111
+      "title_date": 77135
     },
-    "unique_edges": 141512,
-    "judgments_with_resolved_citations": 12250,
+    "unique_edges": 141555,
+    "judgments_with_resolved_citations": 12251,
     "identity_issues": [
       {
         "reason": "unpaired_french_identity",
@@ -72,13 +72,6 @@
         "ids": [
           "001-159773",
           "001-159836"
-        ]
-      },
-      {
-        "reason": "unpaired_french_identity",
-        "key": "ECLI:CE:ECHR:2026:0122JUD001008918",
-        "ids": [
-          "001-247912"
         ]
       },
       {
@@ -46254,24 +46247,24 @@
   },
   "with_extracted_appno": {
     "scope": "As above, plus application numbers HUDOC extracted from the full text of each judgment. A number resolves only when one earlier judgment in the catalog has that application; the citing judgment's own numbers are skipped and several judgments of one application stay ambiguous. Counts are lower bounds and the numbers carry no citation context.",
-    "edges_sha256": "b6693a63e4ded6c36a8a8aad4929dfd5c40eeb44013c3ca867e8126a4a7a1a38",
+    "edges_sha256": "210263816f01861300d04cfd7126a6afb15fe96df89a122e4e6ab6dae18dd26f",
     "coverage": {
-      "judgments": 29530,
-      "judgments_with_metadata": 29495,
-      "judgments_with_extracted_application_numbers": 29459,
-      "reference_observations": 457127,
+      "judgments": 29531,
+      "judgments_with_metadata": 29496,
+      "judgments_with_extracted_application_numbers": 29460,
+      "reference_observations": 457168,
       "by_status": {
-        "ambiguous": 54521,
+        "ambiguous": 54529,
         "chronology_conflict": 1353,
-        "resolved": 258694,
-        "self_reference": 74035,
-        "unresolved": 68524
+        "resolved": 258722,
+        "self_reference": 74036,
+        "unresolved": 68528
       },
-      "unique_edges": 282924,
-      "edges_from_curated_list": 141512,
-      "edges_from_extracted_application": 235042,
-      "edges_in_both": 93630,
-      "judgments_with_resolved_citations": 27891,
+      "unique_edges": 282967,
+      "edges_from_curated_list": 141555,
+      "edges_from_extracted_application": 235070,
+      "edges_in_both": 93658,
+      "judgments_with_resolved_citations": 27892,
       "full_text_analyzed": false
     },
     "ranking": [
@@ -295498,32 +295491,32 @@
       }
     },
     "coverage": {
-      "judgments": 29530,
-      "judgments_with_metadata": 12592,
+      "judgments": 29531,
+      "judgments_with_metadata": 12593,
       "metadata_versions_by_language": {
-        "ENG": 12121,
-        "FRE": 12379
+        "ENG": 12122,
+        "FRE": 12380
       },
-      "reference_observations": 349344,
+      "reference_observations": 349442,
       "by_status": {
-        "ambiguous": 21819,
+        "ambiguous": 21825,
         "chronology_conflict": 7,
-        "excluded_document_type": 30890,
+        "excluded_document_type": 30894,
         "identifier_conflict": 703,
-        "resolved": 277924,
+        "resolved": 278009,
         "self_reference": 4,
-        "unresolved": 17997
+        "unresolved": 18000
       },
       "by_method": {
-        "application_date": 144112,
-        "application_title": 96063,
-        "explicit_non_judgment": 30890,
+        "application_date": 144172,
+        "application_title": 96073,
+        "explicit_non_judgment": 30894,
         "insufficient_identifiers": 850,
         "multiple_reference_dates": 318,
-        "title_date": 77111
+        "title_date": 77135
       },
-      "unique_edges": 141512,
-      "judgments_with_resolved_citations": 12250,
+      "unique_edges": 141555,
+      "judgments_with_resolved_citations": 12251,
       "identity_issues": [
         {
           "reason": "unpaired_french_identity",
@@ -295562,13 +295555,6 @@
           "ids": [
             "001-159773",
             "001-159836"
-          ]
-        },
-        {
-          "reason": "unpaired_french_identity",
-          "key": "ECLI:CE:ECHR:2026:0122JUD001008918",
-          "ids": [
-            "001-247912"
           ]
         },
         {
