@@ -4,13 +4,13 @@
 
 ## What's in the dataset
 
-Figures of the live corpus, read from the database as this page opens (the counts of text rows and citation links are those of 13 October 2026):
+Figures of the live corpus, read from the database as this page opens (the counts of text rows and citation links are those of 28 December 2026):
 
-- **<span data-live="judgments">20,067</span> judgments** of the European Court of Human Rights in English (14 November 1960 – **<span data-live="newest">13 October 2026</span>**), against **47 respondent States**, and **<span data-live="decisions">28,241</span> decisions** (1986–2026): the decisions of the Grand Chamber, the Chambers and the Committees that HUDOC has in English (see [Scope](#scope-judgments-in-english)), and the Court's **17 advisory opinions** and related decisions in English (Protocol No. 16 and Article 47, 2004–2026)
-- **3.73 million segmented text rows** — body paragraphs, headings, quoted passages and operative formulae — of which **1.33 million carry the Court's own paragraph numbering** (`¶ 1`, `¶ 2`…); **1.23 million** of these are paragraphs of the judgments themselves, outside the operative part and the separate opinions, and 77,000 are paragraphs of the decisions (older decisions are not numbered)
-- **<span data-live="translations">9,284</span> judgments that HUDOC publishes only in French**, all of them, as unofficial English machine translations (1,097,000 rows, 465,000 numbered paragraphs), left out of every search unless switched on (see [Machine translations](#machine-translation))
-- **<span data-live="french">9,284</span> judgments that HUDOC publishes only in French**, in their authentic French text (1 April 1999 – 8 October 2026; 1.1 million rows, 460,490 numbered paragraphs), searched when *Français* is chosen in Search (see [French originals](#french-originals))
-- **286,932 citation links** between the judgments and decisions of the corpus, and **59,385** more from 8,519 French-only judgments to judgments of the corpus, which count in *Cited by* (see [Citation graph](#influence) below)
+- **<span data-live="judgments">20,227</span> judgments** of the European Court of Human Rights in English (14 November 1960 – **<span data-live="newest">17 December 2026</span>**), against **47 respondent States**, and **<span data-live="decisions">28,429</span> decisions** (1986–2026): the decisions of the Grand Chamber, the Chambers and the Committees that HUDOC has in English (see [Scope](#scope-judgments-in-english)), and the Court's **17 advisory opinions** and related decisions in English (Protocol No. 16 and Article 47, 2004–2026)
+- **5.35 million segmented text rows** — body paragraphs, headings, quoted passages and operative formulae — of which **1.51 million carry the Court's own paragraph numbering** (`¶ 1`, `¶ 2`…); **1.23 million** of these are paragraphs of the judgments themselves, outside the operative part and the separate opinions, and 241,000 are paragraphs of the decisions (most decisions are not numbered)
+- **<span data-live="translations">9,304</span> judgments that HUDOC publishes only in French**, all of them, as unofficial English machine translations (1,100,000 rows, 466,000 numbered paragraphs), left out of every search unless switched on (see [Machine translations](#machine-translation))
+- **<span data-live="french">9,304</span> judgments that HUDOC publishes only in French**, in their authentic French text (1 April 1999 – 17 December 2026; 1.1 million rows, 465,784 numbered paragraphs), searched when *Français* is chosen in Search (see [French originals](#french-originals))
+- **355,748 citation links** between the judgments and decisions of the corpus, and **59,885** more from 8,546 French-only judgments to judgments and decisions of the corpus, which count in *Cited by* (see [Citation graph](#influence) below)
 - **Source:** the official HUDOC portal (cases harvested by the Court itself)
 - **Coverage:** all 47 Council of Europe contracting parties plus their successor states
 
@@ -51,20 +51,20 @@ The Search header counts the whole corpus; the Statistics page counts judgments.
 
 | | documents | where it is counted |
 |---|---:|---|
-| Judgments (Grand Chamber, Chamber, Committee) | 29,357 | Search, and every chart on Statistics |
-| Admissibility and strike-out decisions | 28,241 | Search, and the **Decisions** section only |
+| Judgments (Grand Chamber, Chamber, Committee) | 29,531 | Search, and every chart on Statistics |
+| Admissibility and strike-out decisions | 28,429 | Search, and the **Decisions** section only |
 | Advisory opinions | 17 | Search only |
-| **Total** | **57,615** | |
+| **Total** | **57,977** | |
 
 This is not a judgment that decisions matter less. It is that a decision reaches no finding on the merits, so for most of what Statistics measures it brings no numerator — only a denominator:
 
-- **Violation rates and outcomes.** Every one of the 28,241 decisions carries an empty violation list, because a decision cannot violate or not violate the Convention. Counting them would grow the denominator of every rate on the page from 29,357 to 57,615 — a 96% increase — while the numerator did not move at all. Each rate would roughly halve, and nothing about the Court would have changed.
-- **Outcomes by article.** Decisions do carry article tags (28,178 of them do), but no outcome tag. They would enter every article's denominator contributing zero violations to its numerator.
-- **The most-cited ranking.** Decisions are genuinely cited — 52,858 inbound references, 10.8% of all citation edges in the corpus — but mostly for propositions about admissibility. A combined ranking would merge two different kinds of authority into one list rather than measuring either.
+- **Violation rates and outcomes.** Every one of the 28,429 decisions carries an empty violation list, because a decision cannot violate or not violate the Convention. Counting them would grow the denominator of every rate on the page from 29,531 to 57,977 — a 96% increase — while the numerator did not move at all. Each rate would roughly halve, and nothing about the Court would have changed.
+- **Outcomes by article.** Decisions do carry article tags (28,125 of them do), but no outcome tag. They would enter every article's denominator contributing zero violations to its numerator.
+- **The most-cited ranking.** Decisions are genuinely cited — 52,010 inbound references, 10.5% of all citation edges in the corpus — but mostly for propositions about admissibility. A combined ranking would merge two different kinds of authority into one list rather than measuring either.
 
 So there is no judgments / decisions / both switch on Statistics. A switch would imply that every chart is valid in every mode, and most of these are not. Decisions are counted in their own section instead, against their own denominators, on the questions they can answer: what a published decision decides, when, against which State, and in which formation.
 
-**What the Decisions section is not.** It is HUDOC's *published* decision record, not the Court's filtering of applications. The single-judge formation that disposes of most of the docket publishes nothing, and the corpus shows this from the inside: all 28,241 records are Committee, Chamber or Grand Chamber decisions — not one single-judge decision among them. HUDOC also rarely codes *why* an application failed: a specific Article 35 sub-ground is recorded for 850 of the 28,241, which is why that breakdown appears as a table with its denominator attached and not as a chart.
+**What the Decisions section is not.** It is HUDOC's *published* decision record, not the Court's filtering of applications. The single-judge formation that disposes of most of the docket publishes nothing, and the corpus shows this from the inside: all 28,429 records are Committee, Chamber or Grand Chamber decisions — not one single-judge decision among them. HUDOC also rarely codes *why* an application failed: a specific Article 35 sub-ground is recorded for 850 of the 28,429, which is why that breakdown appears as a table with its denominator attached and not as a chart.
 
 ### Press releases excluded
 
@@ -185,15 +185,15 @@ The bars compare the two numbers of the same judgment: the largest fills the bar
 
 **Cites** and **Cited by** come from a citation graph rebuilt after every corpus update, from our text, its footnotes and HUDOC's metadata.
 
-| Source | What it finds | Share of links (October 2026) |
+| Source | What it finds | Share of links (December 2026) |
 | --- | --- | ---: |
-| Our text: application numbers | `no. 30210/96` resolved to the judgment that carries it | 81.3 % |
-| Our text: name and date | references without a number, as pre-1999 judgments are cited | 16.8 % |
-| Our text: footnotes | the same two kinds of reference in the judgment's footnotes ([Footnotes](#footnotes)) | 1.1 % |
-| HUDOC: Strasbourg case-law list | items of the list the Court's documentalists compile for each judgment that our text pass did not find | 0.8 % |
+| Our text: application numbers | `no. 30210/96` resolved to the judgment that carries it | 82.7 % |
+| Our text: name and date | references without a number, as pre-1999 judgments are cited | 15.7 % |
+| Our text: footnotes | the same two kinds of reference in the judgment's footnotes ([Footnotes](#footnotes)) | 0.9 % |
+| HUDOC: Strasbourg case-law list | items of the list the Court's documentalists compile for each judgment that our text pass did not find | 0.7 % |
 | HUDOC: extracted application numbers | numbers HUDOC extracted from the full document that occur neither in our text nor in its footnotes | < 0.1 % |
 
-The figures count distinct links between a judgment and a cited case (287,620 in the current graph, of which 25,932 come from decisions and 22,926 point to decisions); a link found by more than one source is counted under the first source in the table. The last two sources are taken from HUDOC's own "Case details" metadata and are marked as such in the data (`extraction_method` `hudoc_caselaw` / `hudoc_extracted`); they have no paragraph attached.
+The figures count distinct links between a judgment and a cited case (355,748 in the current graph, of which 88,812 come from decisions and 42,269 point to decisions); a link found by more than one source is counted under the first source in the table. The last two sources are taken from HUDOC's own "Case details" metadata and are marked as such in the data (`extraction_method` `hudoc_caselaw` / `hudoc_extracted`); they have no paragraph attached.
 
 1. **Application numbers.** The `NNNNN/YY` identifier the Court uses when citing a precedent (e.g. *Kudła v. Poland*, no. 30210/96) is looked up in the case index; a number that does not resolve to a case in the corpus is ignored, which discards date-like false positives. When one number belongs to several documents of the same case (a Chamber and a Grand Chamber judgment, merits and just satisfaction, a revision), a date or an `ECHR 2005` year written next to the number decides, then the `[GC]` marker, then the principal judgment. A reference marked `(dec.)` counts only if that admissibility decision is itself in the corpus; it is never credited to a later judgment that happens to share the number. The same number written twice in one paragraph counts twice only when the `(dec.)` marker or the date points to two documents, as in a paragraph citing *Valašinas v. Lithuania* (dec.), 14 March 2000, and the judgment of 24 July 2001.
 2. **Name and date.** Judgments before about 1999 are cited without a number — *Handyside v. the United Kingdom, 7 December 1976, Series A no. 24*. Such a reference is accepted only if exactly one judgment in the corpus was delivered on that date, the applicant's name is contained in its title and the respondent State matches. A number written in the reference that belongs to a different application rejects the match, as does a reference to a request for revision (its date belongs to the judgment under revision). The translations HUDOC hosts into other languages (titles marked *[… translation]*) are never cited or citing; the five English translations by the European Roma Rights Centre, the only English text of their judgments, are cited and citing like any judgment. Our machine translations of French-only judgments can be cited like any judgment, by number or by name and date, but their own *Cites* come from HUDOC's metadata (see [Machine translations](#machine-translation)). A judgment cannot cite a later one.
@@ -284,14 +284,14 @@ word ending is matched with `*` (*discrimin\**), and the other operators work as
 filters (Article, State, years, formation, importance, outcome) use the same values as the English
 corpus, taken from HUDOC's records of these judgments.
 
-- **Which judgments:** the 9,284 judgments for which HUDOC holds a record in English but a text only in French
+- **Which judgments:** the 9,304 judgments for which HUDOC holds a record in English but a text only in French
   (1999–2026), downloaded as Word files from HUDOC's French items and split into
   the Court's numbered paragraphs by the same parser as the English texts.
   On 12 October 2026, 50 judgments of 2026 that earlier monthly updates had loaded into the English corpus with their French text (HUDOC's French item) were moved out of it: 49 were already here under HUDOC's English record of the same judgment, and one was added.
 - **Checks:** in 3,040 rows (0.3%) the text opens with a paragraph number the row does not carry, and
   in 418 places the numbering of a judgment goes backwards, about the same rates as in the English
   texts. These have not been corrected one by one: check the paragraph on HUDOC before citing it.
-- **Citations (84,139 links):** *Cites* and *Cited by* of a French original are built from three sources,
+- **Citations (84,139 links on 11 October 2026):** *Cites* and *Cited by* of a French original are built from three sources,
   with the rules of the citation graph (a `(dec.)` or `(déc.)` reference is a decision, not the judgment;
   no judgment cites a later one; where several judgments share an application number, the date and
   the principal judgment decide):
@@ -302,8 +302,8 @@ corpus, taken from HUDOC's records of these judgments.
   - a judgment that has been machine-translated keeps the links of its translation, so the counts are
     the same in both languages.
 
-  4,603 French originals are cited by at least one judgment; the most cited is *Gencel c. Turquie* (198
-  citing judgments).
+  On 11 October 2026, 4,603 French originals were cited by at least one judgment; the most cited was
+  *Gencel c. Turquie* (198 citing judgments).
 - **Translations:** where an English machine translation exists, the result carries an *EN translation*
   chip and the case details a switch, *Français · original | English · machine translation*, that
   shows the other text at the same paragraphs. The translation is marked as unofficial while it is
