@@ -10,7 +10,7 @@ Figures of the live corpus, read from the database as this page opens (the count
 - **5.35 million segmented text rows** — body paragraphs, headings, quoted passages and operative formulae — of which **1.51 million carry the Court's own paragraph numbering** (`¶ 1`, `¶ 2`…); **1.23 million** of these are paragraphs of the judgments themselves, outside the operative part and the separate opinions, and 241,000 are paragraphs of the decisions (most decisions are not numbered)
 - **<span data-live="translations">9,304</span> judgments that HUDOC publishes only in French**, all of them, as unofficial English machine translations (1,100,000 rows, 466,000 numbered paragraphs), left out of every search unless switched on (see [Machine translations](#machine-translation))
 - **<span data-live="french">9,304</span> judgments that HUDOC publishes only in French**, in their authentic French text (1 April 1999 – 17 December 2026; 1.1 million rows, 465,784 numbered paragraphs), searched when *Français* is chosen in Search (see [French originals](#french-originals))
-- **355,748 citation links** between the judgments and decisions of the corpus, and **59,885** more from 8,546 French-only judgments to judgments and decisions of the corpus, which count in *Cited by* (see [Citation graph](#influence) below)
+- **355,748 citation links** between the judgments and decisions of the corpus, and **83,195** more from 8,617 French-only judgments (23,778 of them to other French-only judgments), which count in *Cited by* (see [Citation graph](#influence) below)
 - **Source:** the official HUDOC portal (cases harvested by the Court itself)
 - **Coverage:** all 47 Council of Europe contracting parties plus their successor states
 
@@ -196,7 +196,7 @@ The bars compare the two numbers of the same judgment: the largest fills the bar
 The figures count distinct links between a judgment and a cited case (355,748 in the current graph, of which 88,812 come from decisions and 42,269 point to decisions); a link found by more than one source is counted under the first source in the table. The last two sources are taken from HUDOC's own "Case details" metadata and are marked as such in the data (`extraction_method` `hudoc_caselaw` / `hudoc_extracted`); they have no paragraph attached.
 
 1. **Application numbers.** The `NNNNN/YY` identifier the Court uses when citing a precedent (e.g. *Kudła v. Poland*, no. 30210/96) is looked up in the case index; a number that does not resolve to a case in the corpus is ignored, which discards date-like false positives. When one number belongs to several documents of the same case (a Chamber and a Grand Chamber judgment, merits and just satisfaction, a revision), a date or an `ECHR 2005` year written next to the number decides, then the `[GC]` marker, then the principal judgment. A reference marked `(dec.)` counts only if that admissibility decision is itself in the corpus; it is never credited to a later judgment that happens to share the number. The same number written twice in one paragraph counts twice only when the `(dec.)` marker or the date points to two documents, as in a paragraph citing *Valašinas v. Lithuania* (dec.), 14 March 2000, and the judgment of 24 July 2001.
-2. **Name and date.** Judgments before about 1999 are cited without a number — *Handyside v. the United Kingdom, 7 December 1976, Series A no. 24*. Such a reference is accepted only if exactly one judgment in the corpus was delivered on that date, the applicant's name is contained in its title and the respondent State matches. A number written in the reference that belongs to a different application rejects the match, as does a reference to a request for revision (its date belongs to the judgment under revision). The translations HUDOC hosts into other languages (titles marked *[… translation]*) are never cited or citing; the five English translations by the European Roma Rights Centre, the only English text of their judgments, are cited and citing like any judgment. Our machine translations of French-only judgments can be cited like any judgment, by number or by name and date, but their own *Cites* come from HUDOC's metadata (see [Machine translations](#machine-translation)). A judgment cannot cite a later one.
+2. **Name and date.** Judgments before about 1999 are cited without a number — *Handyside v. the United Kingdom, 7 December 1976, Series A no. 24*. Such a reference is accepted only if exactly one judgment in the corpus was delivered on that date, the applicant's name is contained in its title and the respondent State matches. A number written in the reference that belongs to a different application rejects the match, as does a reference to a request for revision (its date belongs to the judgment under revision). The translations HUDOC hosts into other languages (titles marked *[… translation]*) are never cited or citing; the five English translations by the European Roma Rights Centre, the only English text of their judgments, are cited and citing like any judgment. Our machine translations of French-only judgments can be cited like any judgment, by number or by name and date, but their own *Cites* come from HUDOC's metadata and the application numbers in the French text (see [Machine translations](#machine-translation)). A judgment cannot cite a later one.
 3. **HUDOC metadata.** Each item of the Strasbourg case-law list is resolved with the same rules as the text. An extracted number is used only when it does not occur in our text: where it does, the text pass has already decided (for example, it dropped a `(dec.)` reference whose decision is not in the corpus). A case the judgment already cites is not added again, unless the item names another document of that case by its date or report year (the text cites the admissibility decision in *Sokur v. Ukraine* and HUDOC's list also the judgment of 26 April 2005); a judgment cannot cite a later one.
 
 > **Example.** *Handyside v. the United Kingdom* (1976) is cited by about 250 later judgments. Counting application numbers alone found two of them, because nothing before 1999 was cited that way.
@@ -270,7 +270,7 @@ On a judgment the Court published in both languages and that was kept out of the
 ### Limits
 
 - Errors remain possible, especially in legal terms of art, long quotations and tables. The human review of the listed paragraphs is not finished.
-- The translations are not in Semantic Search. In the citation graph a translated judgment can be cited (a reference to it in an English judgment, by application number or by name and date, resolves to it, as to any judgment), but its own *Cites* come from HUDOC's metadata, never from the translated text, so that a translation slip cannot create a link. A French-only judgment that cites a case counts in that case's *Cited by* whether or not it has been translated; the cards show how many of the citing judgments exist only in French, and the Statistics page counts the same way.
+- The translations are not in Semantic Search. In the citation graph a translated judgment can be cited (a reference to it in an English judgment, by application number or by name and date, resolves to it, as to any judgment), but its own *Cites* come from HUDOC's metadata and the application numbers in the French text, never from the translated text, so that a translation slip cannot create a link. A French-only judgment that cites a case counts in that case's *Cited by* whether or not it has been translated; the cards show how many of the citing judgments exist only in French, and the Statistics page counts the same way.
 - Corrections are welcome: <l.szoszkiewicz@amu.edu.pl>.
 
 <a id="french-originals"></a>
@@ -291,7 +291,7 @@ corpus, taken from HUDOC's records of these judgments.
 - **Checks:** in 3,040 rows (0.3%) the text opens with a paragraph number the row does not carry, and
   in 418 places the numbering of a judgment goes backwards, about the same rates as in the English
   texts. These have not been corrected one by one: check the paragraph on HUDOC before citing it.
-- **Citations (84,139 links on 11 October 2026):** *Cites* and *Cited by* of a French original are built from three sources,
+- **Citations (103,648 links):** *Cites* and *Cited by* of a French original are built from three sources,
   with the rules of the citation graph (a `(dec.)` or `(déc.)` reference is a decision, not the judgment;
   no judgment cites a later one; where several judgments share an application number, the date and
   the principal judgment decide):
@@ -302,8 +302,8 @@ corpus, taken from HUDOC's records of these judgments.
   - a judgment that has been machine-translated keeps the links of its translation, so the counts are
     the same in both languages.
 
-  On 11 October 2026, 4,603 French originals were cited by at least one judgment; the most cited was
-  *Gencel c. Turquie* (198 citing judgments).
+  4,752 French originals are cited by at least one judgment; the most cited is *Gencel c. Turquie* (462
+  citing judgments).
 - **Translations:** where an English machine translation exists, the result carries an *EN translation*
   chip and the case details a switch, *Français · original | English · machine translation*, that
   shows the other text at the same paragraphs. The translation is marked as unofficial while it is
