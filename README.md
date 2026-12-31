@@ -8,6 +8,8 @@ citation checking, Cites / Cited by and statistics.
 
 **Live site:** https://lszoszk.github.io/ECHR-Dashboard/
 
+The judgments can also be searched together with those of other human rights bodies in [Human Rights Law Search](https://lszoszk.github.io/humanrights/).
+
 This repository holds the website only (`docs/`, published by `.github/workflows/deploy-pages.yml`). The data
 pipeline, the search API and the deployment tools are kept in a separate, non-public repository; how the data
 was built and checked is set out in the [Methodology](https://lszoszk.github.io/ECHR-Dashboard/methodology.html).
